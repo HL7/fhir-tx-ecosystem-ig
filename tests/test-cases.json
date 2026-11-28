@@ -843,6 +843,14 @@
         "response" : "language/expand-echo-de-multi-de-header-response-valueSet.json"
       },
       {
+        "name" : "language-echo-de-multi-de-header-unreadable",
+        "description" : "an Accept-Language header with an entry the server can't read (en-a-bbb-a-ccc repeats a singleton): the server ignores that entry (RFC 9110 12.5.4) and uses the rest, as if the header were just 'de'",
+        "operation" : "expand",
+        "Accept-Language" : "de,en-a-bbb-a-ccc;q=0.5",
+        "request" : "language/expand-echo-de-multi-de-header-request-parameters.json",
+        "response" : "language/expand-echo-de-multi-de-header-unreadable-response-valueSet.json"
+      },
+      {
         "name" : "language-xform-en-multi-de-soft",
         "description" : "to be provided",
         "operation" : "expand",
@@ -12816,6 +12824,132 @@
         "operation" : "cs-validate-code",
         "request" : "langcodes/validate-lang-case-all-request.json",
         "response" : "langcodes/validate-lang-case-all-response.json"
+      },
+      {
+        "name" : "validate-lang-ext",
+        "description" : "an extension: a singleton (not x) and one subtag of 2 to 8 (en-a-bbb). Extensions are not registered in the subtag registry, so any well-formed one is accepted",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-request.json",
+        "response" : "langcodes/validate-lang-ext-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-multi",
+        "description" : "two extensions, the second with two subtags (en-a-bbb-b-ccc-ddd)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-multi-request.json",
+        "response" : "langcodes/validate-lang-ext-multi-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-unicode",
+        "description" : "a Unicode locale extension after a region (de-DE-u-co-phonebk, the RFC 6067 example)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-unicode-request.json",
+        "response" : "langcodes/validate-lang-ext-unicode-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-private",
+        "description" : "an extension then private use; after x, a repeated \"a\" is private use and not a repeated singleton (en-a-bbb-x-a-ccc)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-private-request.json",
+        "response" : "langcodes/validate-lang-ext-private-response.json"
+      },
+      {
+        "name" : "validate-lang-private-short",
+        "description" : "private use subtags may be a single character (fr-x-1)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-private-short-request.json",
+        "response" : "langcodes/validate-lang-private-short-response.json"
+      },
+      {
+        "name" : "validate-lang-private-only",
+        "description" : "a tag that is only private use (x-foo): valid, with no display",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-private-only-request.json",
+        "response" : "langcodes/validate-lang-private-only-response.json"
+      },
+      {
+        "name" : "validate-lang-variant-two",
+        "description" : "two variants, where the second's Prefix (sl-rozaj) is met by the first (sl-rozaj-biske)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-variant-two-request.json",
+        "response" : "langcodes/validate-lang-variant-two-response.json"
+      },
+      {
+        "name" : "validate-lang-variant-three",
+        "description" : "three variants, each Prefix met (sl-rozaj-biske-1994)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-variant-three-request.json",
+        "response" : "langcodes/validate-lang-variant-three-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-empty-bad",
+        "description" : "an extension singleton with no subtag after it (en-a) is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-empty-bad-request.json",
+        "response" : "langcodes/validate-lang-ext-empty-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-singleton-bad",
+        "description" : "an extension singleton followed directly by another singleton (tlh-a-b-foo, from RFC 5646 appendix A) is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-singleton-bad-request.json",
+        "response" : "langcodes/validate-lang-ext-singleton-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-onechar-bad",
+        "description" : "an extension subtag must be 2 to 8 characters, so en-a-b is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-onechar-bad-request.json",
+        "response" : "langcodes/validate-lang-ext-onechar-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-long-bad",
+        "description" : "an extension subtag of 9 characters (en-a-abcdefghi) is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-long-bad-request.json",
+        "response" : "langcodes/validate-lang-ext-long-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-ext-repeat-bad",
+        "description" : "the same extension singleton twice (en-a-bbb-a-ccc): well-formed, but not valid (RFC 5646 2.2.9)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-ext-repeat-bad-request.json",
+        "response" : "langcodes/validate-lang-ext-repeat-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-private-empty-bad",
+        "description" : "x with no private use subtag after it (fr-x) is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-private-empty-bad-request.json",
+        "response" : "langcodes/validate-lang-private-empty-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-private-long-bad",
+        "description" : "a private use subtag of 9 characters (fr-x-abcdefghi) is not well-formed",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-private-long-bad-request.json",
+        "response" : "langcodes/validate-lang-private-long-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-wildcard-bad",
+        "description" : "the wildcard * belongs to language ranges (RFC 4647), not language tags (en-*)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-wildcard-bad-request.json",
+        "response" : "langcodes/validate-lang-wildcard-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-variant-repeat-bad",
+        "description" : "the same variant twice (sl-rozaj-rozaj): well-formed, but not valid (RFC 5646 2.2.9)",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-variant-repeat-bad-request.json",
+        "response" : "langcodes/validate-lang-variant-repeat-bad-response.json"
+      },
+      {
+        "name" : "validate-lang-variant-repeat-de-bad",
+        "description" : "the same variant twice, where the variant's Prefix is met (de-1901-1901): still not valid",
+        "operation" : "cs-validate-code",
+        "request" : "langcodes/validate-lang-variant-repeat-de-bad-request.json",
+        "response" : "langcodes/validate-lang-variant-repeat-de-bad-response.json"
       },
       {
         "name" : "subsumes-lang-base-region",

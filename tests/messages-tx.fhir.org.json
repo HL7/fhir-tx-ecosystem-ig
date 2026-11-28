@@ -860,6 +860,36 @@
   "langcodes/validate-lang-variant-prefix-bad-response.json" : {
     "1" : "Unknown code 'en-1901' in the CodeSystem 'urn:ietf:bcp:47'"
   },
+  "langcodes/validate-lang-ext-empty-bad-response.json" : {
+    "1" : "Unknown code 'en-a' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-ext-long-bad-response.json" : {
+    "1" : "Unknown code 'en-a-abcdefghi' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-ext-onechar-bad-response.json" : {
+    "1" : "Unknown code 'en-a-b' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-ext-repeat-bad-response.json" : {
+    "1" : "Unknown code 'en-a-bbb-a-ccc' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-ext-singleton-bad-response.json" : {
+    "1" : "Unknown code 'tlh-a-b-foo' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-private-empty-bad-response.json" : {
+    "1" : "Unknown code 'fr-x' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-private-long-bad-response.json" : {
+    "1" : "Unknown code 'fr-x-abcdefghi' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-variant-repeat-bad-response.json" : {
+    "1" : "Unknown code 'sl-rozaj-rozaj' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-variant-repeat-de-bad-response.json" : {
+    "1" : "Unknown code 'de-1901-1901' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
+  "langcodes/validate-lang-wildcard-bad-response.json" : {
+    "1" : "Unknown code 'en-*' in the CodeSystem 'urn:ietf:bcp:47'"
+  },
   "notSelectable/validate-noprop-false-true-response-parameters.json" : {
     "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/notSelectable-noprop#codeNS' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/notSelectable-noprop-false|5.0.0'"
   },
