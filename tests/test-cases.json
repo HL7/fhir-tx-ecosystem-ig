@@ -6042,7 +6042,7 @@
     "name" : "search",
     "mode" : "general",
     "description" : "Tests for proper functioning of text search. Note what we're not interested in the implementation of the text search itself, so we only test very obvious results. We're just interested in testing support for the parameter",
-    "setup" : [ "search/codesystem-search.json", "search/valueset-search-all.json", "search/valueset-search-enum.json", "search/valueset-search-filter.json", "search/codesystem-search-fr.json", "search/codesystem-search-lang.json", "search/codesystem-search-lang-es.json", "search/valueset-search-lang-all.json"],
+    "setup" : [ "search/codesystem-search.json", "search/valueset-search-all.json", "search/valueset-search-enum.json", "search/valueset-search-filter.json", "search/codesystem-search-fr.json", "search/codesystem-search-lang.json", "search/codesystem-search-lang-es.json", "search/valueset-search-lang-all.json", "search/codesystem-search-exclude.json", "search/valueset-search-exclude.json"],
     "tests" : [
       {
         "name" : "search-all-yes",
@@ -6150,6 +6150,20 @@
         "operation" : "expand",
         "request" : "search/search-expand-lang-own-request.json",
         "response" : "search/search-expand-lang-own-response.json"
+      },
+      {
+        "name" : "search-exclude",
+        "description" : "A code that compose.exclude lists is not in the expansion, whatever the text filter: the filter narrows what is included, and does not bring back what is excluded. The filter apple matches Red Apple, Green Apple and Apple Pie by their displays (no code has the filter text in it); the value set excludes Green Apple (c2)",
+        "operation" : "expand",
+        "request" : "search/search-expand-exclude-request.json",
+        "response" : "search/search-expand-exclude-response.json"
+      },
+      {
+        "name" : "search-exclude-no-filter",
+        "description" : "The same value set without a text filter: everything but the excluded code",
+        "operation" : "expand",
+        "request" : "search/search-expand-exclude-no-filter-request.json",
+        "response" : "search/search-expand-exclude-no-filter-response.json"
       }
     ]
   },{
