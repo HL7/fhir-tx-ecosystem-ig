@@ -2215,5 +2215,17 @@
   "known-properties/validate-deprecated-flag-good-response-parameters.json" : {
     "1" : "The concept 'flagged-deprecated' is deprecated and its use should be reviewed",
     "2" : "The concept 'flagged-deprecated' is deprecated and its use should be reviewed"
+  },
+  "version/vs-expand-v-n-default-multiple-response-outcome.json" : {
+    "1" : "Multiple default versions found for system http://hl7.org/fhir/test/CodeSystem/version: '1.0.0', '1.2.0'"
+  },
+  "version/coding-vnn-vsnn-default-multiple-response-outcome.json" : {
+    "1" : "Multiple default versions found for system http://hl7.org/fhir/test/CodeSystem/version: '1.0.0', '1.2.0'"
+  },
+  "version/vs-expand-v-n-force-multiple-response-outcome.json" : {
+    "1" : "Multiple version overrides found for system http://hl7.org/fhir/test/CodeSystem/version: '1.0.0', '1.2.0'"
+  },
+  "version/coding-vnn-vsnn-force-multiple-response-outcome.json" : {
+    "1" : "Multiple version overrides found for system http://hl7.org/fhir/test/CodeSystem/version: '1.0.0', '1.2.0'"
   }
 }

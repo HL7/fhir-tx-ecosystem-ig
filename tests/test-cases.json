@@ -4068,6 +4068,66 @@
         "request" : "version/vs-expand-versionless-request.json",
         "response" : "version/vs-expand-versionless-response.json",
         "response:flat" : "version/vs-expand-versionless-flat-response.json"
+      },{
+        "name" : "vs-expand-v-n-default-repeated",
+        "description" : "system-version for the same code system twice - the same version given twice: the same as giving it once (FHIRsmith #456)",
+        "operation" : "expand",
+        "profile" : "version/parameters-default-version-repeated.json",
+        "request" : "version/vs-expand-v-n-request-parameters.json",
+        "response" : "version/vs-expand-v-n-default-response-valueSet.json"
+      },{
+        "name" : "coding-vnn-vsnn-default-repeated",
+        "description" : "Coding. No CodeSystem version. No ValueSet version pinning. system-version for the same code system twice - the same version given twice: the same as giving it once (FHIRsmith #456)",
+        "operation" : "validate-code",
+        "profile" : "version/parameters-default-version-repeated.json",
+        "request" : "version/coding-vnn-vsnn-request-parameters.json",
+        "response" : "version/coding-vnn-vsnn-default-response-parameters.json"
+      },{
+        "name" : "vs-expand-v-n-default-multiple",
+        "description" : "system-version for the same code system twice - two different versions: the client's error (FHIRsmith #456)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "profile" : "version/parameters-default-version-multiple.json",
+        "request" : "version/vs-expand-v-n-request-parameters.json",
+        "response" : "version/vs-expand-v-n-default-multiple-response-outcome.json"
+      },{
+        "name" : "coding-vnn-vsnn-default-multiple",
+        "description" : "Coding. No CodeSystem version. No ValueSet version pinning. system-version for the same code system twice - two different versions: the client's error (FHIRsmith #456)",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "profile" : "version/parameters-default-version-multiple.json",
+        "request" : "version/coding-vnn-vsnn-request-parameters.json",
+        "response" : "version/coding-vnn-vsnn-default-multiple-response-outcome.json"
+      },{
+        "name" : "vs-expand-v-n-force-repeated",
+        "description" : "force-system-version for the same code system twice - the same version given twice: the same as giving it once (FHIRsmith #456)",
+        "operation" : "expand",
+        "profile" : "version/parameters-fixed-version-repeated.json",
+        "request" : "version/vs-expand-v-n-request-parameters.json",
+        "response" : "version/vs-expand-v-n-force-repeated-response-valueSet.json"
+      },{
+        "name" : "coding-vnn-vsnn-force-repeated",
+        "description" : "Coding. No CodeSystem version. No ValueSet version pinning. force-system-version for the same code system twice - the same version given twice: the same as giving it once (FHIRsmith #456)",
+        "operation" : "validate-code",
+        "profile" : "version/parameters-fixed-version-repeated.json",
+        "request" : "version/coding-vnn-vsnn-request-parameters.json",
+        "response" : "version/coding-vnn-vsnn-force-response-parameters.json"
+      },{
+        "name" : "vs-expand-v-n-force-multiple",
+        "description" : "force-system-version for the same code system twice - two different versions: the client's error (FHIRsmith #456)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "profile" : "version/parameters-fixed-version-multiple.json",
+        "request" : "version/vs-expand-v-n-request-parameters.json",
+        "response" : "version/vs-expand-v-n-force-multiple-response-outcome.json"
+      },{
+        "name" : "coding-vnn-vsnn-force-multiple",
+        "description" : "Coding. No CodeSystem version. No ValueSet version pinning. force-system-version for the same code system twice - two different versions: the client's error (FHIRsmith #456)",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "profile" : "version/parameters-fixed-version-multiple.json",
+        "request" : "version/coding-vnn-vsnn-request-parameters.json",
+        "response" : "version/coding-vnn-vsnn-force-multiple-response-outcome.json"
       }
     ]
   },{
