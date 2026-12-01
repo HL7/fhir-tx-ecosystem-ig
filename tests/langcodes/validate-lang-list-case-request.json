@@ -1,0 +1,14 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "url",
+    "valueUri" : "http://hl7.org/fhir/test/ValueSet/langcodes-list"
+  },
+  {
+    "name" : "coding",
+    "valueCoding" : {
+      "system" : "urn:ietf:bcp:47",
+      "code" : "en-us"
+    }
+  }]
+}

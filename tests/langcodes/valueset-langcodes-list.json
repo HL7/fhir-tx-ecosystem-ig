@@ -1,0 +1,23 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "langcodes-list",
+  "url" : "http://hl7.org/fhir/test/ValueSet/langcodes-list",
+  "version" : "5.0.0",
+  "name" : "LangcodesListTestValueSet",
+  "title" : "Language codes test value set: a list of en-US and fr",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-01",
+  "publisher" : "FHIR Project",
+  "compose" : {
+    "include" : [{
+      "system" : "urn:ietf:bcp:47",
+      "concept" : [{
+        "code" : "en-US"
+      },
+      {
+        "code" : "fr"
+      }]
+    }]
+  }
+}

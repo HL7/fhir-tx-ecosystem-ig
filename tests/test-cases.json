@@ -5392,7 +5392,7 @@
     "name" : "case",
     "mode" : "general",
     "description" : "Test Case Sensitivity handling",
-    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json" ],
+    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-insensitive-hierarchy.json", "case/codesystem-case-sensitive-hierarchy.json", "case/valueset-case-ci-list.json", "case/valueset-case-ci-isa.json", "case/valueset-case-ci-isa-lower.json", "case/valueset-case-ci-property.json", "case/valueset-case-ci-exclude.json", "case/valueset-case-ci-list-lower.json", "case/valueset-case-cs-list.json" ],
     "tests" : [
       {
         "name" : "case-insensitive-code1-1",
@@ -5435,6 +5435,109 @@
         "operation" : "validate-code",
         "request" : "case/case-coding-sensitive-code1-3-request-parameters.json",
         "response" : "case/case-coding-sensitive-code1-3-response-parameters.json"
+      },{
+        "name" : "case-ci-list-exact",
+        "description" : "A code system that is not case sensitive, a value set that lists Alpha and Beta: Alpha is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-list-exact-request-parameters.json",
+        "response" : "case/case-ci-list-exact-response-parameters.json"
+      },{
+        "name" : "case-ci-list-other-case",
+        "description" : "A code system that is not case sensitive, a value set that lists Alpha and Beta: alpha is in the value set too, with normalized-code Alpha and a case difference issue, as when the value set includes the whole code system",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-list-other-case-request-parameters.json",
+        "response" : "case/case-ci-list-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-list-upper",
+        "description" : "As case-ci-list-other-case, with BETA",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-list-upper-request-parameters.json",
+        "response" : "case/case-ci-list-upper-response-parameters.json"
+      },{
+        "name" : "case-ci-list-not-listed",
+        "description" : "A code system that is not case sensitive, a value set that lists Alpha and Beta: gamma is in the code system (as Gamma) but not in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-list-not-listed-request-parameters.json",
+        "response" : "case/case-ci-list-not-listed-response-parameters.json"
+      },{
+        "name" : "case-ci-isa-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter concept is-a Alpha: beta is in the value set, with normalized-code Beta",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-isa-other-case-request-parameters.json",
+        "response" : "case/case-ci-isa-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-isa-root-other-case",
+        "description" : "As case-ci-isa-other-case, with alpha (is-a includes the concept itself)",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-isa-root-other-case-request-parameters.json",
+        "response" : "case/case-ci-isa-root-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-isa-filter-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter concept is-a alpha (the filter's code in a different case): Beta is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-isa-filter-other-case-request-parameters.json",
+        "response" : "case/case-ci-isa-filter-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-property-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter flavour = sweet: beta is in the value set, with normalized-code Beta",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-property-other-case-request-parameters.json",
+        "response" : "case/case-ci-property-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-list-lower-exact",
+        "description" : "A code system that is not case sensitive, a value set that lists alpha (the code in a different case than the code system has it): Alpha is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-list-lower-exact-request-parameters.json",
+        "response" : "case/case-ci-list-lower-exact-response-parameters.json"
+      },{
+        "name" : "case-cs-list-other-case",
+        "description" : "The control: a code system that is case sensitive, a value set that lists Alpha and Beta: alpha is not a code in the code system",
+        "operation" : "validate-code",
+        "request" : "case/case-cs-list-other-case-request-parameters.json",
+        "response" : "case/case-cs-list-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-exclude-other-case",
+        "description" : "A code system that is not case sensitive, a value set that includes it all and excludes beta: the expansion has Alpha and Gamma (Beta is excluded)",
+        "operation" : "expand",
+        "request" : "case/case-ci-exclude-other-case-request-parameters.json",
+        "response" : "case/case-ci-exclude-other-case-response-valueSet.json"
+      },{
+        "name" : "case-ci-include-other-case",
+        "description" : "A code system that is not case sensitive, a value set that lists alpha: the expansion has the code as the code system has it, Alpha",
+        "operation" : "expand",
+        "request" : "case/case-ci-include-other-case-request-parameters.json",
+        "response" : "case/case-ci-include-other-case-response-valueSet.json"
+      },{
+        "name" : "case-ci-subsumes-other-case",
+        "description" : "A code system that is not case sensitive: alpha subsumes Beta",
+        "operation" : "subsumes",
+        "request" : "case/case-ci-subsumes-other-case-request-parameters.json",
+        "response" : "case/case-ci-subsumes-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-subsumed-by-other-case",
+        "description" : "A code system that is not case sensitive: Beta is subsumed by alpha",
+        "operation" : "subsumes",
+        "request" : "case/case-ci-subsumed-by-other-case-request-parameters.json",
+        "response" : "case/case-ci-subsumed-by-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-equivalent-other-case",
+        "description" : "A code system that is not case sensitive: alpha and Alpha are the same code",
+        "operation" : "subsumes",
+        "request" : "case/case-ci-equivalent-other-case-request-parameters.json",
+        "response" : "case/case-ci-equivalent-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-subsumes-both-other-case",
+        "description" : "A code system that is not case sensitive: ALPHA subsumes beta",
+        "operation" : "subsumes",
+        "request" : "case/case-ci-subsumes-both-other-case-request-parameters.json",
+        "response" : "case/case-ci-subsumes-both-other-case-response-parameters.json"
+      },{
+        "name" : "case-cs-subsumes-other-case",
+        "description" : "The control: a code system that is case sensitive: alpha is not a code in it",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "case/case-cs-subsumes-other-case-request-parameters.json",
+        "response" : "case/case-cs-subsumes-other-case-response-parameters.json"
       }
     ]
   },{
@@ -10601,6 +10704,12 @@
         "operation" : "subsumes",
         "request" : "mimetypes/mimetype-subsumes-case-request.json",
         "response" : "mimetypes/mimetype-subsumes-case-response.json"
+      },{
+        "name" : "mimetype-enumerated-case",
+        "description" : "TEXT/PLAIN against a value set that lists text/plain: media types are case-insensitive, so it is in the value set (normalized-code text/plain)",
+        "operation" : "validate-code",
+        "request" : "mimetypes/mimetype-enumerated-case-request-parameters.json",
+        "response" : "mimetypes/mimetype-enumerated-case-response-parameters.json"
       },
       {
         "name" : "mimetype-subsumes-unknown-parameter",
@@ -12821,7 +12930,7 @@
     "description" : "IETF language code (BCP-47) test cases",
     "setup" : [ "langcodes/valueset-langcodes-all.json", "langcodes/valueset-langcodes-english.json",
       "langcodes/valueset-langcodes-us.json", "langcodes/valueset-langcodes-en-us.json",
-      "langcodes/valueset-langcodes-latin.json" ],
+      "langcodes/valueset-langcodes-latin.json", "langcodes/valueset-langcodes-list.json" ],
     "tests" : [
       {
         "name" : "validate-lang-base",
@@ -13214,6 +13323,18 @@
         "operation" : "validate-code",
         "request" : "langcodes/validate-lang-filter-both-absent-request.json",
         "response" : "langcodes/validate-lang-filter-both-absent-response.json"
+      },{
+        "name" : "validate-lang-list-case",
+        "description" : "en-us against a value set that lists en-US: BCP 47 tags are case-insensitive, so it is in the value set (normalized-code en-US)",
+        "operation" : "validate-code",
+        "request" : "langcodes/validate-lang-list-case-request.json",
+        "response" : "langcodes/validate-lang-list-case-response.json"
+      },{
+        "name" : "validate-lang-list-case-2",
+        "description" : "FR against a value set that lists fr",
+        "operation" : "validate-code",
+        "request" : "langcodes/validate-lang-list-case-2-request.json",
+        "response" : "langcodes/validate-lang-list-case-2-response.json"
       },
       {
         "name" : "expand-lang-language",
