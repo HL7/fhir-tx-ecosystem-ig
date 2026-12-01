@@ -865,6 +865,28 @@
         "response" : "language/expand-xform-en-multi-de-hard-response-valueSet.json"
       },
       {
+        "name" : "language-lookup-en-multi-none",
+        "description" : "$lookup on a code system with German designations, no language asked for: the English display",
+        "operation" : "lookup",
+        "request" : "language/lookup-en-multi-request-parameters.json",
+        "response" : "language/lookup-en-multi-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-de-header",
+        "description" : "$lookup with Accept-Language: de: the German display. Servers SHALL support the HTTP header as a way to choose the language, for $lookup as for $expand",
+        "operation" : "lookup",
+        "Accept-Language" : "de",
+        "request" : "language/lookup-en-multi-request-parameters.json",
+        "response" : "language/lookup-en-multi-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-de-param",
+        "description" : "$lookup with displayLanguage=de: the German display, the same as the header",
+        "operation" : "lookup",
+        "request" : "language/lookup-en-multi-de-param-request-parameters.json",
+        "response" : "language/lookup-en-multi-de-response-parameters.json"
+      },
+      {
         "name" : "language-xform-en-multi-de-default",
         "description" : "to be provided",
         "operation" : "expand",
