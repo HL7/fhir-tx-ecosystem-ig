@@ -5392,7 +5392,7 @@
     "name" : "case",
     "mode" : "general",
     "description" : "Test Case Sensitivity handling",
-    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-insensitive-hierarchy.json", "case/codesystem-case-sensitive-hierarchy.json", "case/valueset-case-ci-list.json", "case/valueset-case-ci-isa.json", "case/valueset-case-ci-isa-lower.json", "case/valueset-case-ci-property.json", "case/valueset-case-ci-exclude.json", "case/valueset-case-ci-list-lower.json", "case/valueset-case-cs-list.json" ],
+    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-insensitive-hierarchy.json", "case/codesystem-case-sensitive-hierarchy.json", "case/valueset-case-ci-list.json", "case/valueset-case-ci-isa.json", "case/valueset-case-ci-isa-lower.json", "case/valueset-case-ci-property.json", "case/valueset-case-ci-exclude.json", "case/valueset-case-ci-list-lower.json", "case/valueset-case-cs-list.json", "case/valueset-case-ci-active.json", "case/valueset-case-ci-in-lower.json", "case/valueset-case-ci-not-in-lower.json" ],
     "tests" : [
       {
         "name" : "case-insensitive-code1-1",
@@ -5544,6 +5544,42 @@
         "http-code" : "4xx",
         "request" : "case/case-cs-subsumes-other-case-request-parameters.json",
         "response" : "case/case-cs-subsumes-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-activeonly-other-case",
+        "description" : "A code system that is not case sensitive, a value set that lists Alpha and Beta, with activeOnly = true: alpha is in the value set, with normalized-code Alpha. The check that the concept is active must find it whatever the case it is written in",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-activeonly-other-case-request-parameters.json",
+        "response" : "case/case-ci-activeonly-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-active-vs-other-case",
+        "description" : "The same with a value set that includes only active codes (compose.inactive = false): alpha is in the value set, with normalized-code Alpha",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-active-vs-other-case-request-parameters.json",
+        "response" : "case/case-ci-active-vs-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-in-filter-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter concept in alpha (the filter's code in a different case): Alpha is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-in-filter-other-case-request-parameters.json",
+        "response" : "case/case-ci-in-filter-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-in-filter-expand-other-case",
+        "description" : "The same value set expanded: the expansion has Alpha",
+        "operation" : "expand",
+        "request" : "case/case-ci-in-filter-expand-other-case-request-parameters.json",
+        "response" : "case/case-ci-in-filter-expand-other-case-response-valueSet.json"
+      },{
+        "name" : "case-ci-not-in-filter-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter concept not-in alpha (the filter's code in a different case): Alpha is not in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-ci-not-in-filter-other-case-request-parameters.json",
+        "response" : "case/case-ci-not-in-filter-other-case-response-parameters.json"
+      },{
+        "name" : "case-ci-not-in-filter-expand-other-case",
+        "description" : "The same value set expanded: the expansion has Beta and Gamma (Alpha is left out; not-in leaves out only the codes it lists, so its child Beta is in)",
+        "operation" : "expand",
+        "request" : "case/case-ci-not-in-filter-expand-other-case-request-parameters.json",
+        "response" : "case/case-ci-not-in-filter-expand-other-case-response-valueSet.json"
       }
     ]
   },{
