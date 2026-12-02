@@ -5508,6 +5508,12 @@
         "request" : "case/case-ci-include-other-case-request-parameters.json",
         "response" : "case/case-ci-include-other-case-response-valueSet.json"
       },{
+        "name" : "case-ci-isa-filter-expand-other-case",
+        "description" : "A code system that is not case sensitive, a value set with the filter concept is-a alpha (the filter's code in a different case): the expansion has Alpha and Beta",
+        "operation" : "expand",
+        "request" : "case/case-ci-isa-filter-expand-other-case-request-parameters.json",
+        "response" : "case/case-ci-isa-filter-expand-other-case-response-valueSet.json"
+      },{
         "name" : "case-ci-subsumes-other-case",
         "description" : "A code system that is not case sensitive: alpha subsumes Beta",
         "operation" : "subsumes",
