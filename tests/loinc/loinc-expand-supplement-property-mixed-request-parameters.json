@@ -1,0 +1,19 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "url",
+    "valueUri" : "http://hl7.org/fhir/test/ValueSet/loinc-enumerated-lab"
+  },{
+    "name" : "useSupplement",
+    "valueCanonical" : "http://hl7.org/fhir/test/CodeSystem/loinc-supplement-properties|1.0.0"
+  },{
+    "name" : "property",
+    "valueString" : "COMPONENT"
+  },{
+    "name" : "property",
+    "valueString" : "localNote"
+  },{
+    "name" : "system-version",
+    "valueUri" : "http://loinc.org|2.83"
+  }]
+}

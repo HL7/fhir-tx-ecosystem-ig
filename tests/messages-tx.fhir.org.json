@@ -2230,5 +2230,222 @@
   },
   "version/coding-vnn-vsnn-force-multiple-response-outcome.json" : {
     "1" : "Multiple version overrides found for system http://hl7.org/fhir/test/CodeSystem/version: '1.0.0', '1.2.0'"
+  },
+  "modifiers/vs-root-expand-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-root-validate-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-compose-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-include-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.include[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-include-concept-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.include[0].concept[1] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-include-concept-designation-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.include[0].concept[0].designation[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-include-filter-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.include[0].filter[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-exclude-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.exclude[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-exclude-concept-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.compose.exclude[0].concept[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-expansion-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.expansion has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/vs-expansion-contains-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/modifiers|1.0.0 can't be processed: ValueSet.expansion.contains[1] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-root-lookup-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-root-expand-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-concept-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.concept[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-concept-nested-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.concept[0].concept[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-concept-designation-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.concept[0].designation[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-concept-property-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.concept[0].property[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-property-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.property[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-filter-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers|1.0.0 can't be processed: CodeSystem.filter[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-supplement-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers-supplement|1.0.0 can't be processed: CodeSystem.concept[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cs-supplement-designation-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/modifiers-supplement|1.0.0 can't be processed: CodeSystem.concept[0].designation[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-root-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-group-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap.group[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-element-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap.group[0].element[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-target-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap.group[0].element[0].target[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-dependson-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap.group[0].element[0].target[0].dependsOn[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/cm-unmapped-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/modifiers|1.0.0 can't be processed: ConceptMap.group[0].unmapped has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-expand-response.json" : {
+    "1" : "The request can't be processed: the parameter 'valueSet' at Parameters.parameter[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-validate-response.json" : {
+    "1" : "The request can't be processed: the parameter 'code' at Parameters.parameter[2] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-cs-validate-response.json" : {
+    "1" : "The request can't be processed: the parameter 'code' at Parameters.parameter[1] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-lookup-response.json" : {
+    "1" : "The request can't be processed: the parameter 'system' at Parameters.parameter[0] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-subsumes-response.json" : {
+    "1" : "The request can't be processed: the parameter 'codeB' at Parameters.parameter[2] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-translate-response.json" : {
+    "1" : "The request can't be processed: the parameter 'sourceCode' at Parameters.parameter[2] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-tx-resource-response.json" : {
+    "1" : "The request can't be processed: the parameter 'tx-resource' at Parameters.parameter[2] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "modifiers/param-unknown-response.json" : {
+    "1" : "The request can't be processed: the parameter 'x-unknown' at Parameters.parameter[1] has a modifier extension that isn't understood (http://hl7.org/fhir/test/StructureDefinition/unknown-modifier)"
+  },
+  "stored-expansion/refuse-lang-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with displayLanguage = '(none: the default, en)', but this request has displayLanguage = 'de', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-lang-made-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with displayLanguage = 'fr', but this request has displayLanguage = 'en', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-lang-vs-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with displayLanguage = 'de', but this request has displayLanguage = 'en', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-made-activeonly-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with activeOnly = 'true', but this request has activeOnly = 'false', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-made-notforui-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with excludeNotForUI = 'true', but this request has excludeNotForUI = 'false', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-made-postcoord-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with excludePostCoordinated = 'true', but this request has excludePostCoordinated = 'false', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-partial-total-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (4 of 10 codes), so the stored expansion can't be used for this request"
+  },
+  "stored-expansion/refuse-partial-offset-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (offset 2), so the stored expansion can't be used for this request"
+  },
+  "stored-expansion/refuse-made-filter-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with filter = 'gamma', but this request has filter = '', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-made-filter-other-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with filter = 'gamma', but this request has filter = 'alpha', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-property-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion with no property 'inactive', which this request asks for, so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-property-all-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion with no property '*', which this request asks for, so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-designations-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with includeDesignations = 'false', but this request has includeDesignations = 'true', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-designation-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion with no designation 'urn:ietf:bcp:47|de', which this request asks for, so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-force-version-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version 1.0.0 of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 2.0.0 (force-system-version), so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-check-version-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version 1.0.0 of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 2.0.0 (check-system-version), so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-system-version-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version 1.0.0 of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 2.0.0 (system-version), so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-version-unrecorded-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version (none recorded) of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 1.0.0 (force-system-version), so the stored expansion can't be used for it"
+  },
+  "stored-expansion/refuse-supplement-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion with no supplement 'http://hl7.org/fhir/test/CodeSystem/stored-expansion-supplement', which this request asks for, so the stored expansion can't be used for it"
+  },
+  "stored-expansion/compose-unavailable-refuse-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with activeOnly = 'true', but this request has activeOnly = 'false', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/import-refuse-lang-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with displayLanguage = '(none: the default, en)', but this request has displayLanguage = 'de', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/import-refuse-partial-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (4 of 10 codes), so the stored expansion can't be used for this request"
+  },
+  "stored-expansion/validate-not-member-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion#d' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0'",
+    "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion#d' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0'"
+  },
+  "stored-expansion/validate-inactive-response.json" : {
+    "1" : "The concept 'b' has a status of inactive and its use should be reviewed",
+    "2" : "The concept 'b' has a status of inactive and its use should be reviewed"
+  },
+  "stored-expansion/validate-inactive-activeonly-response.json" : {
+    "1" : "The concept 'b' is valid but is not active",
+    "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion#b' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0'",
+    "3" : "The concept 'b' has a status of inactive and its use should be reviewed",
+    "4" : "The concept 'b' has a status of inactive and its use should be reviewed; The concept 'b' is valid but is not active; The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion#b' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0'"
+  },
+  "stored-expansion/validate-refuse-partial-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (4 of 10 codes), so the stored expansion can't be used for this request"
+  },
+  "stored-expansion/validate-refuse-made-activeonly-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with activeOnly = 'true', but this request has activeOnly = 'false', so the stored expansion can't be used for it"
+  },
+  "stored-expansion/validate-refuse-version-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version 1.0.0 of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 2.0.0 (force-system-version), so the stored expansion can't be used for it"
+  },
+  "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-response-parameters.json" : {
+    "1" : "There is no display in the language 'fr' for the code 'grandchild' in http://hl7.org/fhir/test/CodeSystem/supplement-hierarchy|1.0.0, so the display is in the default language 'en'"
+  },
+  "ucum/validate-ucum-all-double-solidus-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#mg//dL' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'mg//dL' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#mg//dL' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'mg//dL' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-stray-close-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#m)' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'm)' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#m)' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'm)' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-two-annotations-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#m{a}{b}' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'm{a}{b}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#m{a}{b}' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'm{a}{b}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-signed-factor-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#m.-2' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'm.-2' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#m.-2' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'm.-2' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
   }
 }

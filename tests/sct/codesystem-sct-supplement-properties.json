@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "sct-supplement-properties",
+  "url" : "http://hl7.org/fhir/test/CodeSystem/sct-supplement-properties",
+  "version" : "1.0.0",
+  "name" : "SctSupplementProperties",
+  "title" : "SNOMED CT supplement with properties",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-03",
+  "publisher" : "FHIR Project",
+  "description" : "A supplement that defines properties of its own (localNote, a string, and localCategory, a code) and gives them to some codes. A server reports them, when they are asked for, in $expand and $lookup",
+  "content" : "supplement",
+  "supplements" : "http://snomed.info/sct",
+  "property" : [{
+    "code" : "localNote",
+    "uri" : "urn:hl7-org:fhir:test:supplement-property:localNote",
+    "description" : "A note about the code, from the supplement",
+    "type" : "string"
+  },{
+    "code" : "localCategory",
+    "uri" : "urn:hl7-org:fhir:test:supplement-property:localCategory",
+    "description" : "A local category for the code, from the supplement",
+    "type" : "code"
+  }],
+  "concept" : [{
+    "code" : "10200004",
+    "property" : [{
+      "code" : "localNote",
+      "valueString" : "Liver structure: a local note"
+    },{
+      "code" : "localCategory",
+      "valueCode" : "anatomy"
+    }]
+  },{
+    "code" : "51292008",
+    "property" : [{
+      "code" : "localNote",
+      "valueString" : "Hepatorenal syndrome: a local note"
+    }]
+  }]
+}

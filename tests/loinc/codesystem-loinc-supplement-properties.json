@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "loinc-supplement-properties",
+  "url" : "http://hl7.org/fhir/test/CodeSystem/loinc-supplement-properties",
+  "version" : "1.0.0",
+  "name" : "LoincSupplementProperties",
+  "title" : "LOINC supplement with properties",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-03",
+  "publisher" : "FHIR Project",
+  "description" : "A supplement that defines properties of its own (localNote, a string, and localCategory, a code) and gives them to some codes. A server reports them, when they are asked for, in $expand and $lookup",
+  "content" : "supplement",
+  "supplements" : "http://loinc.org",
+  "property" : [{
+    "code" : "localNote",
+    "uri" : "urn:hl7-org:fhir:test:supplement-property:localNote",
+    "description" : "A note about the code, from the supplement",
+    "type" : "string"
+  },{
+    "code" : "localCategory",
+    "uri" : "urn:hl7-org:fhir:test:supplement-property:localCategory",
+    "description" : "A local category for the code, from the supplement",
+    "type" : "code"
+  }],
+  "concept" : [{
+    "code" : "2160-0",
+    "property" : [{
+      "code" : "localNote",
+      "valueString" : "Creatinine: a local note"
+    },{
+      "code" : "localCategory",
+      "valueCode" : "renal"
+    }]
+  },{
+    "code" : "2345-7",
+    "property" : [{
+      "code" : "localNote",
+      "valueString" : "Glucose: a local note"
+    }]
+  }]
+}

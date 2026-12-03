@@ -1,0 +1,61 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "$optional$" : true,
+    "name" : "code",
+    "valueCode" : "2160-0"
+  },
+  {
+    "name" : "display",
+    "valueString" : "Creatinine [Mass/volume] in Serum or Plasma"
+  },
+  {
+    "name" : "name",
+    "valueString" : "$choice:LOINC|Logical Observation Identifier Names and Codes (LOINC)$"
+  },
+  {
+    "name" : "property",
+    "part" : [{
+      "name" : "code",
+      "valueCode" : "localCategory"
+    },
+    {
+      "name" : "value",
+      "valueCode" : "renal"
+    }]
+  },
+  {
+    "name" : "property",
+    "part" : [{
+      "name" : "code",
+      "valueCode" : "localNote"
+    },
+    {
+      "name" : "value",
+      "valueString" : "Creatinine: a local note"
+    }]
+  },
+  {
+    "$optional$" : true,
+    "name" : "system",
+    "valueUri" : "http://loinc.org"
+  },
+  {
+    "$optional$" : true,
+    "name" : "used-supplement",
+    "valueCanonical" : "https://terminology.dhp.uz/fhir/CodeSystem/loinc-supplement-uz|2.82"
+  },
+  {
+    "$optional$" : true,
+    "name" : "used-supplement",
+    "valueCanonical" : "http://fhir.de/CodeSystem/loinc-supplement-basis|0.9.13"
+  },
+  {
+    "name" : "used-supplement",
+    "valueCanonical" : "http://hl7.org/fhir/test/CodeSystem/loinc-supplement-properties|1.0.0"
+  },
+  {
+    "name" : "version",
+    "valueString" : "2.83"
+  }]
+}

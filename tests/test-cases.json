@@ -463,7 +463,9 @@
     "description" : "Testing out the various expansion parameters that the IG publisher makes use of",
     "setup" : ["simple/codesystem-simple.json", "simple/valueset-all.json", "simple/valueset-active.json", "simple/valueset-inactive.json", "simple/valueset-enumerated.json", "simple/valueset-filter-isa.json",
        "simple/valueset-filter-property.json", "simple/valueset-filter-regex.json", "extensions/codesystem-extensions.json", "extensions/codesystem-supplement.json", "extensions/valueset-extensions-enumerated.json",
-       "extensions/valueset-extensions-all.json", "extensions/valueset-extensions-all-ns.json"],
+       "extensions/valueset-extensions-all.json", "extensions/valueset-extensions-all-ns.json",
+       "parameters/codesystem-parameters-count.json", "parameters/valueset-parameters-count-all.json", "parameters/valueset-parameters-count-isa.json", "parameters/valueset-parameters-count-enum.json",
+       "parameters/valueset-parameters-count-overlap.json", "parameters/valueset-parameters-count-overlap-enum.json", "parameters/valueset-parameters-count-exclude.json"],
     "tests" :[
       {
         "name" : "parameters-expand-all-hierarchy",
@@ -696,6 +698,342 @@
         "http-code" : "4xx",
         "request" : "parameters/parameters-lookup-supplement-bad-request.json",
         "response" : "parameters/parameters-lookup-supplement-bad-response.json"
+      },{
+        "name" : "parameters-count-all-plain-count0",
+        "description" : "All of the count code system: count the codes (count=0), no status parameters. Expect 7 codes: a, b, c, c1, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-plain-full",
+        "description" : "All of the count code system: expand, no status parameters. Expect 7 codes: a, b, c, c1, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-active-count0",
+        "description" : "All of the count code system: count the codes (count=0), activeOnly. Expect 5 codes: a, c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-active-full",
+        "description" : "All of the count code system: expand, activeOnly. Expect 5 codes: a, c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-notforui-count0",
+        "description" : "All of the count code system: count the codes (count=0), excludeNotForUI. Expect 5 codes: a, b, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-notforui-full",
+        "description" : "All of the count code system: expand, excludeNotForUI. Expect 5 codes: a, b, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-both-count0",
+        "description" : "All of the count code system: count the codes (count=0), activeOnly and excludeNotForUI. Expect 4 codes: a, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-both-full",
+        "description" : "All of the count code system: expand, activeOnly and excludeNotForUI. Expect 4 codes: a, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-plain-count0",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: count the codes (count=0), no status parameters. Expect 4 codes: c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-plain-full",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: expand, no status parameters. Expect 4 codes: c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-active-count0",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: count the codes (count=0), activeOnly. Expect 4 codes: c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-active-full",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: expand, activeOnly. Expect 4 codes: c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-notforui-count0",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: count the codes (count=0), excludeNotForUI. Expect 3 codes: c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-notforui-full",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: expand, excludeNotForUI. Expect 3 codes: c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-both-count0",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: count the codes (count=0), activeOnly and excludeNotForUI. Expect 3 codes: c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-isa-both-full",
+        "description" : "is-a c (abstract), including e, a child of c by its parent property: expand, activeOnly and excludeNotForUI. Expect 3 codes: c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-isa-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-isa-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-plain-count0",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: count the codes (count=0), no status parameters. Expect 5 codes: a, b, c, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-plain-full",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: expand, no status parameters. Expect 5 codes: a, b, c, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-active-count0",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: count the codes (count=0), activeOnly. Expect 3 codes: a, c, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-active-full",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: expand, activeOnly. Expect 3 codes: a, c, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-notforui-count0",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: count the codes (count=0), excludeNotForUI. Expect 3 codes: a, b, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-notforui-full",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: expand, excludeNotForUI. Expect 3 codes: a, b, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-both-count0",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: count the codes (count=0), activeOnly and excludeNotForUI. Expect 2 codes: a, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-enum-both-full",
+        "description" : "Listed codes: a, b (inactive), c (abstract), d (inactive and abstract), e: expand, activeOnly and excludeNotForUI. Expect 2 codes: a, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-enum-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-enum-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-plain-count0",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: count the codes (count=0), no status parameters. Expect 7 codes: a, b, c, c1, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-plain-full",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: expand, no status parameters. Expect 7 codes: a, b, c, c1, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-active-count0",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: count the codes (count=0), activeOnly. Expect 5 codes: a, c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-active-full",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: expand, activeOnly. Expect 5 codes: a, c, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-notforui-count0",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: count the codes (count=0), excludeNotForUI. Expect 5 codes: a, b, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-notforui-full",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: expand, excludeNotForUI. Expect 5 codes: a, b, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-both-count0",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: count the codes (count=0), activeOnly and excludeNotForUI. Expect 4 codes: a, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-both-full",
+        "description" : "All of the code system, and is-a c again: the two includes overlap: expand, activeOnly and excludeNotForUI. Expect 4 codes: a, c1, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-plain-count0",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: count the codes (count=0), no status parameters. Expect 3 codes: a, b, c",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-plain-full",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: expand, no status parameters. Expect 3 codes: a, b, c",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-active-count0",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: count the codes (count=0), activeOnly. Expect 2 codes: a, c",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-active-full",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: expand, activeOnly. Expect 2 codes: a, c",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-notforui-count0",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: count the codes (count=0), excludeNotForUI. Expect 2 codes: a, b",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-notforui-full",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: expand, excludeNotForUI. Expect 2 codes: a, b",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-both-count0",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: count the codes (count=0), activeOnly and excludeNotForUI. Expect 1 code: a",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-overlap-enum-both-full",
+        "description" : "Two includes that list overlapping codes: a, b and b, c: expand, activeOnly and excludeNotForUI. Expect 1 code: a",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-overlap-enum-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-overlap-enum-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-plain-count0",
+        "description" : "All of the code system, but c1: count the codes (count=0), no status parameters. Expect 6 codes: a, b, c, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-plain-full",
+        "description" : "All of the code system, but c1: expand, no status parameters. Expect 6 codes: a, b, c, c2, d, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-active-count0",
+        "description" : "All of the code system, but c1: count the codes (count=0), activeOnly. Expect 4 codes: a, c, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-active-full",
+        "description" : "All of the code system, but c1: expand, activeOnly. Expect 4 codes: a, c, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-notforui-count0",
+        "description" : "All of the code system, but c1: count the codes (count=0), excludeNotForUI. Expect 4 codes: a, b, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-notforui-full",
+        "description" : "All of the code system, but c1: expand, excludeNotForUI. Expect 4 codes: a, b, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-both-count0",
+        "description" : "All of the code system, but c1: count the codes (count=0), activeOnly and excludeNotForUI. Expect 3 codes: a, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-exclude-both-full",
+        "description" : "All of the code system, but c1: expand, activeOnly and excludeNotForUI. Expect 3 codes: a, c2, e",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-exclude-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-exclude-both-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-plain-count0",
+        "description" : "All of the count code system, text filter gamma: count the codes (count=0), no status parameters. Expect 3 codes: c, c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-plain-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-plain-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-plain-full",
+        "description" : "All of the count code system, text filter gamma: expand, no status parameters. Expect 3 codes: c, c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-plain-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-plain-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-active-count0",
+        "description" : "All of the count code system, text filter gamma: count the codes (count=0), activeOnly. Expect 3 codes: c, c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-active-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-active-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-active-full",
+        "description" : "All of the count code system, text filter gamma: expand, activeOnly. Expect 3 codes: c, c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-active-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-active-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-notforui-count0",
+        "description" : "All of the count code system, text filter gamma: count the codes (count=0), excludeNotForUI. Expect 2 codes: c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-notforui-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-notforui-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-notforui-full",
+        "description" : "All of the count code system, text filter gamma: expand, excludeNotForUI. Expect 2 codes: c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-notforui-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-notforui-full-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-both-count0",
+        "description" : "All of the count code system, text filter gamma: count the codes (count=0), activeOnly and excludeNotForUI. Expect 2 codes: c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-both-count0-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-both-count0-response-valueSet.json"
+      },{
+        "name" : "parameters-count-all-filter-both-full",
+        "description" : "All of the count code system, text filter gamma: expand, activeOnly and excludeNotForUI. Expect 2 codes: c1, c2",
+        "operation" : "expand",
+        "request" : "parameters/parameters-count-all-filter-both-full-request-parameters.json",
+        "response" : "parameters/parameters-count-all-filter-both-full-response-valueSet.json"
       }
     ]
   },{
@@ -885,6 +1223,44 @@
         "operation" : "lookup",
         "request" : "language/lookup-en-multi-de-param-request-parameters.json",
         "response" : "language/lookup-en-multi-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-child-de-header",
+        "description" : "$lookup of a child concept, asking for its parent, with Accept-Language: de: the display, and the description of the parent, are German - a description is the display of that code, in the language asked for",
+        "operation" : "lookup",
+        "Accept-Language" : "de",
+        "request" : "language/lookup-en-multi-child-request-parameters.json",
+        "response" : "language/lookup-en-multi-child-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-child-de-param",
+        "description" : "The same with displayLanguage=de: the parent's description is German too, as the display is - however the language is asked for",
+        "operation" : "lookup",
+        "request" : "language/lookup-en-multi-child-de-param-request-parameters.json",
+        "response" : "language/lookup-en-multi-child-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-child-de-param-es-header",
+        "description" : "The same with displayLanguage=de and Accept-Language: es: the parameter decides the language of the display and of the description (both codes have Spanish designations, so a server that uses the header for one of them shows Spanish)",
+        "operation" : "lookup",
+        "Accept-Language" : "es",
+        "request" : "language/lookup-en-multi-child-de-param-request-parameters.json",
+        "response" : "language/lookup-en-multi-child-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-parent-de-header",
+        "description" : "$lookup of a concept with children, asking for them, with Accept-Language: de: the display, and the descriptions of the children, are German",
+        "operation" : "lookup",
+        "Accept-Language" : "de",
+        "request" : "language/lookup-en-multi-parent-request-parameters.json",
+        "response" : "language/lookup-en-multi-parent-de-response-parameters.json"
+      },
+      {
+        "name" : "language-lookup-en-multi-parent-de-param",
+        "description" : "The same with displayLanguage=de: the children's descriptions are German too",
+        "operation" : "lookup",
+        "request" : "language/lookup-en-multi-parent-de-param-request-parameters.json",
+        "response" : "language/lookup-en-multi-parent-de-response-parameters.json"
       },
       {
         "name" : "language-xform-en-multi-de-default",
@@ -1693,6 +2069,59 @@
         "operation" : "lookup",
         "request" : "extensions/lookup-supplements-hierarchy-grandchild-request-parameters.json",
         "response" : "extensions/lookup-supplements-hierarchy-grandchild-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-child-de",
+        "description" : "The child lookup again, with Accept-Language: de. The supplements are declared in English, with German and Dutch designations: the display is the German designation, and so are the descriptions of the parent and child properties - a description is a display of that code, in the language asked for, from the supplements in use as much as the display of the code looked up",
+        "operation" : "lookup",
+        "Accept-Language" : "de",
+        "request" : "extensions/lookup-supplements-hierarchy-child-de-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-child-de-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-child-nl",
+        "description" : "The same, with Accept-Language: nl: the display and the parent and child descriptions are the Dutch designations",
+        "operation" : "lookup",
+        "Accept-Language" : "nl",
+        "request" : "extensions/lookup-supplements-hierarchy-child-nl-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-child-nl-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-grandchild-nolang-fr",
+        "description" : "The grandchild with the supplement that has no language, and Accept-Language: fr: the supplement gives the parent (child) a French designation, which is the parent's description; its display (Kid) has no language, and French was asked for",
+        "operation" : "lookup",
+        "Accept-Language" : "fr",
+        "request" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-child-de-param",
+        "description" : "The child lookup with displayLanguage=de: the display and the parent and child descriptions are the German designations of the supplements, as with Accept-Language: de",
+        "operation" : "lookup",
+        "request" : "extensions/lookup-supplements-hierarchy-child-de-param-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-child-de-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-child-nl-param",
+        "description" : "The same with displayLanguage=nl: Dutch",
+        "operation" : "lookup",
+        "request" : "extensions/lookup-supplements-hierarchy-child-nl-param-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-child-nl-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-grandchild-nolang-fr-param",
+        "description" : "The grandchild with the supplement that has no language, and displayLanguage=fr: the parent's description is its French designation, as with Accept-Language: fr",
+        "operation" : "lookup",
+        "request" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-response-parameters.json"
+      },
+      {
+        "name" : "lookup-supplements-hierarchy-child-de-param-nl-header",
+        "description" : "The child lookup with displayLanguage=de and Accept-Language: nl: the parameter decides the language of the display and of the descriptions - German, not Dutch",
+        "operation" : "lookup",
+        "Accept-Language" : "nl",
+        "request" : "extensions/lookup-supplements-hierarchy-child-de-param-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-child-de-response-parameters.json"
       },
       {
         "name" : "validate-supplements-grandchild-wrong-display",
@@ -4589,6 +5018,656 @@
       }
     ]
   },{
+    "name" : "modifiers",
+    "mode" : "general",
+    "description" : "Modifier extensions: a resource or a parameter with a modifier extension the server doesn't understand can't be used, wherever the extension is - on the resource, any element in it, a resource it depends on (a code system or supplement), or a parameter of the request - and whether or not the operation reads that element: a modifier extension changes the meaning of what it's on, and there's nowhere in these resources where that doesn't matter. Each test presents the resources in the request with a made-up modifier extension in one place, to one operation, and the request is refused as an error in the request (4xx), with an issue that says where the extension is. The same requests without the extension succeed",
+    "tests" : [
+      {
+        "name" : "modifier-vs-root-expand",
+        "description" : "On the value set itself: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-root-expand-request.json",
+        "response" : "modifiers/vs-root-expand-response.json"
+      },{
+        "name" : "modifier-vs-root-validate",
+        "description" : "On the value set itself: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-root-validate-request.json",
+        "response" : "modifiers/vs-root-validate-response.json"
+      },{
+        "name" : "modifier-vs-compose",
+        "description" : "On ValueSet.compose: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-compose-request.json",
+        "response" : "modifiers/vs-compose-response.json"
+      },{
+        "name" : "modifier-vs-include",
+        "description" : "On an include: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-include-request.json",
+        "response" : "modifiers/vs-include-response.json"
+      },{
+        "name" : "modifier-vs-include-concept",
+        "description" : "On a concept an include lists (not the code asked about): $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-include-concept-request.json",
+        "response" : "modifiers/vs-include-concept-response.json"
+      },{
+        "name" : "modifier-vs-include-concept-designation",
+        "description" : "On a designation of a concept an include lists: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-include-concept-designation-request.json",
+        "response" : "modifiers/vs-include-concept-designation-response.json"
+      },{
+        "name" : "modifier-vs-include-filter",
+        "description" : "On a filter: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-include-filter-request.json",
+        "response" : "modifiers/vs-include-filter-response.json"
+      },{
+        "name" : "modifier-vs-exclude",
+        "description" : "On an exclude: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-exclude-request.json",
+        "response" : "modifiers/vs-exclude-response.json"
+      },{
+        "name" : "modifier-vs-exclude-concept",
+        "description" : "On a concept an exclude lists: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-exclude-concept-request.json",
+        "response" : "modifiers/vs-exclude-concept-response.json"
+      },{
+        "name" : "modifier-vs-expansion",
+        "description" : "On the expansion of a value set that has no compose: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-expansion-request.json",
+        "response" : "modifiers/vs-expansion-response.json"
+      },{
+        "name" : "modifier-vs-expansion-contains",
+        "description" : "On a code in the expansion of a value set that has no compose (not the code asked about): $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/vs-expansion-contains-request.json",
+        "response" : "modifiers/vs-expansion-contains-response.json"
+      },{
+        "name" : "modifier-cs-root-lookup",
+        "description" : "On the code system itself: $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-root-lookup-request.json",
+        "response" : "modifiers/cs-root-lookup-response.json"
+      },{
+        "name" : "modifier-cs-root-expand",
+        "description" : "On the code system a value set includes: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-root-expand-request.json",
+        "response" : "modifiers/cs-root-expand-response.json"
+      },{
+        "name" : "modifier-cs-concept",
+        "description" : "On a concept (not the code asked about): $validate-code on the code system: refused, because the modifier extension isn't understood",
+        "operation" : "cs-validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-concept-request.json",
+        "response" : "modifiers/cs-concept-response.json"
+      },{
+        "name" : "modifier-cs-concept-nested",
+        "description" : "On a concept nested under another (not the code asked about): $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-concept-nested-request.json",
+        "response" : "modifiers/cs-concept-nested-response.json"
+      },{
+        "name" : "modifier-cs-concept-designation",
+        "description" : "On a designation: $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-concept-designation-request.json",
+        "response" : "modifiers/cs-concept-designation-response.json"
+      },{
+        "name" : "modifier-cs-concept-property",
+        "description" : "On a concept's property value: $subsumes: refused, because the modifier extension isn't understood",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-concept-property-request.json",
+        "response" : "modifiers/cs-concept-property-response.json"
+      },{
+        "name" : "modifier-cs-property",
+        "description" : "On a property definition: $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-property-request.json",
+        "response" : "modifiers/cs-property-response.json"
+      },{
+        "name" : "modifier-cs-filter",
+        "description" : "On a filter definition: $expand of a value set with a filter: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-filter-request.json",
+        "response" : "modifiers/cs-filter-response.json"
+      },{
+        "name" : "modifier-cs-supplement",
+        "description" : "On a supplement the request uses: $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-supplement-request.json",
+        "response" : "modifiers/cs-supplement-response.json"
+      },{
+        "name" : "modifier-cs-supplement-designation",
+        "description" : "On a designation in a supplement the request uses: $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/cs-supplement-designation-request.json",
+        "response" : "modifiers/cs-supplement-designation-response.json"
+      },{
+        "name" : "modifier-cm-root",
+        "description" : "On the concept map itself: $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-root-request.json",
+        "response" : "modifiers/cm-root-response.json"
+      },{
+        "name" : "modifier-cm-group",
+        "description" : "On a group: $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-group-request.json",
+        "response" : "modifiers/cm-group-response.json"
+      },{
+        "name" : "modifier-cm-element",
+        "description" : "On an element: $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-element-request.json",
+        "response" : "modifiers/cm-element-response.json"
+      },{
+        "name" : "modifier-cm-target",
+        "description" : "On a target: $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-target-request.json",
+        "response" : "modifiers/cm-target-response.json"
+      },{
+        "name" : "modifier-cm-dependson",
+        "description" : "On a target's dependsOn: $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-dependson-request.json",
+        "response" : "modifiers/cm-dependson-response.json"
+      },{
+        "name" : "modifier-cm-unmapped",
+        "description" : "On a group's unmapped (for a code the map doesn't list): $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/cm-unmapped-request.json",
+        "response" : "modifiers/cm-unmapped-response.json"
+      },{
+        "name" : "modifier-param-expand",
+        "description" : "On a parameter (the value set): $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-expand-request.json",
+        "response" : "modifiers/param-expand-response.json"
+      },{
+        "name" : "modifier-param-validate",
+        "description" : "On a parameter (the code): $validate-code: refused, because the modifier extension isn't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-validate-request.json",
+        "response" : "modifiers/param-validate-response.json"
+      },{
+        "name" : "modifier-param-cs-validate",
+        "description" : "On a parameter (the code): $validate-code on a code system: refused, because the modifier extension isn't understood",
+        "operation" : "cs-validate-code",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-cs-validate-request.json",
+        "response" : "modifiers/param-cs-validate-response.json"
+      },{
+        "name" : "modifier-param-lookup",
+        "description" : "On a parameter (the system): $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-lookup-request.json",
+        "response" : "modifiers/param-lookup-response.json"
+      },{
+        "name" : "modifier-param-subsumes",
+        "description" : "On a parameter (codeB): $subsumes: refused, because the modifier extension isn't understood",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-subsumes-request.json",
+        "response" : "modifiers/param-subsumes-response.json"
+      },{
+        "name" : "modifier-param-translate",
+        "description" : "On a parameter (the source code): $translate: refused, because the modifier extension isn't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-translate-request.json",
+        "response" : "modifiers/param-translate-response.json"
+      },{
+        "name" : "modifier-param-tx-resource",
+        "description" : "On a tx-resource parameter (not the resource in it): $lookup: refused, because the modifier extension isn't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-tx-resource-request.json",
+        "response" : "modifiers/param-tx-resource-response.json"
+      },{
+        "name" : "modifier-param-unknown",
+        "description" : "On a parameter the operation doesn't define: $expand: refused, because the modifier extension isn't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "modifiers/param-unknown-request.json",
+        "response" : "modifiers/param-unknown-response.json"
+      }
+    ]
+  },{
+    "name" : "stored-expansion",
+    "mode" : "expansion-only",
+    "description" : "Stored expansions: a value set that has an expansion of its own (ValueSet.expansion) - here, sent in the request - is used only when its compose can't be (there isn't one, or a code system it includes isn't available), and then as an expansion made with the parameters it records (expansion.parameter; one that isn't there was the default). The request's count, offset, filter, activeOnly, excludeNotForUI and excludeNested are applied to it; the rest must match what it was made with - the display language (the value set's language, or the default, en, when it doesn't say), designations, properties, the code system versions it was made from, the supplements used - and one that is only part of an expansion, or was made with a filter, isn't the value set. When it can't answer the request, the request is refused (4xx): a stored expansion made some other way is not the answer. The same goes for a value set with a stored expansion that is imported, and for $validate-code, where only what decides membership must match (displays are checked against the code system)",
+    "tests" : [
+      {
+        "name" : "stored-expansion-expand-none",
+        "description" : "Nothing asked: all of the stored expansion, with its hierarchy",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-none-request.json",
+        "response" : "stored-expansion/expand-none-response.json"
+      },{
+        "name" : "stored-expansion-expand-count",
+        "description" : "count=1: the first code, and the total",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-count-request.json",
+        "response" : "stored-expansion/expand-count-response.json"
+      },{
+        "name" : "stored-expansion-expand-count-zero",
+        "description" : "count=0: just the total",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-count-zero-request.json",
+        "response" : "stored-expansion/expand-count-zero-response.json"
+      },{
+        "name" : "stored-expansion-expand-offset-count",
+        "description" : "offset=1, count=2: the second and third codes",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-offset-count-request.json",
+        "response" : "stored-expansion/expand-offset-count-response.json"
+      },{
+        "name" : "stored-expansion-expand-offset-past",
+        "description" : "offset past the end: no codes, and the total",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-offset-past-request.json",
+        "response" : "stored-expansion/expand-offset-past-response.json"
+      },{
+        "name" : "stored-expansion-expand-filter",
+        "description" : "filter=beta: the code whose display has it",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-filter-request.json",
+        "response" : "stored-expansion/expand-filter-response.json"
+      },{
+        "name" : "stored-expansion-expand-filter-parent",
+        "description" : "filter=gamma: both codes whose displays have it",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-filter-parent-request.json",
+        "response" : "stored-expansion/expand-filter-parent-response.json"
+      },{
+        "name" : "stored-expansion-expand-filter-none",
+        "description" : "filter=omega: no codes",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-filter-none-request.json",
+        "response" : "stored-expansion/expand-filter-none-response.json"
+      },{
+        "name" : "stored-expansion-expand-filter-count",
+        "description" : "filter=gamma, count=1",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-filter-count-request.json",
+        "response" : "stored-expansion/expand-filter-count-response.json"
+      },{
+        "name" : "stored-expansion-expand-activeonly",
+        "description" : "activeOnly: the inactive code left out",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-activeonly-request.json",
+        "response" : "stored-expansion/expand-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-expand-activeonly-false",
+        "description" : "activeOnly=false: all of it",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-activeonly-false-request.json",
+        "response" : "stored-expansion/expand-activeonly-false-response.json"
+      },{
+        "name" : "stored-expansion-expand-notforui",
+        "description" : "excludeNotForUI: the abstract code left out, and the code under it moved up",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-notforui-request.json",
+        "response" : "stored-expansion/expand-notforui-response.json"
+      },{
+        "name" : "stored-expansion-expand-nested",
+        "description" : "excludeNested: flat",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-nested-request.json",
+        "response" : "stored-expansion/expand-nested-response.json"
+      },{
+        "name" : "stored-expansion-expand-activeonly-notforui",
+        "description" : "activeOnly and excludeNotForUI together",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-activeonly-notforui-request.json",
+        "response" : "stored-expansion/expand-activeonly-notforui-response.json"
+      },{
+        "name" : "stored-expansion-expand-lang-en",
+        "description" : "displayLanguage=en: the default language, so it matches",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-lang-en-request.json",
+        "response" : "stored-expansion/expand-lang-en-response.json"
+      },{
+        "name" : "stored-expansion-expand-lang-en-us",
+        "description" : "displayLanguage=en-US: the default language, so it matches",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-lang-en-us-request.json",
+        "response" : "stored-expansion/expand-lang-en-us-response.json"
+      },{
+        "name" : "stored-expansion-expand-lang-vs",
+        "description" : "displayLanguage=de, and the value set's language is de: it matches",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-lang-vs-request.json",
+        "response" : "stored-expansion/expand-lang-vs-response.json"
+      },{
+        "name" : "stored-expansion-expand-lang-made",
+        "description" : "displayLanguage=fr, and the expansion was made with displayLanguage=fr: it matches",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-lang-made-request.json",
+        "response" : "stored-expansion/expand-lang-made-response.json"
+      },{
+        "name" : "stored-expansion-expand-made-activeonly",
+        "description" : "Made with activeOnly, and activeOnly is asked for",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-made-activeonly-request.json",
+        "response" : "stored-expansion/expand-made-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-expand-made-filter",
+        "description" : "Made with filter=gamma, and the same filter is asked for",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-made-filter-request.json",
+        "response" : "stored-expansion/expand-made-filter-response.json"
+      },{
+        "name" : "stored-expansion-expand-property",
+        "description" : "A property the stored expansion declares",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-property-request.json",
+        "response" : "stored-expansion/expand-property-response.json"
+      },{
+        "name" : "stored-expansion-expand-designations",
+        "description" : "includeDesignations, and the expansion was made with them",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-designations-request.json",
+        "response" : "stored-expansion/expand-designations-response.json"
+      },{
+        "name" : "stored-expansion-expand-force-version",
+        "description" : "force-system-version for the version it was made from",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-force-version-request.json",
+        "response" : "stored-expansion/expand-force-version-response.json"
+      },{
+        "name" : "stored-expansion-expand-check-version",
+        "description" : "check-system-version for the version it was made from",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-check-version-request.json",
+        "response" : "stored-expansion/expand-check-version-response.json"
+      },{
+        "name" : "stored-expansion-expand-supplement",
+        "description" : "useSupplement, and the expansion was made with it",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-supplement-request.json",
+        "response" : "stored-expansion/expand-supplement-response.json"
+      },{
+        "name" : "stored-expansion-refuse-lang",
+        "description" : "displayLanguage=de: the stored expansion is in the default language (en)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-lang-request.json",
+        "response" : "stored-expansion/refuse-lang-response.json"
+      },{
+        "name" : "stored-expansion-refuse-lang-made",
+        "description" : "displayLanguage=en, and the expansion was made with displayLanguage=fr",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-lang-made-request.json",
+        "response" : "stored-expansion/refuse-lang-made-response.json"
+      },{
+        "name" : "stored-expansion-refuse-lang-vs",
+        "description" : "displayLanguage=en, and the value set's language is de",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-lang-vs-request.json",
+        "response" : "stored-expansion/refuse-lang-vs-response.json"
+      },{
+        "name" : "stored-expansion-refuse-made-activeonly",
+        "description" : "Made with activeOnly: no inactive codes for a request that wants them",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-made-activeonly-request.json",
+        "response" : "stored-expansion/refuse-made-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-refuse-made-notforui",
+        "description" : "Made with excludeNotForUI: no abstract codes for a request that wants them",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-made-notforui-request.json",
+        "response" : "stored-expansion/refuse-made-notforui-response.json"
+      },{
+        "name" : "stored-expansion-refuse-made-postcoord",
+        "description" : "Made with excludePostCoordinated, for a request that wants post-coordinated codes",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-made-postcoord-request.json",
+        "response" : "stored-expansion/refuse-made-postcoord-response.json"
+      },{
+        "name" : "stored-expansion-refuse-partial-total",
+        "description" : "Only part of an expansion: fewer codes than the total",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-partial-total-request.json",
+        "response" : "stored-expansion/refuse-partial-total-response.json"
+      },{
+        "name" : "stored-expansion-refuse-partial-offset",
+        "description" : "Only part of an expansion: a page at an offset",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-partial-offset-request.json",
+        "response" : "stored-expansion/refuse-partial-offset-response.json"
+      },{
+        "name" : "stored-expansion-refuse-made-filter",
+        "description" : "Made with a filter, for a request with none",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-made-filter-request.json",
+        "response" : "stored-expansion/refuse-made-filter-response.json"
+      },{
+        "name" : "stored-expansion-refuse-made-filter-other",
+        "description" : "Made with one filter, for a request with another",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-made-filter-other-request.json",
+        "response" : "stored-expansion/refuse-made-filter-other-response.json"
+      },{
+        "name" : "stored-expansion-refuse-property",
+        "description" : "A property the stored expansion doesn't have",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-property-request.json",
+        "response" : "stored-expansion/refuse-property-response.json"
+      },{
+        "name" : "stored-expansion-refuse-property-all",
+        "description" : "property=*: all properties, which it can't be said to have",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-property-all-request.json",
+        "response" : "stored-expansion/refuse-property-all-response.json"
+      },{
+        "name" : "stored-expansion-refuse-designations",
+        "description" : "includeDesignations, and the expansion was made without them",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-designations-request.json",
+        "response" : "stored-expansion/refuse-designations-response.json"
+      },{
+        "name" : "stored-expansion-refuse-designation",
+        "description" : "A designation the expansion wasn't made with",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-designation-request.json",
+        "response" : "stored-expansion/refuse-designation-response.json"
+      },{
+        "name" : "stored-expansion-refuse-force-version",
+        "description" : "force-system-version for another version",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-force-version-request.json",
+        "response" : "stored-expansion/refuse-force-version-response.json"
+      },{
+        "name" : "stored-expansion-refuse-check-version",
+        "description" : "check-system-version for another version",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-check-version-request.json",
+        "response" : "stored-expansion/refuse-check-version-response.json"
+      },{
+        "name" : "stored-expansion-refuse-system-version",
+        "description" : "system-version for another version",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-system-version-request.json",
+        "response" : "stored-expansion/refuse-system-version-response.json"
+      },{
+        "name" : "stored-expansion-refuse-version-unrecorded",
+        "description" : "force-system-version, and the expansion records no version",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-version-unrecorded-request.json",
+        "response" : "stored-expansion/refuse-version-unrecorded-response.json"
+      },{
+        "name" : "stored-expansion-refuse-supplement",
+        "description" : "useSupplement, and the expansion wasn't made with it",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-supplement-request.json",
+        "response" : "stored-expansion/refuse-supplement-response.json"
+      },{
+        "name" : "stored-expansion-compose-available",
+        "description" : "With a compose whose code system is available: the compose is expanded, not the stored expansion (made with activeOnly)",
+        "operation" : "expand",
+        "request" : "stored-expansion/compose-available-request.json",
+        "response" : "stored-expansion/compose-available-response.json"
+      },{
+        "name" : "stored-expansion-compose-unavailable",
+        "description" : "With a compose whose code system isn't available: the stored expansion, with what's asked applied",
+        "operation" : "expand",
+        "request" : "stored-expansion/compose-unavailable-request.json",
+        "response" : "stored-expansion/compose-unavailable-response.json"
+      },{
+        "name" : "stored-expansion-compose-unavailable-refuse",
+        "description" : "With a compose whose code system isn't available, and a stored expansion that doesn't match",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/compose-unavailable-refuse-request.json",
+        "response" : "stored-expansion/compose-unavailable-refuse-response.json"
+      },{
+        "name" : "stored-expansion-import",
+        "description" : "An import of a value set with a stored expansion",
+        "operation" : "expand",
+        "request" : "stored-expansion/import-request.json",
+        "response" : "stored-expansion/import-response.json"
+      },{
+        "name" : "stored-expansion-import-activeonly",
+        "description" : "An import, with activeOnly: applied to the import",
+        "operation" : "expand",
+        "request" : "stored-expansion/import-activeonly-request.json",
+        "response" : "stored-expansion/import-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-import-filter",
+        "description" : "An import, with a filter: applied to the import",
+        "operation" : "expand",
+        "request" : "stored-expansion/import-filter-request.json",
+        "response" : "stored-expansion/import-filter-response.json"
+      },{
+        "name" : "stored-expansion-import-count",
+        "description" : "An import, with count",
+        "operation" : "expand",
+        "request" : "stored-expansion/import-count-request.json",
+        "response" : "stored-expansion/import-count-response.json"
+      },{
+        "name" : "stored-expansion-import-refuse-lang",
+        "description" : "An import, with a display language the stored expansion isn't in",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/import-refuse-lang-request.json",
+        "response" : "stored-expansion/import-refuse-lang-response.json"
+      },{
+        "name" : "stored-expansion-import-refuse-partial",
+        "description" : "An import of only part of an expansion",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/import-refuse-partial-request.json",
+        "response" : "stored-expansion/import-refuse-partial-response.json"
+      },{
+        "name" : "stored-expansion-validate-member",
+        "description" : "A code in the stored expansion",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-member-request.json",
+        "response" : "stored-expansion/validate-member-response.json"
+      },{
+        "name" : "stored-expansion-validate-not-member",
+        "description" : "A code in the code system, but not in the stored expansion",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-not-member-request.json",
+        "response" : "stored-expansion/validate-not-member-response.json"
+      },{
+        "name" : "stored-expansion-validate-inactive",
+        "description" : "An inactive code in the stored expansion",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-inactive-request.json",
+        "response" : "stored-expansion/validate-inactive-response.json"
+      },{
+        "name" : "stored-expansion-validate-inactive-activeonly",
+        "description" : "An inactive code, with activeOnly: not in the value set",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-inactive-activeonly-request.json",
+        "response" : "stored-expansion/validate-inactive-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-validate-lang",
+        "description" : "displayLanguage=de: displays are checked against the code system, so it doesn't matter",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-lang-request.json",
+        "response" : "stored-expansion/validate-lang-response.json"
+      },{
+        "name" : "stored-expansion-validate-refuse-partial",
+        "description" : "Only part of an expansion",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/validate-refuse-partial-request.json",
+        "response" : "stored-expansion/validate-refuse-partial-response.json"
+      },{
+        "name" : "stored-expansion-validate-refuse-made-activeonly",
+        "description" : "Made with activeOnly, for a request that doesn't want it",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/validate-refuse-made-activeonly-request.json",
+        "response" : "stored-expansion/validate-refuse-made-activeonly-response.json"
+      },{
+        "name" : "stored-expansion-validate-refuse-version",
+        "description" : "force-system-version for another version",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/validate-refuse-version-request.json",
+        "response" : "stored-expansion/validate-refuse-version-response.json"
+      }
+    ]
+  },{
     "name" : "deprecated",
     "mode" : "general",
     "description" : "Testing Deprecated+Withdrawn warnings",
@@ -6686,7 +7765,7 @@
       "loinc/valueset-filter-scale-type.json", "loinc/valueset-filter-list.json", "loinc/valueset-filter-prop-dockind-exists.json", "loinc/valueset-filter-no-method.json", "loinc/valueset-filter-classtype.json", "loinc/valueset-filter-classtype-in.json", "loinc/valueset-filter-classtype-in-names.json", "loinc/valueset-filter-prop-order-obs-in.json", "loinc/valueset-filter-prop-order-obs-in-case.json",
       "loinc/valueset-filter-answers-for1.json", "loinc/valueset-filter-answers-for2.json", "loinc/valueset-filter-answers-for3.json", "loinc/valueset-filter-answers-for4.json", "loinc/valueset-filter-answer-list.json", "loinc/valueset-filter-parent.json",
       "loinc/codesystem-loinc-supplement.json",
-      "loinc/valueset-filter-scale-type-part.json", "loinc/valueset-filter-class-scale.json", "loinc/valueset-filter-class-part-scale.json", "loinc/valueset-filter-method.json", "loinc/valueset-enumerated-lab.json", "loinc/valueset-enumerated-lab-compose-property.json"],
+      "loinc/valueset-filter-scale-type-part.json", "loinc/valueset-filter-class-scale.json", "loinc/valueset-filter-class-part-scale.json", "loinc/valueset-filter-method.json", "loinc/valueset-enumerated-lab.json", "loinc/valueset-enumerated-lab-compose-property.json", "loinc/codesystem-loinc-supplement-properties.json"],
     "tests" : [
       {
         "name" : "loinc-lookup-code",
@@ -7608,6 +8687,42 @@
         "operation" : "translate",
         "request" : "loinc/loinc-translate-sct-answer-request-parameters.json",
         "response" : "loinc/loinc-translate-sct-answer-response-parameters.json"
+      },{
+        "name" : "loinc-expand-supplement-property",
+        "description" : "A supplement in use (useSupplement) defines properties of its own (localNote, a string; localCategory, a code) and gives them to some of the codes. Asked for with the property parameter, they are returned on those codes, and declared in expansion.property with the uri the supplement defines them with",
+        "operation" : "expand",
+        "request" : "loinc/loinc-expand-supplement-property-request-parameters.json",
+        "response" : "loinc/loinc-expand-supplement-property-response-valueSet.json"
+      },{
+        "name" : "loinc-expand-supplement-property-mixed",
+        "description" : "A property of the code system and one the supplement in use defines, asked for together: each code has both (where it has a value), and both are declared",
+        "operation" : "expand",
+        "request" : "loinc/loinc-expand-supplement-property-mixed-request-parameters.json",
+        "response" : "loinc/loinc-expand-supplement-property-mixed-response-valueSet.json"
+      },{
+        "name" : "loinc-expand-supplement-property-not-asked",
+        "description" : "The supplement in use is applied, but its properties are not asked for: only the code system's property that is asked for is returned",
+        "operation" : "expand",
+        "request" : "loinc/loinc-expand-supplement-property-not-asked-request-parameters.json",
+        "response" : "loinc/loinc-expand-supplement-property-not-asked-response-valueSet.json"
+      },{
+        "name" : "loinc-lookup-supplement-property",
+        "description" : "$lookup with a supplement in use that defines properties of its own (localNote, a string; localCategory, a code): asked for with the property parameter, the supplement's values for the code are returned",
+        "operation" : "lookup",
+        "request" : "loinc/loinc-lookup-supplement-property-request-parameters.json",
+        "response" : "loinc/loinc-lookup-supplement-property-response-parameters.json"
+      },{
+        "name" : "loinc-lookup-supplement-property-mixed",
+        "description" : "$lookup asking for a property of the code system and one the supplement in use defines: both are returned",
+        "operation" : "lookup",
+        "request" : "loinc/loinc-lookup-supplement-property-mixed-request-parameters.json",
+        "response" : "loinc/loinc-lookup-supplement-property-mixed-response-parameters.json"
+      },{
+        "name" : "loinc-lookup-supplement-property-not-asked",
+        "description" : "$lookup with the supplement in use, asking only for a property of the code system: the supplement's properties are not returned",
+        "operation" : "lookup",
+        "request" : "loinc/loinc-lookup-supplement-property-not-asked-request-parameters.json",
+        "response" : "loinc/loinc-lookup-supplement-property-not-asked-response-parameters.json"
       }
     ]
   },{
@@ -7615,7 +8730,7 @@
     "mode" : "snomed",
     "description" : "This snomed tests are based on the testing subset in the tx-ecosystem IG github repo (see /tx-source)",
     "runner" : "7.0.6",
-    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json" ],
+    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json", "sct/codesystem-sct-supplement-properties.json" ],
     "tests" : [
       {
         "name" : "snomed-inactive-display-lenient",
@@ -8519,6 +9634,42 @@
         "operation" : "expand",
         "request" : "sct/expand-display-regex-nl-request.json",
         "response" : "sct/expand-display-regex-nl-response.json"
+      },{
+        "name" : "snomed-expand-supplement-property",
+        "description" : "A supplement in use (useSupplement) defines properties of its own (localNote, a string; localCategory, a code) and gives them to some of the codes. Asked for with the property parameter, they are returned on those codes, and declared in expansion.property with the uri the supplement defines them with",
+        "operation" : "expand",
+        "request" : "sct/expand-supplement-property-request.json",
+        "response" : "sct/expand-supplement-property-response.json"
+      },{
+        "name" : "snomed-expand-supplement-property-mixed",
+        "description" : "A property of the code system and one the supplement in use defines, asked for together: each code has both (where it has a value), and both are declared",
+        "operation" : "expand",
+        "request" : "sct/expand-supplement-property-mixed-request.json",
+        "response" : "sct/expand-supplement-property-mixed-response.json"
+      },{
+        "name" : "snomed-expand-supplement-property-not-asked",
+        "description" : "The supplement in use is applied, but its properties are not asked for: only the code system's property that is asked for is returned",
+        "operation" : "expand",
+        "request" : "sct/expand-supplement-property-not-asked-request.json",
+        "response" : "sct/expand-supplement-property-not-asked-response.json"
+      },{
+        "name" : "snomed-lookup-supplement-property",
+        "description" : "$lookup with a supplement in use that defines properties of its own (localNote, a string; localCategory, a code): asked for with the property parameter, the supplement's values for the code are returned",
+        "operation" : "lookup",
+        "request" : "sct/lookup-supplement-property-request.json",
+        "response" : "sct/lookup-supplement-property-response.json"
+      },{
+        "name" : "snomed-lookup-supplement-property-mixed",
+        "description" : "$lookup asking for a property of the code system and one the supplement in use defines: both are returned",
+        "operation" : "lookup",
+        "request" : "sct/lookup-supplement-property-mixed-request.json",
+        "response" : "sct/lookup-supplement-property-mixed-response.json"
+      },{
+        "name" : "snomed-lookup-supplement-property-not-asked",
+        "description" : "$lookup with the supplement in use, asking only for a property of the code system: the supplement's properties are not returned",
+        "operation" : "lookup",
+        "request" : "sct/lookup-supplement-property-not-asked-request.json",
+        "response" : "sct/lookup-supplement-property-not-asked-response.json"
       }
     ]
   },{
@@ -10570,6 +11721,48 @@
         "operation" : "validate-code",
         "request" : "ucum/validate-ucum-all-bad-request.json",
         "response" : "ucum/validate-ucum-all-bad-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-double-solidus",
+        "description" : "An invalid UCUM code: mg//dL - a '/' can only start the whole expression (UCUM 2.1 grammar), not follow another operator. A server that accepts it reads it as mg/dL",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-double-solidus-request.json",
+        "response" : "ucum/validate-ucum-all-double-solidus-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-stray-close",
+        "description" : "An invalid UCUM code: m) - a ')' that closes nothing",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-stray-close-request.json",
+        "response" : "ucum/validate-ucum-all-stray-close-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-two-annotations",
+        "description" : "An invalid UCUM code: m{a}{b} - a component has at most one annotation",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-two-annotations-request.json",
+        "response" : "ucum/validate-ucum-all-two-annotations-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-signed-factor",
+        "description" : "An invalid UCUM code: m.-2 - a number (factor) has no sign; only an exponent does (m-2)",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-signed-factor-request.json",
+        "response" : "ucum/validate-ucum-all-signed-factor-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotated-number",
+        "description" : "A valid UCUM code: /100{WBC} - the grammar has annotations only after a unit, but UCUM's common units have them after a number, so a server accepts this",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotated-number-request.json",
+        "response" : "ucum/validate-ucum-all-annotated-number-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotated-bracket",
+        "description" : "A valid UCUM code: g/(8.h){shift} - an annotation after a bracketed term, as in UCUM's common units",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotated-bracket-request.json",
+        "response" : "ucum/validate-ucum-all-annotated-bracket-response.json"
       },
       {
         "name" : "ucum-subsumes-equivalent",
