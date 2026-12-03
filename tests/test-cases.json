@@ -2112,8 +2112,8 @@
         "name" : "lookup-supplements-hierarchy-grandchild-nolang-fr-param",
         "description" : "The grandchild with the supplement that has no language, and displayLanguage=fr: the parent's description is its French designation, as with Accept-Language: fr",
         "operation" : "lookup",
-        "request" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-request-parameters.json",
-        "response" : "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-response-parameters.json"
+        "request" : "extensions/lookup-supplements-hierarchy-grandchild-fr-param-request-parameters.json",
+        "response" : "extensions/lookup-supplements-hierarchy-grandchild-fr-param-response-parameters.json"
       },
       {
         "name" : "lookup-supplements-hierarchy-child-de-param-nl-header",

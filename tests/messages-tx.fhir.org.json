@@ -2425,7 +2425,7 @@
   "stored-expansion/validate-refuse-version-response.json" : {
     "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with version 1.0.0 of http://hl7.org/fhir/test/CodeSystem/stored-expansion, but this request asks for version 2.0.0 (force-system-version), so the stored expansion can't be used for it"
   },
-  "extensions/lookup-supplements-hierarchy-grandchild-nolang-fr-param-response-parameters.json" : {
+  "extensions/lookup-supplements-hierarchy-grandchild-fr-param-response-parameters.json" : {
     "1" : "There is no display in the language 'fr' for the code 'grandchild' in http://hl7.org/fhir/test/CodeSystem/supplement-hierarchy|1.0.0, so the display is in the default language 'en'"
   },
   "ucum/validate-ucum-all-double-solidus-response.json" : {
