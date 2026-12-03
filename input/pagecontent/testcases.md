@@ -338,6 +338,7 @@ on unless it is turned off with `-mode !general`. The modes in use are:
 * `icf`: servers that support ICF (`http://hl7.org/fhir/sid/icf`) with its qualifier grammar - a category followed by `.` and the qualifiers its component takes (extent for `b`; extent, nature, localization for `s`; performance, capacity and two optional assistance qualifiers for `d`; a barrier after `.` or a facilitator after `+` for `e`) - and the qualifier `exists` and `qualified` `=` value set filters. The tests use version `2001a`
 * `mimetypes`: servers that support the mime types code system (BCP 13, `urn:ietf:bcp:13`)
 * `loinc`: servers that support LOINC, with the 2.83 release and its accessory files loaded
+* `expansion-only`: servers that use a value set's own expansion (`ValueSet.expansion`) when its compose can't be expanded (it has none, or a code system it includes isn't available) - as an expansion made with the parameters it records, applying a request's `count`, `offset`, `filter`, `activeOnly`, `excludeNotForUI` and `excludeNested` to it, and refusing (4xx) a request it can't answer
 * `tx.fhir.org`: tests that are specific to tx.fhir.org - either its own bugs, or operations 
   that are still being trialled there. No other server is expected to pass these
 * `flat`: servers that return a flat expansion rather than a hierarchical one. This mode 
