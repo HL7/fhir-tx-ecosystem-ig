@@ -4042,11 +4042,12 @@
       },
       {
         "name" : "vs-expand-v-n-check-request",
-        "description" : "version specific expand tests",
+        "description" : "version specific expand tests: check-system-version doesn't choose the version, so the default (1.2.0) is used, and fails the check",
         "operation" : "expand",
+        "http-code" : "4xx",
         "profile": "version/parameters-check-version.json",
         "request" : "version/vs-expand-v-n-request-parameters.json",
-        "response" : "version/vs-expand-v-n-check-response-valueSet.json"
+        "response" : "version/vs-expand-v-n-check-response-outcome.json"
       },
       {
         "name" : "vs-expand-v-w-check",
