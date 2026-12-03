@@ -59,7 +59,7 @@
             "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
             "code" : "this-code-not-in-vs"
           }],
-          "text" : "The provided code 'http://snomed.info/sct#260413007' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-all|5.0.0'"
+          "text" : "The provided code 'http://snomed.info/sct#260413007' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-all|5.0.0'"
         },
         "expression" : ["CodeableConcept.coding[1].code"]
       },
@@ -75,7 +75,7 @@
             "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
             "code" : "this-code-not-in-vs"
           }],
-          "text" : "The provided code 'http://snomed.info/sct#373067005' was not found in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-all|5.0.0'"
+          "text" : "The provided code 'http://snomed.info/sct#373067005' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-all|5.0.0'"
         },
         "expression" : ["CodeableConcept.coding[2].code"]
       }]
