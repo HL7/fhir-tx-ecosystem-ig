@@ -486,9 +486,10 @@
     "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.0' in the ValueSet include is different to the one in the value ('2.4.0')"
   },
   "version/code-vbb-vsnn-check-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
-    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')",
-    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')"
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
+    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.2.0' for the versionless include in the ValueSet include is different to the one in the value ('2.4.0')",
+    "4" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
   },
   "version/code-vbb-vsnn-default-response-parameters.json" : {
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
@@ -549,9 +550,10 @@
     "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.0' in the ValueSet include is different to the one in the value ('2.4.0')"
   },
   "version/codeableconcept-vbb-vsnn-check-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
-    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')",
-    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')"
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
+    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.2.0' for the versionless include in the ValueSet include is different to the one in the value ('2.4.0')",
+    "4" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
   },
   "version/codeableconcept-vbb-vsnn-default-response-parameters.json" : {
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
@@ -612,9 +614,10 @@
     "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.0' in the ValueSet include is different to the one in the value ('2.4.0')"
   },
   "version/coding-vbb-vsnn-check-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
-    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')",
-    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.0.x' resulting from the version '' in the ValueSet include is different to the one in the value ('2.4.0')"
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
+    "3" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version' version '1.2.0' for the versionless include in the ValueSet include is different to the one in the value ('2.4.0')",
+    "4" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0; The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
   },
   "version/coding-vbb-vsnn-default-response-parameters.json" : {
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version' version '2.4.0' could not be found, so the code cannot be validated. Valid versions: 1.0.0 or 1.2.0",
