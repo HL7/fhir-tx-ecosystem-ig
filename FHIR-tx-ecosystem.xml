@@ -103,6 +103,7 @@
 <artifact deprecated="true" id="CodeSystem/extension-style" key="CodeSystem-extension-style" name="Extension Style Codes"/>
 <artifact deprecated="true" id="StructureDefinition/extension-style" key="StructureDefinition-extension-style" name="Extension Style Extension"/>
 <artifact deprecated="true" id="ValueSet/extension-style" key="ValueSet-extension-style" name="Extension Style ValueSet"/>
+<artifact id="ValueSet/external-concept-properties" key="ValueSet-external-concept-properties" name="External Concept Properties"/>
 <artifact deprecated="true" id="Bundle/single-gaps-closed-indv-report01" key="Bundle-single-gaps-closed-indv-report01" name="Gaps Bundle Closed Individual MeasureReport01"/>
 <artifact deprecated="true" id="Bundle/single-gaps-closed-indv-report02" key="Bundle-single-gaps-closed-indv-report02" name="Gaps Bundle Closed Individual MeasureReport02"/>
 <artifact deprecated="true" id="Bundle/single-gaps-open-indv-report01" key="Bundle-single-gaps-open-indv-report01" name="Gaps Bundle Open Individual MeasureReports"/>

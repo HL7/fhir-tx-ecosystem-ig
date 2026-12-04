@@ -1,5 +1,18 @@
 == Suppressed Messages ==
 
 # Don't care about experimental
-
 MSG_EXPERIMENTAL
+MSG_DEPRECATED
+
+# unresolved Workgroup issue - but this is just a transient example
+VALIDATION_HL7_WG_URL
+VALIDATION_HL7_PUBLISHER_MISMATCH
+
+# this is never going to THO 
+CODESYSTEM_THO_CHECK
+
+# Illustrative text
+The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'Most requirements apply to every server. Some apply only to a server that supports a particular code system or a particular feature, and those are stated conditionally - "if a server supports X, then it SHALL …". In the test cases these conditional requirements are gated by a mode: a test gated on a mode you do not pass to the runner does not run, and does not count as either a pass or a failure. So a server declares which of these sections apply to it by which modes it asks to be tested in. See Modes.'
+
+# generated text
+The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: '$lookup with Accept-Language: de: the German display. Servers SHALL support the HTTP header as a way to choose the language, for $lookup as for $expand '
