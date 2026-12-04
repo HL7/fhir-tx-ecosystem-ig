@@ -1,8 +1,8 @@
 {
   "package-id": "hl7.fhir.uv.tx-ecosystem",
-  "version": "1.11.0",
-  "desc": "Updated documentation, many new tests based on bug-hunting in the old tests, and the servers",
-  "path": "http://hl7.org/fhir/uv/tx-ecosystem/1.11.0",
+  "version": "1.12.0",
+  "desc": "Many new and corrected tests (stored expansions, modifier extensions, case insensitivity, filters on built-in properties, supplements, invalid codes in value sets, value sets in ConceptMaps, language tags and NDC), unknown hosts and disabled registrations in the ecosystem API, and a new code system describing the properties of external code systems",
+  "path": "http://hl7.org/fhir/uv/tx-ecosystem/1.12.0",
   "status": "informative",
   "sequence": "Releases",
   "mode": "milestone"

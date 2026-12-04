@@ -6402,7 +6402,7 @@
       },
       {
         "name" : "known-properties-expand-deprecated-eq",
-        "description" : "A filter 'deprecated = true' on a property with a built-in meaning selects the deprecated concepts: retired and deprecated (status), and flagged-deprecated (deprecated property true)",
+        "description" : "A filter 'deprecated = true' on a property with a built-in meaning selects the deprecated concepts: deprecated (status), and flagged-deprecated (deprecated property true). retired is inactive, not deprecated",
         "operation" : "expand",
         "request" : "known-properties/expand-deprecated-eq-request-parameters.json",
         "response" : "known-properties/expand-deprecated-eq-response-valueSet.json"
