@@ -1500,6 +1500,177 @@
       }
     ]
   },{
+    "name" : "no-display",
+    "mode" : "general",
+    "description" : "Validating the display of a code that has no display, only other designations (synonyms): a display that is none of them is reported as such - there is no known display, and what the code does have - on every path (code, Coding, CodeableConcept; CodeSystem and ValueSet $validate-code; a code that is not in the value set)",
+    "setup" : ["no-display/codesystem-no-display.json", "no-display/valueset-no-display.json"],
+    "tests" : [
+      {
+        "name" : "no-display-cs-code",
+        "description" : "CodeSystem/$validate-code of a code with no display (only a German synonym) and a display that is none of its designations: not valid, and the error says there is no known display for the code, and names the synonym",
+        "operation" : "cs-validate-code",
+        "request" : "no-display/no-display-cs-code-request-parameters.json",
+        "response" : "no-display/no-display-cs-code-response-parameters.json"
+      },
+      {
+        "name" : "no-display-cs-coding",
+        "description" : "As no-display-cs-code, with a Coding",
+        "operation" : "cs-validate-code",
+        "request" : "no-display/no-display-cs-coding-request-parameters.json",
+        "response" : "no-display/no-display-cs-coding-response-parameters.json"
+      },
+      {
+        "name" : "no-display-cs-codeableconcept",
+        "description" : "As no-display-cs-code, with a CodeableConcept",
+        "operation" : "cs-validate-code",
+        "request" : "no-display/no-display-cs-codeableconcept-request-parameters.json",
+        "response" : "no-display/no-display-cs-codeableconcept-response-parameters.json"
+      },
+      {
+        "name" : "no-display-cs-synonym",
+        "description" : "The synonym of a code with no display, as its display: valid, with no issues",
+        "operation" : "cs-validate-code",
+        "request" : "no-display/no-display-cs-synonym-request-parameters.json",
+        "response" : "no-display/no-display-cs-synonym-response-parameters.json"
+      },
+      {
+        "name" : "no-display-vs-code",
+        "description" : "ValueSet/$validate-code of a code with no display, and a display that is none of its designations: not valid, and the error says there is no known display for the code",
+        "operation" : "validate-code",
+        "request" : "no-display/no-display-vs-code-request-parameters.json",
+        "response" : "no-display/no-display-vs-code-response-parameters.json"
+      },
+      {
+        "name" : "no-display-vs-coding-two",
+        "description" : "As no-display-vs-code, with a Coding, for a code with two synonyms: the warning names both",
+        "operation" : "validate-code",
+        "request" : "no-display/no-display-vs-coding-two-request-parameters.json",
+        "response" : "no-display/no-display-vs-coding-two-response-parameters.json"
+      },
+      {
+        "name" : "no-display-vs-codeableconcept",
+        "description" : "As no-display-vs-code, with a CodeableConcept",
+        "operation" : "validate-code",
+        "request" : "no-display/no-display-vs-codeableconcept-request-parameters.json",
+        "response" : "no-display/no-display-vs-codeableconcept-response-parameters.json"
+      },
+      {
+        "name" : "no-display-vs-not-in",
+        "description" : "A code with no display that is not in the value set, with a display that is none of its designations: not valid, with the error about the display as well",
+        "operation" : "validate-code",
+        "request" : "no-display/no-display-vs-not-in-request-parameters.json",
+        "response" : "no-display/no-display-vs-not-in-response-parameters.json"
+      }
+    ]
+  },{
+    "name" : "designation-display",
+    "mode" : "general",
+    "description" : "Displays in designations: a designation whose use is designation-usage#display is a display as much as the code's own display is, so it is a valid display, and a display that is not valid is told about it among the valid displays",
+    "setup" : ["designation-display/codesystem-designation-display.json", "designation-display/valueset-designation-display.json"],
+    "tests" : [
+      {
+        "name" : "designation-display-cs-wrong",
+        "description" : "A wrong display for a code with a display and a designation-usage#display designation: the error names both as the valid displays",
+        "operation" : "cs-validate-code",
+        "request" : "designation-display/designation-display-cs-wrong-request-parameters.json",
+        "response" : "designation-display/designation-display-cs-wrong-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-cs-alt",
+        "description" : "The designation-usage#display designation as the display: valid",
+        "operation" : "cs-validate-code",
+        "request" : "designation-display/designation-display-cs-alt-request-parameters.json",
+        "response" : "designation-display/designation-display-cs-alt-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-vs-wrong",
+        "description" : "As designation-display-cs-wrong, against a value set",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-vs-wrong-request-parameters.json",
+        "response" : "designation-display/designation-display-vs-wrong-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-vs-alt",
+        "description" : "As designation-display-cs-alt, against a value set, with a code",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-vs-alt-request-parameters.json",
+        "response" : "designation-display/designation-display-vs-alt-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-vs-cc-wrong",
+        "description" : "As designation-display-vs-wrong, with a CodeableConcept",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-vs-cc-wrong-request-parameters.json",
+        "response" : "designation-display/designation-display-vs-cc-wrong-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-lang-wrong",
+        "description" : "A wrong display for a code with a display and a German designation-usage#display designation: the error names both",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-lang-wrong-request-parameters.json",
+        "response" : "designation-display/designation-display-lang-wrong-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-lang-de",
+        "description" : "The German designation-usage#display designation as the display, with displayLanguage=de: valid, and it is the display returned",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-lang-de-request-parameters.json",
+        "response" : "designation-display/designation-display-lang-de-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-only-wrong",
+        "description" : "A wrong display for a code with no display of its own, only a designation-usage#display designation: that designation is its display, and the error names it",
+        "operation" : "validate-code",
+        "request" : "designation-display/designation-display-only-wrong-request-parameters.json",
+        "response" : "designation-display/designation-display-only-wrong-response-parameters.json"
+      }
+    ]
+  },{
+    "name" : "hierarchy-meaning",
+    "mode" : "general",
+    "description" : "CodeSystem.hierarchyMeaning and $subsumes: only an is-a hierarchy (or one whose meaning isn't stated) describes subsumption; for a code system whose hierarchy means something else, subsumption can't be tested",
+    "setup" : ["hierarchy-meaning/codesystem-hierarchy-none.json", "hierarchy-meaning/codesystem-hierarchy-is-a.json", "hierarchy-meaning/codesystem-hierarchy-part-of.json", "hierarchy-meaning/codesystem-hierarchy-grouped-by.json", "hierarchy-meaning/codesystem-hierarchy-classified-with.json"],
+    "tests" : [
+      {
+        "name" : "hierarchy-meaning-none-subsumes",
+        "description" : "No hierarchyMeaning: the hierarchy is is-a, and a code subsumes a code nested in it",
+        "operation" : "subsumes",
+        "request" : "hierarchy-meaning/hierarchy-meaning-none-subsumes-request-parameters.json",
+        "response" : "hierarchy-meaning/hierarchy-meaning-none-subsumes-response-parameters.json"
+      },
+      {
+        "name" : "hierarchy-meaning-is-a-subsumes",
+        "description" : "hierarchyMeaning is-a: a code subsumes a code nested in it",
+        "operation" : "subsumes",
+        "request" : "hierarchy-meaning/hierarchy-meaning-is-a-subsumes-request-parameters.json",
+        "response" : "hierarchy-meaning/hierarchy-meaning-is-a-subsumes-response-parameters.json"
+      },
+      {
+        "name" : "hierarchy-meaning-part-of-subsumes",
+        "description" : "hierarchyMeaning part-of: the hierarchy does not describe subsumption, so subsumption cannot be tested (4xx)",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "hierarchy-meaning/hierarchy-meaning-part-of-subsumes-request-parameters.json",
+        "response" : "hierarchy-meaning/hierarchy-meaning-part-of-subsumes-response-parameters.json"
+      },
+      {
+        "name" : "hierarchy-meaning-grouped-by-subsumes",
+        "description" : "hierarchyMeaning grouped-by: subsumption cannot be tested (4xx)",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "hierarchy-meaning/hierarchy-meaning-grouped-by-subsumes-request-parameters.json",
+        "response" : "hierarchy-meaning/hierarchy-meaning-grouped-by-subsumes-response-parameters.json"
+      },
+      {
+        "name" : "hierarchy-meaning-classified-with-subsumes",
+        "description" : "hierarchyMeaning classified-with: subsumption cannot be tested (4xx)",
+        "operation" : "subsumes",
+        "http-code" : "4xx",
+        "request" : "hierarchy-meaning/hierarchy-meaning-classified-with-subsumes-request-parameters.json",
+        "response" : "hierarchy-meaning/hierarchy-meaning-classified-with-subsumes-response-parameters.json"
+      }
+    ]
+  },{
     "name" : "global-lang-pack",
     "mode" : "general",
     "description" : "Global language packs: a language pack (codesystem-supplement-type = lang-pack) marked with codesystem-supplement-global = true is used for the code system it supplements whether or not it is referenced; any other supplement is only used when it is referenced",
@@ -11977,6 +12148,48 @@
         "http-code" : "4xx",
         "request" : "mimetypes/mimetype-subsumes-invalid-code-request.json",
         "response" : "mimetypes/mimetype-subsumes-invalid-code-response.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-empty-param-name",
+        "description" : "A parameter with no name is not a media type (RFC 9110 section 8.3.1: parameter-name is a token)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-empty-param-name-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-empty-param-name-response-parameters.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-param-no-value",
+        "description" : "A parameter with no = and value is not a media type (RFC 9110 section 8.3.1)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-param-no-value-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-param-no-value-response-parameters.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-unclosed-quote",
+        "description" : "A quoted parameter value that is never closed is not a media type (RFC 9110 section 5.6.4)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-unclosed-quote-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-unclosed-quote-response-parameters.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-unquoted-uri",
+        "description" : "A parameter value with characters a token cannot have (here \":\" and \"/\") must be quoted (RFC 9110 section 8.3.1)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-unquoted-uri-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-unquoted-uri-response-parameters.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-space-in-type",
+        "description" : "There is no whitespace between the type, the \"/\" and the subtype (RFC 9110 section 8.3.1)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-space-in-type-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-space-in-type-response-parameters.json"
+      },
+      {
+        "name" : "mimetype-cs-validate-quoted-semicolon",
+        "description" : "A \";\" inside a quoted parameter value is part of the value, not a parameter separator: the code has two parameters, and its normal form sorts them (RFC 9110 section 5.6.4)",
+        "operation" : "cs-validate-code",
+        "request" : "mimetypes/mimetype-cs-validate-quoted-semicolon-request-parameters.json",
+        "response" : "mimetypes/mimetype-cs-validate-quoted-semicolon-response-parameters.json"
       },
       {
         "name" : "mimetype-filter-base-type-in",

@@ -2447,5 +2447,52 @@
     "1" : "The provided code 'http://unitsofmeasure.org#m.-2' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
     "2" : "Unknown code 'm.-2' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
     "3" : "The provided code 'http://unitsofmeasure.org#m.-2' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'm.-2' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "no-display/no-display-cs-code-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn. There is no known display for this code (for the language(s) '--'), only the designation 'Deutsches Synonym' (de)"
+  },
+  "no-display/no-display-cs-codeableconcept-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn. There is no known display for this code (for the language(s) '--'), only the designation 'Deutsches Synonym' (de)"
+  },
+  "no-display/no-display-cs-coding-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn. There is no known display for this code (for the language(s) '--'), only the designation 'Deutsches Synonym' (de)"
+  },
+  "no-display/no-display-vs-code-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn. There is no known display for this code (for the language(s) '--'), only the designation 'Deutsches Synonym' (de)"
+  },
+  "no-display/no-display-vs-codeableconcept-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn. There is no known display for this code (for the language(s) '--'), only the designation 'Deutsches Synonym' (de)"
+  },
+  "no-display/no-display-vs-coding-two-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn2. There is no known display for this code (for the language(s) '--'), only 2 designations: 'Synonym eins' (de) or 'Synonym zwei' (de)"
+  },
+  "no-display/no-display-vs-not-in-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn3. There is no known display for this code (for the language(s) '--'), only the designation 'Drittes Synonym' (de)",
+    "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/no-display#syn3 ('Wrong')' is not in the value set 'http://hl7.org/fhir/test/ValueSet/no-display|1.0.0'",
+    "3" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/no-display#syn3 ('Wrong')' is not in the value set 'http://hl7.org/fhir/test/ValueSet/no-display|1.0.0'; Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/no-display#syn3. There is no known display for this code (for the language(s) '--'), only the designation 'Drittes Synonym' (de)"
+  },
+  "designation-display/designation-display-cs-wrong-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/designation-display#beta. Valid display is one of 2 choices: 'Beta' or 'Beta alt' (for the language(s) '--')"
+  },
+  "designation-display/designation-display-lang-wrong-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/designation-display#gamma. Valid display is one of 2 choices: 'Gamma' or 'Gamma (de)' (de) (for the language(s) '--')"
+  },
+  "designation-display/designation-display-only-wrong-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/designation-display#delta. Valid display is 'Delta alt' (for the language(s) '--')"
+  },
+  "designation-display/designation-display-vs-cc-wrong-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/designation-display#beta. Valid display is one of 2 choices: 'Beta' or 'Beta alt' (for the language(s) '--')"
+  },
+  "designation-display/designation-display-vs-wrong-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Wrong' for http://hl7.org/fhir/test/CodeSystem/designation-display#beta. Valid display is one of 2 choices: 'Beta' or 'Beta alt' (for the language(s) '--')"
+  },
+  "hierarchy-meaning/hierarchy-meaning-classified-with-subsumes-response-parameters.json" : {
+    "1" : "The CodeSystem 'http://hl7.org/fhir/test/CodeSystem/hierarchy-classified-with|1.0.0' has hierarchyMeaning = classified-with, so its hierarchy does not describe subsumption, and subsumption cannot be tested"
+  },
+  "hierarchy-meaning/hierarchy-meaning-grouped-by-subsumes-response-parameters.json" : {
+    "1" : "The CodeSystem 'http://hl7.org/fhir/test/CodeSystem/hierarchy-grouped-by|1.0.0' has hierarchyMeaning = grouped-by, so its hierarchy does not describe subsumption, and subsumption cannot be tested"
+  },
+  "hierarchy-meaning/hierarchy-meaning-part-of-subsumes-response-parameters.json" : {
+    "1" : "The CodeSystem 'http://hl7.org/fhir/test/CodeSystem/hierarchy-part-of|1.0.0' has hierarchyMeaning = part-of, so its hierarchy does not describe subsumption, and subsumption cannot be tested"
   }
 }
