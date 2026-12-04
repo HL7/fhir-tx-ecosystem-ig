@@ -1,0 +1,47 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "code",
+    "valueCode" : "text/plain; z=\"a;b=c\"; a=1"
+  },
+  {
+    "name" : "display",
+    "valueString" : "text/plain; a=1; z=\"a;b=c\""
+  },
+  {
+    "name" : "issues",
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "issue" : [{
+        "$optional-properties$" : ["expression", "location"],
+        "extension" : [{
+          "$optional$" : "!tx.fhir.org",
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueString" : "CODE_NOT_IN_NORMAL_FORM"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+            "code" : "code-rule"
+          }],
+          "text" : "$fragments:text/plain; z=\"a;b=c\"; a=1|text/plain; a=1; z=\"a;b=c\"$"
+        },
+        "expression" : ["code"]
+      }]
+    }
+  },
+  {
+    "name" : "normalized-code",
+    "valueCode" : "text/plain; a=1; z=\"a;b=c\""
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "system",
+    "valueUri" : "urn:ietf:bcp:13"
+  }]
+}
