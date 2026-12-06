@@ -2360,6 +2360,9 @@
   "stored-expansion/refuse-partial-offset-response.json" : {
     "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (offset 2), so the stored expansion can't be used for this request"
   },
+  "stored-expansion/refuse-partial-count-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion that is only part of its expansion (4 codes, made with count 4), so the stored expansion can't be used for this request"
+  },
   "stored-expansion/refuse-made-filter-response.json" : {
     "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion|1.0.0 has a stored expansion made with filter = 'gamma', but this request has filter = '', so the stored expansion can't be used for it"
   },
@@ -2494,5 +2497,8 @@
   },
   "hierarchy-meaning/hierarchy-meaning-part-of-subsumes-response-parameters.json" : {
     "1" : "The CodeSystem 'http://hl7.org/fhir/test/CodeSystem/hierarchy-part-of|1.0.0' has hierarchyMeaning = part-of, so its hierarchy does not describe subsumption, and subsumption cannot be tested"
+  },
+  "stored-expansion/sct-edition-other-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion-sct|1.0.0 has a stored expansion made with version http://snomed.info/sct/32506021000036107/version/20261130 of http://snomed.info/sct, but this request asks for version http://snomed.info/sct/900000000000207008 (system-version), so the stored expansion can't be used for it"
   }
 }

@@ -4,6 +4,13 @@ All notable changes to this IG will be documented in this file. The format is ba
 
 Up to 1.10.0, this history covered the terminology tests, and was maintained on the Test Case History page in the IG; before 1.7.5, no reliable version history was maintained.
 
+
+## [work in progress]
+
+### Ecosystem and IG
+
+### Test Cases
+
 ## [1.12.0] - 2026-12-04
 
 ### Ecosystem and IG

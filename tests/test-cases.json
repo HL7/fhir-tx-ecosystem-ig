@@ -4762,7 +4762,7 @@
         "overload/valueset-overload-all.json", "overload/valueset-overload-all-versioned.json", "overload/valueset-overload-all-merged.json",
         "overload/valueset-overload-exclude.json", "overload/valueset-overload-exclude-versioned.json", "overload/valueset-overload-exclude-merged.json",
         "overload/valueset-overload-enum-good.json", "overload/valueset-overload-enum-bad.json", "overload/valueset-overload-exclude-enum.json",
-        "overload/valueset-overload-mixed.json"
+        "overload/valueset-overload-mixed.json", "overload/valueset-overload-sysver-default.json"
       ],
     "tests" : [
       {
@@ -4871,6 +4871,20 @@
         "operation" : "expand",
         "request" : "overload/overload-expand-all-sysver-request.json",
         "response" :  "overload/overload-expand-all-sysver-response.json"
+      },
+      {
+        "name" : "expand-sysver-vs",
+        "description" : "Expands a value set whose compose declares a system-version default (v1) for an unversioned include. The value set's own default applies",
+        "operation" : "expand",
+        "request" : "overload/overload-expand-sysver-vs-request.json",
+        "response" : "overload/overload-expand-sysver-vs-response.json"
+      },
+      {
+        "name" : "expand-sysver-vs-override",
+        "description" : "The same value set, with a request system-version (v2) for the same system. The request's default replaces the value set's: it is not a second default (SYSTEM_VERSION_MULTIPLE_DEFAULT)",
+        "operation" : "expand",
+        "request" : "overload/overload-expand-sysver-vs-override-request.json",
+        "response" : "overload/overload-expand-sysver-vs-override-response.json"
       },
       {
         "name" : "expand-exclude-enum",
@@ -5443,7 +5457,7 @@
   },{
     "name" : "stored-expansion",
     "mode" : "general",
-    "description" : "Stored expansions: a value set that has an expansion of its own (ValueSet.expansion) - here, sent in the request - is used only when its compose can't be (there isn't one, or a code system it includes isn't available), and then as an expansion made with the parameters it records (expansion.parameter; one that isn't there was the default). The request's count, offset, filter, activeOnly, excludeNotForUI and excludeNested are applied to it; the rest must match what it was made with - the display language (the value set's language, or the default, en, when it doesn't say), designations, properties, the code system versions it was made from, the supplements used - and one that is only part of an expansion, or was made with a filter, isn't the value set. When it can't answer the request, the request is refused (4xx): a stored expansion made some other way is not the answer. The same goes for a value set with a stored expansion that is imported, and for $validate-code, where only what decides membership must match (displays are checked against the code system)",
+    "description" : "Stored expansions: a value set that has an expansion of its own (ValueSet.expansion) - here, sent in the request - is used only when its compose can't be (there isn't one, or a code system it includes isn't available), and then as an expansion made with the parameters it records (expansion.parameter; one that isn't there was the default). The request's count, offset, filter, activeOnly, excludeNotForUI and excludeNested are applied to it; the rest must match what it was made with - the display language (the value set's language, or the default, en, when it doesn't say), designations, properties, the code system versions it was made from (a version parameter for a code system it has nothing from doesn't apply), the supplements used - and one that is only part of an expansion, or was made with a filter, isn't the value set. When it can't answer the request, the request is refused (4xx): a stored expansion made some other way is not the answer. The same goes for a value set with a stored expansion that is imported, and for $validate-code, where only what decides membership must match (displays are checked against the code system)",
     "tests" : [
       {
         "name" : "stored-expansion-expand-none",
@@ -5595,6 +5609,13 @@
         "operation" : "expand",
         "request" : "stored-expansion/expand-supplement-request.json",
         "response" : "stored-expansion/expand-supplement-response.json"
+      },
+      {
+        "name" : "stored-expansion-expand-version-other-system",
+        "description" : "system-version for a code system the stored expansion has nothing from (SNOMED CT): it doesn't apply",
+        "operation" : "expand",
+        "request" : "stored-expansion/expand-version-other-system-request.json",
+        "response" : "stored-expansion/expand-version-other-system-response.json"
       },{
         "name" : "stored-expansion-refuse-lang",
         "description" : "displayLanguage=de: the stored expansion is in the default language (en)",
@@ -5651,6 +5672,14 @@
         "http-code" : "4xx",
         "request" : "stored-expansion/refuse-partial-offset-request.json",
         "response" : "stored-expansion/refuse-partial-offset-response.json"
+      },
+      {
+        "name" : "stored-expansion-refuse-partial-count",
+        "description" : "Only part of an expansion: no total, and it has as many codes as the count it was made with",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/refuse-partial-count-request.json",
+        "response" : "stored-expansion/refuse-partial-count-response.json"
       },{
         "name" : "stored-expansion-refuse-made-filter",
         "description" : "Made with a filter, for a request with none",
@@ -5721,6 +5750,28 @@
         "http-code" : "4xx",
         "request" : "stored-expansion/refuse-version-unrecorded-request.json",
         "response" : "stored-expansion/refuse-version-unrecorded-response.json"
+      },
+      {
+        "name" : "stored-expansion-system-version-pinned",
+        "description" : "system-version for another version, and the value set's compose fixes the version (its code system isn't available): system-version is a default, so it doesn't apply",
+        "operation" : "expand",
+        "request" : "stored-expansion/system-version-pinned-request.json",
+        "response" : "stored-expansion/system-version-pinned-response.json"
+      },
+      {
+        "name" : "stored-expansion-sct-edition",
+        "description" : "system-version naming a SNOMED CT edition, and the expansion was made from a version of that edition: it matches",
+        "operation" : "expand",
+        "request" : "stored-expansion/sct-edition-request.json",
+        "response" : "stored-expansion/sct-edition-response.json"
+      },
+      {
+        "name" : "stored-expansion-sct-edition-other",
+        "description" : "system-version naming another SNOMED CT edition",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "stored-expansion/sct-edition-other-request.json",
+        "response" : "stored-expansion/sct-edition-other-response.json"
       },{
         "name" : "stored-expansion-refuse-supplement",
         "description" : "useSupplement, and the expansion wasn't made with it",
@@ -5815,6 +5866,13 @@
         "operation" : "validate-code",
         "request" : "stored-expansion/validate-lang-request.json",
         "response" : "stored-expansion/validate-lang-response.json"
+      },
+      {
+        "name" : "stored-expansion-validate-version-other-system",
+        "description" : "system-version for a code system the stored expansion has nothing from (SNOMED CT): it doesn't apply",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-version-other-system-request.json",
+        "response" : "stored-expansion/validate-version-other-system-response.json"
       },{
         "name" : "stored-expansion-validate-refuse-partial",
         "description" : "Only part of an expansion",
