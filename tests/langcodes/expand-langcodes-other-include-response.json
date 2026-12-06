@@ -1,0 +1,47 @@
+{
+  "$optional-properties$": [ "id", "date", "publisher", "compose" ],
+  "resourceType": "ValueSet",
+  "id": "$id$",
+  "status": "active",
+  "expansion": {
+    "$optional-properties$": [ "id", "offset" ],
+    "id": "$id$",
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
+      "valueBoolean" : true
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed-reason",
+      "valueString" : "The code System 'urn:ietf:bcp:47' has a grammar and so has infinite members. This extension is based on http://terminology.hl7.org/ValueSet/Languages"
+    }],
+    "parameter" : [{
+      "name" : "count",
+      "valueInteger" : 3
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "http://hl7.org/fhir/test/CodeSystem/langcodes-other|1.0.0"
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "urn:ietf:bcp:47"
+    }],
+    "contains" : [{
+      "system" : "http://hl7.org/fhir/test/CodeSystem/langcodes-other",
+      "code" : "a",
+      "display" : "Apple"
+    },
+    {
+      "system" : "urn:ietf:bcp:47",
+      "code" : "aa",
+      "display" : "Afar"
+    },
+    {
+      "system" : "urn:ietf:bcp:47",
+      "code" : "ab",
+      "display" : "Abkhazian"
+    }]
+  }
+}

@@ -9,7 +9,11 @@ Up to 1.10.0, this history covered the terminology tests, and was maintained on 
 
 ### Ecosystem and IG
 
+* What a server's TerminologyCapabilities means: a code system (version) listed there is supported - the server can perform `$validate-code` on it - whatever `TerminologyCapabilities.codeSystem.content` says (this is what Ontoserver already means by it). Servers SHALL list only the code systems and versions they support, and so SHALL NOT list ones they have only as `not-present`, `example` or `supplement` CodeSystem resources. Server choice no longer passes over a candidate because of the content it reports: content is only used to prefer a server with the whole code system over one with a `fragment` (see [Requirements](requirements.html) and [Server Choice](ecosystem-api.html#server-choice))
+
 ### Test Cases
+
+* Unknown code systems in a CodeableConcept (validation suite, reported by the Ontoserver team): every unknown system is reported, not just the first - an issue at each coding's system, and each system once in `x-caused-by-unknown-system` (when it may be why the result is false) or `x-unknown-system` (when the result is false anyway). On CodeSystem `$validate-code` with no `url`, the code system is the one of the first coding whose system is known, so the order of the codings doesn't change the answer. Two unknown systems, the same one twice, unknown then known and known then unknown, and an unknown system next to an unknown code; and on ValueSet `$validate-code`, the same against a value set that doesn't include the unknown systems and one that does (`validation-unknown-systems-*`, 10 tests). New setup resource `validation/valueset-unknown-systems.json`. The test runner (TxTesterSorters) now sorts repeated `x-caused-by-unknown-system` and `x-unknown-system` parameters by value, so the order a server lists them in doesn't matter
 
 ## [1.12.0] - 2026-12-04
 

@@ -125,7 +125,9 @@ Servers are encouraged to make all the code systems that they support available 
 they do not have to, and code systems such as SNOMED CT and LOINC often are not. But they must be listed in the 
 TerminologyCapabilities statement so that the ecosystem knows which code systems the server supports.
 
-* §The TerminologyCapabilities SHALL list all the predefined code systems that the server supports in `TerminologyCapabilities.codeSystem.uri`, and all the versions in `TerminologyCapabilities.codeSystem.version.code`. Code systems SHALL be listed here whether or not they are available through code system search §
+* §The TerminologyCapabilities SHALL list all the predefined code systems that the server supports in `TerminologyCapabilities.codeSystem.uri`, and all the versions in `TerminologyCapabilities.codeSystem.version.code`, and only those: a code system (version) is supported if the server can perform `$validate-code` on it. Code systems SHALL be listed here whether or not they are available through code system search §
+  * The ecosystem treats a code system (version) listed here as supported, whatever `TerminologyCapabilities.codeSystem.content` says. So a server that has only a stub CodeSystem resource (`content = not-present`) for a code system it supports some other way lists it, and a server SHALL NOT list code systems it has only as `not-present`, `example` or `supplement` CodeSystem resources
+  * Reporting `TerminologyCapabilities.codeSystem.content` is optional. If it is reported, it is only used to prefer a server with the whole code system (`complete`) over one with a `fragment`
 * §The server SHOULD make all the code systems it supports available through the `/CodeSystem` endpoint for search and read operations§
 * §The server SHALL support the ```url``` and ```version``` search parameters§
 
@@ -133,7 +135,7 @@ Note that it's the bigger code systems such as SNOMED CT and LOINC that might no
 terminology ecosystem does not make use of any search parameters
 
 * A server does not *have to* make all the code systems it supports available at `/CodeSystem`
-* §CodeSystems available at `/CodeSystem` MAY have `content = not-present`§; the tools will not consider this when choosing whether to try using the code system (uses `TerminologyCapabilities.codeSystem.uri`)
+* §CodeSystems available at `/CodeSystem` MAY have `content = not-present`§; the tools will not consider this when choosing whether to try using the code system (uses `TerminologyCapabilities.codeSystem.uri`: see above)
 
 Servers are encouraged to ensure that all code systems conform to the ShareableCodeSystem Profile found in the [CRMI specification](https://build.fhir.org/ig/HL7/crmi-ig/), but this is not a technical requirement for being part of the ecosystem.
 
