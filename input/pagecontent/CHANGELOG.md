@@ -14,6 +14,7 @@ Up to 1.10.0, this history covered the terminology tests, and was maintained on 
 ### Test Cases
 
 * Unknown code systems in a CodeableConcept (validation suite, reported by the Ontoserver team): every unknown system is reported, not just the first - an issue at each coding's system, and each system once in `x-caused-by-unknown-system` (when it may be why the result is false) or `x-unknown-system` (when the result is false anyway). On CodeSystem `$validate-code` with no `url`, the code system is the one of the first coding whose system is known, so the order of the codings doesn't change the answer. Two unknown systems, the same one twice, unknown then known and known then unknown, and an unknown system next to an unknown code; and on ValueSet `$validate-code`, the same against a value set that doesn't include the unknown systems and one that does (`validation-unknown-systems-*`, 10 tests). New setup resource `validation/valueset-unknown-systems.json`. The test runner (TxTesterSorters) now sorts repeated `x-caused-by-unknown-system` and `x-unknown-system` parameters by value, so the order a server lists them in doesn't matter
+* `parameters-expand-active-active` (flat): the expected value set's `name` was misspelt `SimpleValueSetActivel`; it is `SimpleValueSetActive`, as in the nested response and the value set itself
 
 ## [1.12.0] - 2026-12-04
 
