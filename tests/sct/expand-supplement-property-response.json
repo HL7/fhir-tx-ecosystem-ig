@@ -1,0 +1,67 @@
+{
+  "$optional-properties$" : ["id", "date", "publisher", "description", "copyright", "compose"],
+  "resourceType" : "ValueSet",
+  "id" : "$id$",
+  "url" : "http://hl7.org/fhir/test/ValueSet/sct-expand-property",
+  "version" : "5.0.0",
+  "title" : "SCT expand property",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-11-03",
+  "expansion" : {
+    "$optional-properties$" : ["id", "offset"],
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
+      "valueBoolean" : true
+    }],
+    "id" : "$id$",
+    "identifier" : "$uuid$",
+    "timestamp" : "$instant$",
+    "total" : 3,
+    "parameter" : [{
+      "name" : "used-codesystem",
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/xsct/31000003106/version/20250909"
+    },{
+      "name" : "used-supplement",
+      "valueUri" : "http://hl7.org/fhir/test/CodeSystem/sct-supplement-properties|1.0.0"
+    },{
+      "$optional$" : true,
+      "name" : "version",
+      "valueUri" : "http://snomed.info/sct|http://snomed.info/xsct/31000003106/version/20250909"
+    }],
+    "property" : [{
+      "code" : "localCategory",
+      "uri" : "urn:hl7-org:fhir:test:supplement-property:localCategory"
+    },{
+      "code" : "localNote",
+      "uri" : "urn:hl7-org:fhir:test:supplement-property:localNote"
+    }],
+    "contains" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "10200004",
+      "display" : "Liver structure",
+      "property" : [{
+        "code" : "localCategory",
+        "valueCode" : "anatomy"
+      },
+      {
+        "code" : "localNote",
+        "valueString" : "Liver structure: a local note"
+      }]
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "50325005",
+      "display" : "Alcoholic fatty liver"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "51292008",
+      "display" : "Hepatorenal syndrome",
+      "property" : [{
+        "code" : "localNote",
+        "valueString" : "Hepatorenal syndrome: a local note"
+      }]
+    }]
+  }
+}

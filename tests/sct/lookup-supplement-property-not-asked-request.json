@@ -1,0 +1,19 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system",
+    "valueUri" : "http://snomed.info/sct"
+  },{
+    "name" : "version",
+    "valueString" : "http://snomed.info/xsct/31000003106/version/20250909"
+  },{
+    "name" : "code",
+    "valueCode" : "10200004"
+  },{
+    "name" : "useSupplement",
+    "valueCanonical" : "http://hl7.org/fhir/test/CodeSystem/sct-supplement-properties|1.0.0"
+  },{
+    "name" : "property",
+    "valueString" : "moduleId"
+  }]
+}

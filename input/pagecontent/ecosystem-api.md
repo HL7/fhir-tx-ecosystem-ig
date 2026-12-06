@@ -101,7 +101,9 @@ When the ```Accept``` header is ```application/json```, the return value is a JS
   }],
   "candidates" : [{
     // same content as for authoritative, except that content will
-    // be reported, *if* provided by the server
+    // be reported, *if* provided by the server. A candidate is a server that lists the code
+    // system in its TerminologyCapabilities, which says that it supports it, whatever the
+    // content: content is only used to prefer complete over fragment
     "content": "not-present" | "example" | "fragment" | "complete" | "supplement",
     "language-support" : "unknown" // present when the request specified a language: the ecosystem
                                    // does not know whether this server can supply that language (see below)
@@ -239,9 +241,10 @@ system, applying these rules in order:
    * if the request involves a code system that always goes to the primary server, the default server. 
      In the HL7 ecosystem, these are the code systems that tx.fhir.org handles specially (UCUM, LOINC, 
      SNOMED CT, RxNorm, CVX, NDC, CPT, BCP-13, BCP-47, RFC 3986, ISO 3166, ISO 4217, M49, HGVS and a few others)
-4. a server that is a candidate for all the code systems, and that has a usable copy of each of them - 
-   one where the content mode the server reports is `complete` or `fragment`, or where the server 
-   doesn't report a content mode
+4. a server that is a candidate for all the code systems (being a candidate means the server lists the 
+   code system in its TerminologyCapabilities, and so supports it, whatever content mode it reports). 
+   A server that doesn't report `fragment` for any of them is preferred; failing that, the first 
+   server that is a candidate for all of them
 5. the server that is authoritative for the most code systems (the first, if there's a tie)
 6. the server that the value set comes from (by resolving the `valueSet` parameter), if there is one, 
    else the default server

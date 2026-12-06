@@ -1,0 +1,22 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system",
+    "valueUri" : "http://loinc.org"
+  },{
+    "name" : "code",
+    "valueCode" : "2160-0"
+  },{
+    "name" : "version",
+    "valueString" : "2.83"
+  },{
+    "name" : "useSupplement",
+    "valueCanonical" : "http://hl7.org/fhir/test/CodeSystem/loinc-supplement-properties|1.0.0"
+  },{
+    "name" : "property",
+    "valueString" : "localNote"
+  },{
+    "name" : "property",
+    "valueString" : "localCategory"
+  }]
+}

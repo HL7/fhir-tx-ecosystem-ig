@@ -125,7 +125,9 @@ Servers are encouraged to make all the code systems that they support available 
 they do not have to, and code systems such as SNOMED CT and LOINC often are not. But they must be listed in the 
 TerminologyCapabilities statement so that the ecosystem knows which code systems the server supports.
 
-* §The TerminologyCapabilities SHALL list all the predefined code systems that the server supports in `TerminologyCapabilities.codeSystem.uri`, and all the versions in `TerminologyCapabilities.codeSystem.version.code`. Code systems SHALL be listed here whether or not they are available through code system search §
+* §The TerminologyCapabilities SHALL list all the predefined code systems that the server supports in `TerminologyCapabilities.codeSystem.uri`, and all the versions in `TerminologyCapabilities.codeSystem.version.code`, and only those: a code system (version) is supported if the server can perform `$validate-code` on it. Code systems SHALL be listed here whether or not they are available through code system search §
+  * The ecosystem treats a code system (version) listed here as supported, whatever `TerminologyCapabilities.codeSystem.content` says. So a server that has only a stub CodeSystem resource (`content = not-present`) for a code system it supports some other way lists it, and a server SHALL NOT list code systems it has only as `not-present`, `example` or `supplement` CodeSystem resources
+  * Reporting `TerminologyCapabilities.codeSystem.content` is optional. If it is reported, it is only used to prefer a server with the whole code system (`complete`) over one with a `fragment`
 * §The server SHOULD make all the code systems it supports available through the `/CodeSystem` endpoint for search and read operations§
 * §The server SHALL support the ```url``` and ```version``` search parameters§
 
@@ -133,7 +135,7 @@ Note that it's the bigger code systems such as SNOMED CT and LOINC that might no
 terminology ecosystem does not make use of any search parameters
 
 * A server does not *have to* make all the code systems it supports available at `/CodeSystem`
-* §CodeSystems available at `/CodeSystem` MAY have `content = not-present`§; the tools will not consider this when choosing whether to try using the code system (uses `TerminologyCapabilities.codeSystem.uri`)
+* §CodeSystems available at `/CodeSystem` MAY have `content = not-present`§; the tools will not consider this when choosing whether to try using the code system (uses `TerminologyCapabilities.codeSystem.uri`: see above)
 
 Servers are encouraged to ensure that all code systems conform to the ShareableCodeSystem Profile found in the [CRMI specification](https://build.fhir.org/ig/HL7/crmi-ig/), but this is not a technical requirement for being part of the ecosystem.
 
@@ -180,22 +182,22 @@ and only by negotiation with the terminology ecosystem managers (see also notes 
   space that nothing defines (`User-assigned` if it doesn't give one). An `extension-codes` supplement
   ([codesystem-supplement-type](http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type)) defines codes in
   a reserved code space, with their displays
-  * §A code in a reserved code space is a valid code in the code system, whether or not anything in scope defines it.
+  * A code in a reserved code space is a valid code in the code system, whether or not anything in scope defines it.
     When nothing does, its display is the code space's default display, which is a placeholder: another display is
-    not an error or a warning§
-  * §A global `extension-codes` supplement (marked with `codesystem-supplement-global` = `true`) is used for the code
+    not an error or a warning
+  * §A global `extension-codes` supplement (marked with `codesystem-supplement-global` = `true`) SHALL be used with the code
     system it supplements whether or not it is referenced, as if the code system defined its codes: its display is the
     code's display, and a different display is an error (a warning with `lenient-display-validation`)§
-  * §An `extension-codes` supplement that is not global is only used when it is referenced. Its display is then the
+  * §An `extension-codes` supplement that is not global SHALL only be used when it is referenced. Its display is then the
     code's display, but not the only correct one: a different display is a warning§
-  * §The codes an `extension-codes` supplement defines are only in an expansion when they are listed in the value set
+  * §The codes an `extension-codes` supplement defines SHALL only be in an expansion when they are listed in the value set
     (`compose.include.concept`), not when it includes all of the code system§
   * §An expansion of a value set that includes all of a code system with reserved code spaces - whether or not any
     supplements are in play - SHALL be marked as unclosed (`valueset-unclosed`), since codes in the reserved code
     spaces are members of the value set (`$validate-code` accepts them) that the expansion can't list§
   * §A code in a reserved code space that a value set lists (`compose.include.concept`) is a member of it: it is in the
     expansion, and `$validate-code` accepts it. A filter never selects a code in a reserved code space - not even a
-    `concept in` or `code in` filter that lists it - since such codes have no hierarchy or properties: it is not in the
+    `concept in` or `code in` filter that lists it - since such codes have no hierarchy or properties: it SHALL not be in the
     expansion, `$validate-code` rejects it, and the filter does not make the expansion unclosed§
   * An `extension-codes` supplement that gives a display to a code outside the reserved code space - one the code
     system defines - acts as a language pack does for that code *(suites: `extension-codes`, and
@@ -925,13 +927,13 @@ the tests assert specific concepts, displays and counts that only that subontolo
   * §The implicit value set URL may name an edition, and a version, as well as the generic
     `http://snomed.info/sct?fhir_vs...` form, and the server SHALL draw the value set from the
     edition and version so named§:
-    * `http://snomed.info/sct/{edition}?fhir_vs...` - §the latest version of that edition the server
-      has§ *(test: `snomed-expand-implicit-edition`)*
-    * `http://snomed.info/sct/{edition}/version/{date}?fhir_vs...` - §that version§ *(test:
+    * `http://snomed.info/sct/{edition}?fhir_vs...` - the latest version of that edition the server
+      has *(test: `snomed-expand-implicit-edition`)*
+    * `http://snomed.info/sct/{edition}/version/{date}?fhir_vs...` - that version *(test:
       `snomed-expand-implicit-version`)*
-    * `http://snomed.info/sct?fhir_vs...` - §the edition and version the request asks for with
+    * `http://snomed.info/sct?fhir_vs...` - the edition and version the request asks for with
       `force-system-version`, `system-version` or `check-system-version`, where it asks; otherwise the
-      server's default edition§ *(tests: `snomed-expand-implicit-system-version`,
+      server's default edition *(tests: `snomed-expand-implicit-system-version`,
       `snomed-validate-implied-refset-map`)*. This includes the check that the concept or reference
       set the URL names exists: a concept that is only in the edition the request asks for is found.
       An edition or version named in the URL itself is not overridden by these parameters
@@ -948,14 +950,14 @@ the tests assert specific concepts, displays and counts that only that subontolo
   (VSAC among them) select SNOMED CT concepts this way. Since a concept has many descriptions, possibly
   in many languages, the filter is defined as follows *(tests: `snomed-expand-display-regex`,
   `snomed-validate-display-regex`, `snomed-expand-display-regex-nl`)*:
-  * §A concept matches when at least one of its active descriptions in the chosen language matches
+  * §A concept SHALL be considered a match when at least one of its active descriptions in the chosen language matches
     the pattern§. Every active fully specified name and synonym counts, preferred or acceptable, not
     just the preferred term; text definitions do not count (they are not displays), and neither do
     inactive descriptions
   * The pattern matches the whole term, as for every `regex` filter (see [Filters](#filters)) -
     `.*hematoma.*` finds terms that contain "hematoma", `hematoma` only a term that is exactly that -
-    §and the match is case-sensitive§
-  * §Only one language is searched§, chosen as follows: §the first language the request names - the
+    §and the match SHALL be case-sensitive§
+  * §Only one language SHALL be searched, chosen as follows: the first language the request names - the
     `displayLanguage` parameter, or if there is none, the HTTP `Accept-Language` header - that the
     edition has descriptions in; if the request names none of the edition's languages, or no language
     at all, the edition's default language§ (English for the International Edition and for the test
@@ -1067,7 +1069,7 @@ which lists the filter value for every property as `[string value]`):
 * §Servers SHALL also accept the Part name as the filter value for an axis (e.g. `SCALE_TYP` = `Qn`)§. This is not 
   the correct value, but it is so widespread in existing value sets that all servers are required to support it
 * §`CLASS` SHALL be a `string` property whose value is the class name (e.g. `PULM`), in `$lookup` and in property 
-  filters§. A server MAY also return the Part code for the class in `$lookup`, as a `partCode` part of the property 
+  filters§. §A server MAY also return the Part code for the class in `$lookup`, as a `partCode` part of the property§
   (an informal extension)
 * §Servers SHALL also accept the Part code for the class as the value of a `CLASS` filter (e.g. `CLASS` = 
   `LP7840-4`)§, for the same reason

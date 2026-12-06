@@ -20,45 +20,60 @@
   "content": "complete",
   "property": [
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#system",
       "code": "system",
       "description": "The canonical URL of a code system that the property is used with. Repeats when the property is used with more than one",
       "type": "string"
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#propertyCode",
       "code": "propertyCode",
       "description": "The code of the property, as used in $lookup and $expand output, in the property parameter, and in ValueSet.compose.include.filter.property",
       "type": "string"
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#uri",
       "code": "uri",
       "description": "The uri to use for the property in a CodeSystem.property definition (e.g. in a supplement), where one is defined",
       "type": "string"
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#usage",
       "code": "usage",
       "description": "property (the property is reported on concepts), filter (the code is a filter property only) or both",
       "type": "string"
     },
     {
       "code": "dataType",
-      "uri": "http://hl7.org/fhir/concept-properties#dataType",
+      "uri": "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#dataType",
       "description": "The data type of the property's values (for usage = property or both)",
-      "type": "code"
+      "type": "code",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset",
+        "valueCanonical": "http://hl7.org/fhir/ValueSet/concept-property-type|5.0.0"
+      }]
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#operator",
       "code": "operator",
       "description": "A filter operator the property supports (http://hl7.org/fhir/filter-operator). Repeats",
       "type": "string"
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#binding",
       "code": "binding",
       "description": "The canonical URL of the value set that the property's values must come from, where they are narrower than 'any code in the code system' (or are Codings in another code system). The FHIR validator's CodeSystemValidator reads a concept property with this code as the binding of the property",
       "type": "string"
     },
     {
+      "uri" : "http://hl7.org/fhir/uv/tx-ecosystem/CodeSystem/external-concept-properties#subpropertyOf",
       "code": "subpropertyOf",
       "description": "For a subproperty, the property (a concept in this code system) that it is a subproperty of",
-      "type": "code"
+      "type": "code",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset",
+        "valueCanonical": "http://hl7.org/fhir/uv/tx-ecosystem/ValueSet/external-concept-properties"
+      }]
     },
     {
       "code": "comment",

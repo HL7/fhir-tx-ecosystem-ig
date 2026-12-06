@@ -1,0 +1,11 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "url",
+    "valueUri" : "urn:ietf:bcp:13"
+  },
+  {
+    "name" : "code",
+    "valueCode" : "text /plain"
+  }]
+}

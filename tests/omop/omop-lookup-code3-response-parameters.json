@@ -86,7 +86,7 @@
     },
     {
       "name" : "value",
-      "valueBoolean" : false
+      "valueBoolean" : true
     }]
   },
   {
@@ -148,7 +148,7 @@
     },
     {
       "name" : "value",
-      "valueDate" : "2015-06-29"
+      "valueDateTime" : "2015-06-29"
     }]
   },
   {
@@ -159,7 +159,7 @@
     },
     {
       "name" : "value",
-      "valueDate" : "2015-06-28"
+      "valueDateTime" : "2015-06-28"
     }]
   },
   {

@@ -1,0 +1,21 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [
+    {
+      "name" : "code",
+      "valueCode" : "sl-rozaj-biske"
+    },
+    {
+      "name" : "display",
+      "valueString" : "Slovenian (Variant=Resian, The San Giorgio dialect of Resian)"
+    },
+    {
+      "name" : "result",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "system",
+      "valueUri" : "urn:ietf:bcp:47"
+    }
+  ]
+}

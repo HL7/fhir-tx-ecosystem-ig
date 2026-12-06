@@ -1,0 +1,60 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "code",
+    "valueCode" : "text/plain; foo=\"a"
+  },
+  {
+    "name" : "issues",
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "issue" : [{
+        "$optional-properties$" : ["expression", "location"],
+        "extension" : [{
+          "$optional$" : "!tx.fhir.org",
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueString" : "$choice:Unknown_Code_in_Version|Unknown_Code_in$"
+        }],
+        "severity" : "error",
+        "code" : "code-invalid",
+        "details" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+            "code" : "invalid-code"
+          }],
+          "fhir_comments" : "wording varies by server; it must name the code and the code system",
+          "text" : "$fragments:text/plain; foo=\"a|urn:ietf:bcp:13$"
+        },
+        "expression" : ["code"]
+      },
+      {
+        "$optional$" : "!tx.fhir.org",
+        "$optional-properties$" : ["expression", "location"],
+        "severity" : "information",
+        "code" : "code-invalid",
+        "details" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+            "code" : "invalid-code"
+          }],
+          "fhir_comments" : "why the code is not a media type",
+          "text" : "$fragments:text/plain; foo=\"a|valid media type$"
+        },
+        "expression" : ["code"]
+      }]
+    }
+  },
+  {
+    "name" : "message",
+    "fhir_comments" : "a message made of several is split at '; ' and sorted for comparison, so the fragment is the part of the code with no '; ' in it",
+    "valueString" : "$fragments:foo=\"a|urn:ietf:bcp:13$"
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : false
+  },
+  {
+    "name" : "system",
+    "valueUri" : "urn:ietf:bcp:13"
+  }]
+}
