@@ -14954,6 +14954,13 @@
         "operation" : "expand",
         "request" : "langcodes/expand-langcodes-all-request.json",
         "response" : "langcodes/expand-langcodes-all-response.json"
+      },
+      {
+        "name" : "expand-langcodes-other-include",
+        "description" : "A value set that includes all language codes and a code from another code system: the language codes are still unbounded, so the expansion is unclosed and has no total, even though the other include can be counted",
+        "operation" : "expand",
+        "request" : "langcodes/expand-langcodes-other-include-request.json",
+        "response" : "langcodes/expand-langcodes-other-include-response.json"
       }
     ]
   },
