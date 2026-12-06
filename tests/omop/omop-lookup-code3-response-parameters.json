@@ -86,7 +86,7 @@
     },
     {
       "name" : "value",
-      "valueBoolean" : false
+      "valueBoolean" : true
     }]
   },
   {
