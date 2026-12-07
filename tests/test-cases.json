@@ -2545,35 +2545,35 @@
       {
         "name" : "validation-unknown-systems-cs-cc-unknown-unknown",
         "description" : "CodeSystem $validate-code (no url) on a CodeableConcept whose two codings are both from code systems the server doesn't know: both are reported - a not-found issue at each coding's system, and an x-caused-by-unknown-system for each system - not just the first",
-        "operation" : "validate-code",
+        "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-unknown-unknown-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-unknown-unknown-response-parameters.json"
       },
       {
         "name" : "validation-unknown-systems-cs-cc-unknown-unknown-same",
         "description" : "CodeSystem $validate-code (no url) on a CodeableConcept with two codings from the same unknown code system: an issue at each coding, and the system named once in x-caused-by-unknown-system",
-        "operation" : "validate-code",
+        "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-unknown-unknown-same-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-unknown-unknown-same-response-parameters.json"
       },
       {
         "name" : "validation-unknown-systems-cs-cc-unknown-known",
         "description" : "CodeSystem $validate-code (no url) on a CodeableConcept with a coding from an unknown code system, then a valid coding from a known one: the code system is the one that is known, whatever the order of the codings, so the result is true, with a warning that the first coding was not checked",
-        "operation" : "validate-code",
+        "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-unknown-known-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-unknown-known-response-parameters.json"
       },
       {
         "name" : "validation-unknown-systems-cs-cc-known-unknown",
         "description" : "CodeSystem $validate-code (no url): as cs-cc-unknown-known, with the codings the other way round. The answer is the same",
-        "operation" : "validate-code",
+        "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-known-unknown-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-known-unknown-response-parameters.json"
       },
       {
         "name" : "validation-unknown-systems-cs-cc-unknown-known-bad",
         "description" : "CodeSystem $validate-code (no url) on a CodeableConcept with a coding from an unknown code system, and a coding with an unknown code in a known one: the result is false because of the unknown code, so the unknown system is reported as x-unknown-system (it is not why the result is false)",
-        "operation" : "validate-code",
+        "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-unknown-known-bad-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-unknown-known-bad-response-parameters.json"
       },
