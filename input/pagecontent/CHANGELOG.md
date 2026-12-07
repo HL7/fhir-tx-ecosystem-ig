@@ -11,10 +11,17 @@ Up to 1.10.0, this history covered the terminology tests, and was maintained on 
 
 * What a server's TerminologyCapabilities means: a code system (version) listed there is supported - the server can perform `$validate-code` on it - whatever `TerminologyCapabilities.codeSystem.content` says (this is what Ontoserver already means by it). Servers SHALL list only the code systems and versions they support, and so SHALL NOT list ones they have only as `not-present`, `example` or `supplement` CodeSystem resources. Server choice no longer passes over a candidate because of the content it reports: content is only used to prefer a server with the whole code system over one with a `fragment` (see [Requirements](requirements.html) and [Server Choice](ecosystem-api.html#server-choice))
 
-### Test Cases
+### New Tests
 
 * Unknown code systems in a CodeableConcept (validation suite, reported by the Ontoserver team): every unknown system is reported, not just the first - an issue at each coding's system, and each system once in `x-caused-by-unknown-system` (when it may be why the result is false) or `x-unknown-system` (when the result is false anyway). On CodeSystem `$validate-code` with no `url`, the code system is the one of the first coding whose system is known, so the order of the codings doesn't change the answer. Two unknown systems, the same one twice, unknown then known and known then unknown, and an unknown system next to an unknown code; and on ValueSet `$validate-code`, the same against a value set that doesn't include the unknown systems and one that does (`validation-unknown-systems-*`, 10 tests). New setup resource `validation/valueset-unknown-systems.json`. The test runner (TxTesterSorters) now sorts repeated `x-caused-by-unknown-system` and `x-unknown-system` parameters by value, so the order a server lists them in doesn't matter
-* `parameters-expand-active-active` (flat): the expected value set's `name` was misspelt `SimpleValueSetActivel`; it is `SimpleValueSetActive`, as in the nested response and the value set itself
+* A value set's own `system-version` default (overload suite): a value set whose compose declares a `system-version` default (v1) for an unversioned include expands with that version (`expand-sysver-vs`); a request's `system-version` for the same code system replaces the value set's default rather than being a second one, so it is not `SYSTEM_VERSION_MULTIPLE_DEFAULT` (`expand-sysver-vs-override`). New setup resource `overload/valueset-overload-sysver-default.json`
+* More stored expansions (stored-expansion suite, 6 tests): a `system-version` for a code system the stored expansion has nothing from doesn't apply, in `$expand` and `$validate-code` (`stored-expansion-expand-version-other-system`, `-validate-version-other-system`); nor does one for another version when the value set's compose fixes the version, since `system-version` is a default (`stored-expansion-system-version-pinned`); a `system-version` naming a SNOMED CT edition matches an expansion made from a version of that edition (`stored-expansion-sct-edition`), and one naming another edition doesn't (`-sct-edition-other`); and only part of an expansion - no total, and as many codes as the count it was made with - is refused (`stored-expansion-refuse-partial-count`)
+* An unclosed expansion stays unclosed (langcodes suite, `tx.fhir.org` mode): a value set with all the language codes and a code from another code system has no total, and is unclosed, even though the other include can be counted (`expand-langcodes-other-include`)
+
+### Corrections
+
+* `parameters-expand-active-active` (flat): the expected value set's `name` was misspelt `SimpleValueSetActivel`; it is `SimpleValueSetActive`, as in the nested response and the value set itself (PR #110)
+* `omop-lookup-code3`: the non-standard OMOP code's `inactive` property is `true`
 
 ## [1.12.0] - 2026-12-04
 

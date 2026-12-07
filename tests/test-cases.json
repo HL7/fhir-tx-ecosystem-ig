@@ -2558,7 +2558,7 @@
       },
       {
         "name" : "validation-unknown-systems-cs-cc-unknown-known",
-        "description" : "CodeSystem $validate-code (no url) on a CodeableConcept with a coding from an unknown code system, then a valid coding from a known one: the code system is the one that is known, whatever the order of the codings, so the result is true, with a warning that the first coding was not checked",
+        "description" : "CodeSystem $validate-code (no url) on a CodeableConcept with a coding from an unknown code system, then a valid coding from a known one: the code system is the one that is known, whatever the order of the codings, so the result is true, with a warning that its code system could not be found (not the value set message that another coding is in the value set: there is no value set)",
         "operation" : "cs-validate-code",
         "request" : "validation/unknown-systems-cs-cc-unknown-known-request-parameters.json",
         "response" : "validation/unknown-systems-cs-cc-unknown-known-response-parameters.json"

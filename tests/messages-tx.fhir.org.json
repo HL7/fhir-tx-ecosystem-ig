@@ -2502,7 +2502,7 @@
     "1" : "The value set http://hl7.org/fhir/test/ValueSet/stored-expansion-sct|1.0.0 has a stored expansion made with version http://snomed.info/sct/32506021000036107/version/20261130 of http://snomed.info/sct, but this request asks for version http://snomed.info/sct/900000000000207008 (system-version), so the stored expansion can't be used for it"
   },
   "validation/unknown-systems-cs-cc-known-unknown-response-parameters.json" : {
-    "1" : "A definition for the code system 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set"
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated"
   },
   "validation/unknown-systems-cs-cc-unknown-known-bad-response-parameters.json" : {
     "1" : "Unknown code 'code1x' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
@@ -2510,7 +2510,7 @@
     "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated; Unknown code 'code1x' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },
   "validation/unknown-systems-cs-cc-unknown-known-response-parameters.json" : {
-    "1" : "A definition for the code system 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set"
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated"
   },
   "validation/unknown-systems-cs-cc-unknown-unknown-response-parameters.json" : {
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated",

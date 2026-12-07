@@ -38,7 +38,7 @@
               {
                 "$optional$" : "!tx.fhir.org",
                 "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
-                "valueString" : "UNKNOWN_CODESYSTEM_CODING_NOT_CHECKED"
+                "valueString" : "UNKNOWN_CODESYSTEM"
               }
             ],
             "severity" : "warning",
