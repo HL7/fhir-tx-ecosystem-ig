@@ -2548,5 +2548,29 @@
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated",
     "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simpley' could not be found, so the code cannot be validated",
     "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so the code cannot be validated; A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simpley' could not be found, so the code cannot be validated"
+  },
+  "implicit-rules/vs-expand-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/vs-validate-response.json" : {
+    "1" : "The value set http://hl7.org/fhir/test/ValueSet/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/cs-lookup-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/cs-expand-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/cs-validate-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/cs-supplement-response.json" : {
+    "1" : "The code system http://hl7.org/fhir/test/CodeSystem/implicit-rules-supplement|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/cm-translate-response.json" : {
+    "1" : "The concept map http://hl7.org/fhir/test/ConceptMap/implicit-rules|1.0.0 can't be processed: it has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "implicit-rules/params-lookup-response.json" : {
+    "1" : "The request can't be processed: the Parameters resource has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
   }
 }

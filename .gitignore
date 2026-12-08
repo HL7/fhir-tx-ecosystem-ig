@@ -51,3 +51,5 @@ test-results
 .idea
 *.jar
 *.zip
+
+CLAUDE.local.md

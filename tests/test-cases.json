@@ -1566,7 +1566,7 @@
     "name" : "designation-display",
     "mode" : "general",
     "description" : "Displays in designations: a designation whose use is designation-usage#display is a display as much as the code's own display is, so it is a valid display, and a display that is not valid is told about it among the valid displays",
-    "setup" : ["designation-display/codesystem-designation-display.json", "designation-display/valueset-designation-display.json"],
+    "setup" : ["designation-display/codesystem-designation-display.json", "designation-display/valueset-designation-display.json", "simple/codesystem-simple.json", "designation-display/valueset-designation-display-custom.json"],
     "tests" : [
       {
         "name" : "designation-display-cs-wrong",
@@ -1623,6 +1623,13 @@
         "operation" : "validate-code",
         "request" : "designation-display/designation-display-only-wrong-request-parameters.json",
         "response" : "designation-display/designation-display-only-wrong-response-parameters.json"
+      },
+      {
+        "name" : "designation-display-expand-custom",
+        "description" : "A value set that gives its own displays for enumerated codes: the expansion display is the value set's display, and the code system's display must be given as a designation (SNOMED CT 900000000000003001, as in the spec's example); where the value set's display is the code system's display, that designation is optional",
+        "operation" : "expand",
+        "request" : "designation-display/designation-display-expand-custom-request-parameters.json",
+        "response" : "designation-display/designation-display-expand-custom-response-valueSet.json"
       }
     ]
   },{
@@ -5523,6 +5530,69 @@
         "http-code" : "4xx",
         "request" : "modifiers/param-unknown-request.json",
         "response" : "modifiers/param-unknown-response.json"
+      }
+    ]
+  },{
+    "name" : "implicit-rules",
+    "mode" : "general",
+    "description" : "Implicit rules: a resource with implicit rules (Resource.implicitRules) the server doesn't understand can't be used: the rules may change the meaning of anything in it, so they are treated like an unknown modifier extension on the resource. Each test presents the resources in the request with made-up implicit rules on one of them - a value set, a code system, a code system a value set includes, a supplement, a concept map, or the request's Parameters resource - to one operation, and the request is refused as an error in the request (4xx), with an issue that says where the implicit rules are. The same requests without the implicit rules succeed. Servers do accept the implicit rules https://hl7.org/fhir/implicit-rules/omitted-mandatory-interversion-code (content converted between FHIR versions that left out a code the other version requires); these tests don't cover that",
+    "tests" : [
+      {
+        "name" : "implicit-rules-vs-expand",
+        "description" : "On the value set: $expand: refused, because the implicit rules aren't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/vs-expand-request.json",
+        "response" : "implicit-rules/vs-expand-response.json"
+      },{
+        "name" : "implicit-rules-vs-validate",
+        "description" : "On the value set: $validate-code: refused, because the implicit rules aren't understood",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/vs-validate-request.json",
+        "response" : "implicit-rules/vs-validate-response.json"
+      },{
+        "name" : "implicit-rules-cs-lookup",
+        "description" : "On the code system: $lookup: refused, because the implicit rules aren't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/cs-lookup-request.json",
+        "response" : "implicit-rules/cs-lookup-response.json"
+      },{
+        "name" : "implicit-rules-cs-expand",
+        "description" : "On the code system a value set includes: $expand: refused, because the implicit rules aren't understood",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/cs-expand-request.json",
+        "response" : "implicit-rules/cs-expand-response.json"
+      },{
+        "name" : "implicit-rules-cs-validate",
+        "description" : "On the code system: $validate-code on the code system: refused, because the implicit rules aren't understood",
+        "operation" : "cs-validate-code",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/cs-validate-request.json",
+        "response" : "implicit-rules/cs-validate-response.json"
+      },{
+        "name" : "implicit-rules-cs-supplement",
+        "description" : "On a supplement the request uses: $lookup: refused, because the implicit rules aren't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/cs-supplement-request.json",
+        "response" : "implicit-rules/cs-supplement-response.json"
+      },{
+        "name" : "implicit-rules-cm-translate",
+        "description" : "On the concept map: $translate: refused, because the implicit rules aren't understood",
+        "operation" : "translate",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/cm-translate-request.json",
+        "response" : "implicit-rules/cm-translate-response.json"
+      },{
+        "name" : "implicit-rules-params-lookup",
+        "description" : "On the request's Parameters resource: $lookup: refused, because the implicit rules aren't understood",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "implicit-rules/params-lookup-request.json",
+        "response" : "implicit-rules/params-lookup-response.json"
       }
     ]
   },{
