@@ -7064,6 +7064,27 @@
         "response" : "translate/translate-1-codeableconcept-response-parameters.json"
       },
       {
+        "name" : "translate-cc-second-coding",
+        "description" : "A CodeableConcept whose first coding no map covers (a local code) and whose second translates: the second coding's translation. A server may choose which codings to translate, but has to look at all of them",
+        "operation" : "translate",
+        "request" : "translate/translate-cc-second-coding-request-parameters.json",
+        "response" : "translate/translate-cc-second-coding-response-parameters.json"
+      },
+      {
+        "name" : "translate-cc-both-codings",
+        "description" : "A CodeableConcept with two codings that both translate: a translation. A server may choose which codings to translate, so the matches are optional; tx.fhir.org translates each, in the order of the codings",
+        "operation" : "translate",
+        "request" : "translate/translate-cc-both-codings-request-parameters.json",
+        "response" : "translate/translate-cc-both-codings-response-parameters.json"
+      },
+      {
+        "name" : "translate-cc-no-coding",
+        "description" : "A CodeableConcept with two codings, neither of which translates (code-4: the map says noMap; code-6: not in the map's sourceScope): no translation, and the noMap match; tx.fhir.org also says why for each coding (issues)",
+        "operation" : "translate",
+        "request" : "translate/translate-cc-no-coding-request-parameters.json",
+        "response" : "translate/translate-cc-no-coding-response-parameters.json"
+      },
+      {
         "name" : "translate-1-r4-code",
         "description" : "The same translation, using the R4 input names: code + system, and targetsystem",
         "operation" : "translate",
@@ -7114,6 +7135,34 @@
         "operation" : "translate",
         "request" : "translate/translate-4-request-parameters.json",
         "response" : "translate/translate-4-response-parameters.json"
+      },
+      {
+        "name" : "translate-map-unknown",
+        "description" : "A named map (url) that isn't known: no translation, and an issue (not-found) saying the map isn't known",
+        "operation" : "translate",
+        "request" : "translate/translate-map-unknown-request-parameters.json",
+        "response" : "translate/translate-map-unknown-response-parameters.json"
+      },
+      {
+        "name" : "translate-map-no-group",
+        "description" : "A named map (url) with no group from the source system to the target system (novs maps simple-mod to simple): no translation, and an issue saying there is no group for them",
+        "operation" : "translate",
+        "request" : "translate/translate-map-no-group-request-parameters.json",
+        "response" : "translate/translate-map-no-group-response-parameters.json"
+      },
+      {
+        "name" : "translate-map-target-scope",
+        "description" : "A named map (url) whose mapping for the code (code-2 to code2) is outside the requested targetScope (target-some has code1 and code4): no translation, and an issue (not-in-vs) saying the target is outside the targetScope",
+        "operation" : "translate",
+        "request" : "translate/translate-map-target-scope-request-parameters.json",
+        "response" : "translate/translate-map-target-scope-response-parameters.json"
+      },
+      {
+        "name" : "translate-map-no-mapping",
+        "description" : "A named map (url) whose group matches, but has no mapping for the code (full says noMap for code-4): the noMap match, as in translate-4, and an issue saying the map has no mapping for it",
+        "operation" : "translate",
+        "request" : "translate/translate-map-no-mapping-request-parameters.json",
+        "response" : "translate/translate-map-no-mapping-response-parameters.json"
       },
       {
         "name" : "translate-scope-1",

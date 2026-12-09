@@ -49,7 +49,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ady",
-      "display" : "Adyghe"
+      "display" : "Adyghe; Adygei",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Adyghe"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -74,7 +82,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ain",
-      "display" : "Ainu (Japan)"
+      "display" : "Ainu",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Ainu (Japan)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -114,7 +130,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ang",
-      "display" : "Old English (ca. 450-1100)"
+      "display" : "English, Old (ca.450-1100)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old English (ca. 450-1100)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -134,12 +158,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "arc",
-      "display" : "Official Aramaic (700-300 BCE)"
+      "display" : "Official Aramaic (700-300 BCE); Imperial Aramaic (700-300 BCE)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Official Aramaic (700-300 BCE)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "arn",
-      "display" : "Mapudungun"
+      "display" : "Mapudungun; Mapuche",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Mapudungun"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -164,7 +204,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ast",
-      "display" : "Asturian"
+      "display" : "Asturian; Bable; Leonese; Asturleonese",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Asturian"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -224,7 +272,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "bas",
-      "display" : "Basa (Cameroon)"
+      "display" : "Basa",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Basa (Cameroon)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -239,12 +295,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "bej",
-      "display" : "Beja"
+      "display" : "Beja; Bedawiyet",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Beja"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "bem",
-      "display" : "Bemba (Zambia)"
+      "display" : "Bemba",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Bemba (Zambia)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -274,7 +346,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "bin",
-      "display" : "Bini"
+      "display" : "Bini; Edo",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Bini"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -334,12 +414,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "byn",
-      "display" : "Bilin"
+      "display" : "Blin; Bilin",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Bilin"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ca",
-      "display" : "Catalan"
+      "display" : "Catalan; Valencian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Catalan"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -399,7 +495,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "chm",
-      "display" : "Mari (Russia)"
+      "display" : "Mari",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Mari (Russia)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -414,7 +518,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "chp",
-      "display" : "Chipewyan"
+      "display" : "Chipewyan; Dene Suline",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Chipewyan"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -449,17 +561,41 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "cpe",
-      "display" : "English-based creoles and pidgins"
+      "display" : "Creoles and pidgins, English based",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "English-based creoles and pidgins"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "cpf",
-      "display" : "French-based creoles and pidgins"
+      "display" : "Creoles and pidgins, French-based",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "French-based creoles and pidgins"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "cpp",
-      "display" : "Portuguese-based creoles and pidgins"
+      "display" : "Creoles and pidgins, Portuguese-based",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Portuguese-based creoles and pidgins"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -469,7 +605,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "crh",
-      "display" : "Crimean Tatar"
+      "display" : "Crimean Tatar; Crimean Turkish",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Crimean Tatar"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -489,7 +633,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "cu",
-      "display" : "Church Slavic"
+      "display" : "Church Slavic; Old Slavonic; Church Slavonic; Old Bulgarian; Old Church Slavonic",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Church Slavic"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -544,7 +696,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "dgr",
-      "display" : "Tlicho"
+      "display" : "Tlicho; Dogrib",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Tlicho"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -554,7 +714,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "doi",
-      "display" : "Dogri (macrolanguage)"
+      "display" : "Dogri",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Dogri (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -574,12 +742,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "dum",
-      "display" : "Middle Dutch (ca. 1050-1350)"
+      "display" : "Dutch, Middle (ca.1050-1350)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Middle Dutch (ca. 1050-1350)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "dv",
-      "display" : "Dhivehi"
+      "display" : "Divehi; Dhivehi; Maldivian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Dhivehi"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -614,7 +798,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "el",
-      "display" : "Modern Greek (1453-)"
+      "display" : "Greek, Modern (1453-)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Modern Greek (1453-)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -629,7 +821,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "enm",
-      "display" : "Middle English (1100-1500)"
+      "display" : "English, Middle (1100-1500)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Middle English (1100-1500)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -639,7 +839,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "es",
-      "display" : "Spanish"
+      "display" : "Spanish; Castilian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Spanish"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -664,7 +872,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "fan",
-      "display" : "Fang (Equatorial Guinea)"
+      "display" : "Fang",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Fang (Equatorial Guinea)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -684,7 +900,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "fil",
-      "display" : "Filipino"
+      "display" : "Filipino; Pilipino",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Filipino"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -714,12 +938,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "frm",
-      "display" : "Middle French (ca. 1400-1600)"
+      "display" : "French, Middle (ca.1400-1600)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Middle French (ca. 1400-1600)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "fro",
-      "display" : "Old French (842-ca. 1400)"
+      "display" : "French, Old (842-ca.1400)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old French (842-ca. 1400)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -759,12 +999,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "gba",
-      "display" : "Gbaya (Central African Republic)"
+      "display" : "Gbaya",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Gbaya (Central African Republic)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "gd",
-      "display" : "Scottish Gaelic"
+      "display" : "Gaelic; Scottish Gaelic",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Scottish Gaelic"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -789,7 +1045,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "gmh",
-      "display" : "Middle High German (ca. 1050-1500)"
+      "display" : "German, Middle High (ca.1050-1500)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Middle High German (ca. 1050-1500)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -799,7 +1063,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "goh",
-      "display" : "Old High German (ca. 750-1050)"
+      "display" : "German, Old High (ca.750-1050)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old High German (ca. 750-1050)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -824,12 +1096,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "grc",
-      "display" : "Ancient Greek (to 1453)"
+      "display" : "Greek, Ancient (to 1453)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Ancient Greek (to 1453)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "gsw",
-      "display" : "Swiss German"
+      "display" : "Swiss German; Alemannic; Alsatian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Swiss German"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -844,7 +1132,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "gwi",
-      "display" : "Gwichʼin"
+      "display" : "Gwich'in",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Gwichʼin"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -879,7 +1175,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "him",
-      "display" : "Himachali languages"
+      "display" : "Himachali languages; Western Pahari languages",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Himachali languages"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -889,7 +1193,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "hmn",
-      "display" : "Hmong"
+      "display" : "Hmong; Mong",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Hmong"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -909,7 +1221,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ht",
-      "display" : "Haitian"
+      "display" : "Haitian; Haitian Creole",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Haitian"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -949,7 +1269,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ie",
-      "display" : "Interlingue"
+      "display" : "Interlingue; Occidental",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Interlingue"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -959,7 +1287,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ii",
-      "display" : "Sichuan Yi"
+      "display" : "Sichuan Yi; Nuosu",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Sichuan Yi"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1064,12 +1400,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kac",
-      "display" : "Kachin"
+      "display" : "Kachin; Jingpho",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kachin"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kam",
-      "display" : "Kamba (Kenya)"
+      "display" : "Kamba",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kamba (Kenya)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1104,17 +1456,41 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kho",
-      "display" : "Khotanese"
+      "display" : "Khotanese; Sakan",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Khotanese"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ki",
-      "display" : "Kikuyu"
+      "display" : "Kikuyu; Gikuyu",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kikuyu"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kj",
-      "display" : "Kuanyama"
+      "display" : "Kuanyama; Kwanyama",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kuanyama"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1124,12 +1500,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kl",
-      "display" : "Kalaallisut"
+      "display" : "Kalaallisut; Greenlandic",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kalaallisut"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "km",
-      "display" : "Khmer"
+      "display" : "Central Khmer",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Khmer"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1149,7 +1541,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "kok",
-      "display" : "Konkani (macrolanguage)"
+      "display" : "Konkani",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Konkani (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1219,7 +1619,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ky",
-      "display" : "Kirghiz"
+      "display" : "Kirghiz; Kyrgyz",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kirghiz"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1244,7 +1652,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "lb",
-      "display" : "Luxembourgish"
+      "display" : "Luxembourgish; Letzeburgesch",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Luxembourgish"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1259,7 +1675,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "li",
-      "display" : "Limburgan"
+      "display" : "Limburgan; Limburger; Limburgish",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Limburgan"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1369,7 +1793,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "men",
-      "display" : "Mende (Sierra Leone)"
+      "display" : "Mende",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Mende (Sierra Leone)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1379,7 +1811,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "mga",
-      "display" : "Middle Irish (900-1200)"
+      "display" : "Irish, Middle (900-1200)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Middle Irish (900-1200)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1394,7 +1834,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "mic",
-      "display" : "Mi'kmaq"
+      "display" : "Mi'kmaq; Micmac",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Mi'kmaq"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1459,7 +1907,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ms",
-      "display" : "Malay (macrolanguage)"
+      "display" : "Malay",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Malay (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1529,27 +1985,67 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nb",
-      "display" : "Norwegian Bokmål"
+      "display" : "Bokmål, Norwegian; Norwegian Bokmål",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Norwegian Bokmål"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nd",
-      "display" : "North Ndebele"
+      "display" : "Ndebele, North; North Ndebele",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "North Ndebele"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nds",
-      "display" : "Low German"
+      "display" : "Low German; Low Saxon; German, Low; Saxon, Low",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Low German"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ne",
-      "display" : "Nepali (macrolanguage)"
+      "display" : "Nepali",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Nepali (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "new",
-      "display" : "Nepal Bhasa"
+      "display" : "Nepal Bhasa; Newari",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Nepal Bhasa"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1574,12 +2070,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nl",
-      "display" : "Dutch"
+      "display" : "Dutch; Flemish",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Dutch"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nn",
-      "display" : "Norwegian Nynorsk"
+      "display" : "Norwegian Nynorsk; Nynorsk, Norwegian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Norwegian Nynorsk"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1594,7 +2106,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "non",
-      "display" : "Old Norse"
+      "display" : "Norse, Old",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old Norse"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1604,12 +2124,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nr",
-      "display" : "South Ndebele"
+      "display" : "Ndebele, South; South Ndebele",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "South Ndebele"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nso",
-      "display" : "Pedi"
+      "display" : "Pedi; Sepedi; Northern Sotho",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Pedi"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1619,17 +2155,41 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nv",
-      "display" : "Navajo"
+      "display" : "Navajo; Navaho",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Navajo"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "nwc",
-      "display" : "Classical Newari"
+      "display" : "Classical Newari; Old Newari; Classical Nepal Bhasa",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Classical Newari"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ny",
-      "display" : "Nyanja"
+      "display" : "Chichewa; Chewa; Nyanja",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Nyanja"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1669,12 +2229,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "or",
-      "display" : "Oriya (macrolanguage)"
+      "display" : "Oriya",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Oriya (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "os",
-      "display" : "Ossetian"
+      "display" : "Ossetian; Ossetic",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Ossetian"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1684,7 +2260,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ota",
-      "display" : "Ottoman Turkish (1500-1928)"
+      "display" : "Turkish, Ottoman (1500-1928)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Ottoman Turkish (1500-1928)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1694,7 +2278,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "pa",
-      "display" : "Panjabi"
+      "display" : "Panjabi; Punjabi",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Panjabi"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1714,7 +2306,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "pam",
-      "display" : "Pampanga"
+      "display" : "Pampanga; Kapampangan",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Pampanga"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1729,7 +2329,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "peo",
-      "display" : "Old Persian (ca. 600-400 B.C.)"
+      "display" : "Persian, Old (ca.600-400 B.C.)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old Persian (ca. 600-400 B.C.)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1764,12 +2372,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "pro",
-      "display" : "Old Provençal (to 1500)"
+      "display" : "Provençal, Old (to 1500);Occitan, Old (to 1500)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old Provençal (to 1500)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ps",
-      "display" : "Pushto"
+      "display" : "Pushto; Pashto",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Pushto"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1794,7 +2418,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "rar",
-      "display" : "Rarotongan"
+      "display" : "Rarotongan; Cook Islands Maori",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Rarotongan"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1809,7 +2441,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ro",
-      "display" : "Romanian"
+      "display" : "Romanian; Moldavian; Moldovan",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Romanian"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1829,7 +2469,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "rup",
-      "display" : "Macedo-Romanian"
+      "display" : "Aromanian; Arumanian; Macedo-Romanian",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Macedo-Romanian"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1919,12 +2567,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "sga",
-      "display" : "Old Irish (to 900)"
+      "display" : "Irish, Old (to 900)",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Old Irish (to 900)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "sgn",
-      "display" : "Sign languages"
+      "display" : "Sign Languages",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Sign languages"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -1934,7 +2598,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "si",
-      "display" : "Sinhala"
+      "display" : "Sinhala; Sinhalese",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Sinhala"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2054,7 +2726,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "st",
-      "display" : "Southern Sotho"
+      "display" : "Sotho, Southern",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Southern Sotho"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2084,7 +2764,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "sw",
-      "display" : "Swahili (macrolanguage)"
+      "display" : "Swahili",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Swahili (macrolanguage)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2169,7 +2857,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "tlh",
-      "display" : "Klingon"
+      "display" : "Klingon; tlhIngan-Hol",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Klingon"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2264,7 +2960,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "ug",
-      "display" : "Uighur"
+      "display" : "Uighur; Uyghur",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Uighur"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2334,12 +3038,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "wal",
-      "display" : "Wolaytta"
+      "display" : "Wolaitta; Wolaytta",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Wolaytta"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "war",
-      "display" : "Waray (Philippines)"
+      "display" : "Waray",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Waray (Philippines)"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2359,7 +3079,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "xal",
-      "display" : "Kalmyk"
+      "display" : "Kalmyk; Oirat",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Kalmyk"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2394,7 +3122,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "za",
-      "display" : "Zhuang"
+      "display" : "Zhuang; Chuang",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Zhuang"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2404,7 +3140,15 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "zbl",
-      "display" : "Blissymbols"
+      "display" : "Blissymbols; Blissymbolics; Bliss",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Blissymbols"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
@@ -2439,12 +3183,28 @@
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "zxx",
-      "display" : "No linguistic content"
+      "display" : "No linguistic content; Not applicable",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "No linguistic content"
+      }]
     },
     {
       "system" : "urn:ietf:bcp:47",
       "code" : "zza",
-      "display" : "Zaza"
+      "display" : "Zaza; Dimili; Dimli; Kirdki; Kirmanjki; Zazaki",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Zaza"
+      }]
     }]
   }
 }

@@ -508,7 +508,14 @@ about it both more durable and harder to see.
 * §The server SHALL support `excludeNested`, which forces a flat expansion§
 * An unknown code named in an enumerated `include` is skipped, not an error: the expansion contains
   the codes that do exist, and no issue is raised
-* §Where the expansion is knowingly incomplete - the underlying grammar is unbounded, or the server returned a base subset - the expansion SHALL be marked as unclosed rather than presented as complete§
+* §Where the expansion is knowingly incomplete - the underlying grammar is unbounded, or the server returned a base subset - the expansion SHALL be marked as unclosed rather than presented as complete§.
+  §That remains so when the value set also includes codes that could be counted: an unbounded include
+  makes the whole expansion unclosed, with no `total`§ *(test: `expand-langcodes-other-include`)*
+* §Where a value set gives its own display for an enumerated code (`ValueSet.compose.include.concept.display`),
+  that SHALL be the display in the expansion, and the code system's display SHALL be returned as a
+  designation with the use SNOMED CT `900000000000003001` (Fully specified name), as in the
+  specification's example. Where the value set's display is the code system's display, that designation
+  MAY be left out§ *(suite: `designation-display`, test: `designation-display-expand-custom`)*
 
 #### Expansion parameters
 
@@ -621,6 +628,12 @@ The same rules apply, less the value set. `CodeSystem/$validate-code` is tested 
 * Where the server holds the code system but the code is not in it, the answer is `result = false` with
   an `invalid-code` issue, not an error
 * Where the server does not hold the code system at all, that is an error
+* §A CodeableConcept is validated against the code system the request names, or with no `url`, against
+  the one code system among its codings that the server knows, whatever order the codings are in. A
+  coding from a code system the server does not know is then reported with a warning that the code
+  system could not be found, and the result is true where the known coding is valid§ - not with the
+  value set message that another coding is in the value set: there is no value set *(tests:
+  `validation-unknown-systems-cs-cc-unknown-known`, `-known-unknown`, `-unknown-known-bad`)*
 
 ### Batch validation
 
@@ -702,6 +715,14 @@ says it has no mapping, or is not related to one of them.
   the R4 names§
 * §The server SHALL accept `targetSystem`, and SHOULD accept `targetScope` (`target` in R4), to
   constrain what the answer may be§
+* §Where the concept is a CodeableConcept (`sourceCodeableConcept`, `targetCodeableConcept`, or
+  `codeableConcept` in R4), the server SHALL consider every coding in it, not just the first§. The
+  specification says the server "can translate any of the coding values ... as it chooses": that lets
+  the server choose which of the codings to translate, not leave some of them unexamined. So a
+  CodeableConcept whose first coding cannot be translated and whose second can SHALL be translated, and
+  `result` is true if any coding was translated. §tx.fhir.org SHALL translate every coding that can be
+  translated, returning the matches for each, and where none can, SHALL say why for each coding§
+  *(tests: `translate-cc-second-coding`, `translate-cc-both-codings`, `translate-cc-no-coding`)*
 
 #### Choosing the ConceptMap
 
@@ -718,23 +739,48 @@ says it has no mapping, or is not related to one of them.
   its `unmapped` SHALL NOT fire for that code§. Were it otherwise, a map with `unmapped mode = fixed`
   would answer for every code in the code system its group names, whatever its author declared, and
   `sourceScope` would have no effect on any map that has an `unmapped` - which is most of them
+* §Where the request names a map and that map gives no translation, the server SHALL say why, in an
+  `issues` parameter (an OperationOutcome, as in `$validate-code`) with an `error` for each reason§. The
+  answer is still a successful operation (HTTP 200) with `result = false`. The reasons are:
+
+  | Reason | `tx-issue-type` | test |
+  | --- | --- | --- |
+  | the map is not known to the server | `not-found` | `translate-map-unknown` |
+  | the code is not in the map's `sourceScope` | `not-in-vs` | `translate-6b` |
+  | the map has no group from the code's system to the requested target | `code-rule` | `translate-map-no-group` |
+  | the map's targets for the code are not in the requested `targetScope` | `not-in-vs` | `translate-map-target-scope` |
+  | the groups that apply have no mapping for the code | `code-rule` | `translate-map-no-mapping`, `translate-4` |
+
+  A map the server does not know is therefore *not* a 4xx: the client asked a question about a code,
+  and the answer is that it cannot be translated, and why. Each issue names the map as `{url}|{version}`
+  and the code
+* §Where the request names no map and nothing is translated, a server MAY report the same issues, one
+  for each candidate map - a map whose source system is the code's system, and whose target system is
+  the requested `targetSystem`, or whose `targetScope` is the requested `targetScope`, or one of whose
+  group target systems is a system the requested `targetScope` draws on - naming each map as
+  `{url}|{version}`. tx.fhir.org SHALL do so§ *(tests: `translate-6a`, `translate-scope-2`)*. This was
+  agreed with the Ontoserver team as optional for servers in general: which maps a server considers when
+  it chooses for the client is its own business
 * §Every match SHALL report in `originMap`, as `{url}|{version}`§, the map the server **entered** - not
   the map that ultimately supplied the value. Where a delegation was followed, the match belongs to
   the delegating map. **In R4** this parameter is named `source`
 
 #### The result
 
-* §`result` SHALL be true where any valid mapping was found, and false where none was. There are three
-  different negative answers, and a server SHALL distinguish them§:
+* §`result` SHALL be true where any valid mapping was found, and false where none was§. As the
+  specification says, `result` can only be true if at least one match has a relationship other than
+  `not-related-to`. §There are several different ways of not translating a code, and a server SHALL
+  distinguish them§:
 
   | | `result` | `match` |
   | --- | --- | --- |
-  | a map applies and says explicitly that there is no mapping | `true` | one, with `noMap = true` and no `concept` |
+  | a map applies and says explicitly that there is no mapping | `false` | one, with `noMap = true` and no `concept` |
   | a map applies, has no element for the code, and its `unmapped` fires | `true` | the unmapped concept |
+  | a map applies, but has no element for the code and no `unmapped` | `false` | none |
   | no map applies at all | `false` | none |
 
-  The third is a successful operation with a negative answer, so it returns HTTP 200 with a `message`
-  saying why - not a 4xx
+  None of these is an error: each is a successful operation with a negative answer, so it returns HTTP
+  200 with a `message` saying why (and, where a map was named, the `issues` above) - not a 4xx
 * §Each mapping SHALL be returned as a `match` parameter, whose parts are `concept` (the target Coding),
   `relationship`, `originMap`, and `sourceConcept` (the Coding that was translated)§. §**In R4** the
   relationship is reported in `equivalence`, using the R4 codes (`equivalent`, `narrower`, `wider`,
@@ -763,7 +809,8 @@ says it has no mapping, or is not related to one of them.
 
 * §Where the ConceptMap explicitly states that a code has no mapping - `noMap` in R5, a target with no
   code in R4 - the server SHALL return a `match` with `noMap = true` and **no** `concept`, and
-  `result = true`§. "There is definitively no mapping" is an answer, not a failure
+  `result = false`§. "There is definitively no mapping" is still an answer, not a failure: the match
+  is how the client tells it apart from a map that simply has nothing to say about the code
 * `unmapped` answers the question "this map covers the code, but has no element for it". A code that
   is outside the map's `sourceScope` is not covered at all, and is disposed of by the scope rule above
   rather than by `unmapped`
@@ -901,6 +948,19 @@ in an instance *(suite: `notSelectable`)*.
 Note that some of these extensions may be supported by rejecting instances that contain them, depending on the 
 specific use cases that the server supports. E.g., if the server does not support externally derived code systems 
 then the code system extensions are not relevant.
+
+#### Implicit rules
+
+*(suite: `implicit-rules`)*
+
+§A resource with `implicitRules` the server does not understand SHALL NOT be used: the server SHALL
+refuse the request as an error in the request (4xx), with an issue that says where the implicit rules
+are§. The rules may change the meaning of anything in the resource, so they are treated like an unknown
+modifier extension on it. This applies to a value set, a code system (including one a value set
+includes, and a supplement), a concept map, and the request's own `Parameters` resource, for every
+operation. §Servers SHALL accept `https://hl7.org/fhir/implicit-rules/omitted-mandatory-interversion-code`§
+(content converted between FHIR versions that left out a code the other version requires); the tests
+don't cover it.
 
 In R4, several R5 elements are carried as cross-version extensions. Those are not optional either - see
 [R4 and the Test Cases](r4.html), and `ValueSet.compose.property` above.

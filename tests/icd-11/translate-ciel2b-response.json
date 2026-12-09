@@ -1,8 +1,29 @@
 {
   "resourceType" : "Parameters",
   "parameter" : [{
+    "name" : "issues",
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "issue" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueString" : "TRANSLATE_CONCEPTMAP_NO_MAPPING"
+        }],
+        "severity" : "error",
+        "code" : "business-rule",
+        "details" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+            "code" : "code-rule"
+          }],
+          "text" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/cm-ciel-icd11-reverse has no mapping for http://id.who.int/icd/release/11/mms#1904876434/unspecified/871564532"
+        }
+      }]
+    }
+  },
+  {
     "name" : "message",
-    "valueString" : "$string$"
+    "valueString" : "No translations found"
   },
   {
     "name" : "result",

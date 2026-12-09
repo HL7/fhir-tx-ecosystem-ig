@@ -23,7 +23,15 @@
     "contains" : [{
       "system" : "http://id.who.int/icd/release/11/mms",
       "code" : "2080365623",
-      "display" : "Intestinal infections due to Shigella",
+      "display" : "Shigellosis",
+      "designation" : [{
+        "language" : "en",
+        "use" : {
+          "system" : "http://snomed.info/sct",
+          "code" : "900000000000003001"
+        },
+        "value" : "Intestinal infections due to Shigella"
+      }],
       "property" : [{
         "code" : "classificationCode",
         "valueCode" : "1A02"
