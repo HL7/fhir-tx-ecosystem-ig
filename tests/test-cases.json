@@ -1626,7 +1626,7 @@
       },
       {
         "name" : "designation-display-expand-custom",
-        "description" : "A value set that gives its own displays for enumerated codes: the expansion display is the value set's display, and the code system's display must be given as a designation (SNOMED CT 900000000000003001, as in the spec's example); where the value set's display is the code system's display, that designation is optional",
+        "description" : "A value set that gives its own displays for enumerated codes: the expansion display is the value set's display, and the code system's display must be given as a designation (SNOMED CT 900000000000549004, acceptable); where the value set's display is the code system's display, that designation is optional",
         "operation" : "expand",
         "request" : "designation-display/designation-display-expand-custom-request-parameters.json",
         "response" : "designation-display/designation-display-expand-custom-response-valueSet.json"
