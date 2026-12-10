@@ -3172,7 +3172,7 @@
     "description" : "Testing various version issues. There's two versions of a code system, and three value sets that select different versions",
     "setup" : ["simple/codesystem-simple.json", "simple/codesystem-noversion.json", "simple/valueset-all.json",
         "version/codesystem-version-1.json", "version/codesystem-version-2.json", "version/valueset-all-version-1.json", "version/valueset-all-version-2.json", "version/valueset-all-version.json",
-        "version/valueset-version-1.json", "version/valueset-version-2.json", "version/valueset-version-n.json", "version/valueset-version-w.json", "version/valueset-version-w-bad.json", "version/valueset-version-mixed.json"
+        "version/valueset-version-1.json", "version/valueset-version-2.json", "version/valueset-version-n.json", "version/valueset-version-w.json", "version/valueset-version-w-bad.json", "version/valueset-version-mixed.json", "version/valueset-version-import-child.json", "version/valueset-version-import-group.json", "version/valueset-version-import-group-any.json"
       ],
     "tests" : [
       {
@@ -4874,6 +4874,20 @@
         "profile" : "version/parameters-fixed-version-multiple.json",
         "request" : "version/coding-vnn-vsnn-request-parameters.json",
         "response" : "version/coding-vnn-vsnn-force-multiple-response-outcome.json"
+      },
+      {
+        "name" : "version-import-group",
+        "description" : "CodeableConcept with a code (no version) that isn't in a value set that only imports one pinned to version 1.0.0: the code is looked up in the version the imported value set names",
+        "operation" : "validate-code",
+        "request" : "version/codeableconcept-import-group-request-parameters.json",
+        "response" : "version/codeableconcept-import-group-response-parameters.json"
+      },
+      {
+        "name" : "version-import-group-any",
+        "description" : "As version-import-group, but the value set also includes the code system with no version (any version): no version is implied, so the code is looked up in the latest version",
+        "operation" : "validate-code",
+        "request" : "version/codeableconcept-import-group-any-request-parameters.json",
+        "response" : "version/codeableconcept-import-group-any-response-parameters.json"
       }
     ]
   },{
@@ -11531,6 +11545,14 @@
         "operation" : "expand",
         "request" : "sct/ecl/expand-ecl-concrete-integer-negative-request.json",
         "response" : "sct/ecl/expand-ecl-concrete-integer-negative-response.json"
+      },
+      {
+        "name" : "snomed-expand-ecl-concrete-not-numeric",
+        "description" : "Invalid ECL: a numeric concrete value must be a number - #abc is a syntax error, not a comparison that matches nothing.",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "sct/ecl/expand-ecl-concrete-not-numeric-request.json",
+        "response" : "sct/ecl/expand-ecl-concrete-not-numeric-response.json"
       },
       {
         "name" : "snomed-expand-ecl-concept-filter-active-not-equals",
