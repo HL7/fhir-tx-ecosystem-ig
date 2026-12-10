@@ -2375,7 +2375,10 @@
         "language/valueset-en-enlang-multi.json", "language/valueset-en-en-multi.json", "inactive/valueset-all.json", "inactive/codesystem-inactive.json",
         "version/codesystem-version-1.json", "version/valueset-all-version-1.json",
         "validation/codesystem-version-needed.json", "validation/valueset-version-needed.json", "validation/valueset-version-needed-pinned.json",
-        "validation/valueset-unknown-systems.json"
+        "validation/valueset-unknown-systems.json",
+        "validation/valueset-unknown-version-child.json", "validation/valueset-other-system-child.json",
+        "validation/valueset-group-unknown-first.json", "validation/valueset-group-unknown-last.json",
+        "validation/valueset-include-unknown-first.json", "validation/valueset-include-unknown-last.json"
       ],
     "tests" : [
       {
@@ -2618,6 +2621,48 @@
         "operation" : "validate-code",
         "request" : "validation/unknown-systems-vs-unknown-cc-unknown-known-request-parameters.json",
         "response" : "validation/unknown-systems-vs-unknown-cc-unknown-known-response-parameters.json"
+      },
+      {
+        "name" : "validation-group-unknown-first",
+        "description" : "A value set that imports a value set on a version of the simple code system that no server has, then a value set on another code system, and simple#code1: whether the code is in the first can't be said, and it isn't in the second, so the result is false, caused by the unknown version - not a plain 'not in the value set'",
+        "operation" : "validate-code",
+        "request" : "validation/group-unknown-first-request-parameters.json",
+        "response" : "validation/group-unknown-first-response-parameters.json"
+      },
+      {
+        "name" : "validation-group-unknown-last",
+        "description" : "As validation-group-unknown-first, with the imports the other way round: the answer doesn't depend on their order",
+        "operation" : "validate-code",
+        "request" : "validation/group-unknown-last-request-parameters.json",
+        "response" : "validation/group-unknown-last-response-parameters.json"
+      },
+      {
+        "name" : "validation-include-unknown-first-good",
+        "description" : "A value set that includes all of a version of the simple code system that no server has, then all of the simple code system, and simple#code1: the second include has it, so the code is in the value set whatever the first would have said (the includes are a union)",
+        "operation" : "validate-code",
+        "request" : "validation/include-unknown-first-good-request-parameters.json",
+        "response" : "validation/include-unknown-first-good-response-parameters.json"
+      },
+      {
+        "name" : "validation-include-unknown-last-good",
+        "description" : "As validation-include-unknown-first-good, with the includes the other way round: the answer doesn't depend on their order",
+        "operation" : "validate-code",
+        "request" : "validation/include-unknown-last-good-request-parameters.json",
+        "response" : "validation/include-unknown-last-good-response-parameters.json"
+      },
+      {
+        "name" : "validation-include-unknown-first-bad",
+        "description" : "As validation-include-unknown-first-good, with simple#code99, which the simple code system doesn't have: it isn't in the second include, and whether it is in the first can't be said, so the result is false, caused by the unknown version",
+        "operation" : "validate-code",
+        "request" : "validation/include-unknown-first-bad-request-parameters.json",
+        "response" : "validation/include-unknown-first-bad-response-parameters.json"
+      },
+      {
+        "name" : "validation-include-unknown-last-bad",
+        "description" : "As validation-include-unknown-first-bad, with the includes the other way round: the answer doesn't depend on their order",
+        "operation" : "validate-code",
+        "request" : "validation/include-unknown-last-bad-request-parameters.json",
+        "response" : "validation/include-unknown-last-bad-response-parameters.json"
       },
       {
         "name" : "validation-simple-coding-bad-system2",
@@ -7358,6 +7403,14 @@
         "version" : "!4.0",
         "request" : "translate-check/translate-cc-other-request-parameters.json",
         "response" : "translate-check/translate-cc-other-response-parameters.json"
+      },
+      {
+        "name" : "translate-cc-other-versioned",
+        "description" : "As translate-cc-other, with the version of the target code system on code2: the ConceptMaps name their target system without a version, so they apply to any version of it, and say the same",
+        "operation" : "validate-code",
+        "version" : "!4.0",
+        "request" : "translate-check/translate-cc-other-versioned-request-parameters.json",
+        "response" : "translate-check/translate-cc-other-versioned-response-parameters.json"
       },
       {
         "name" : "translate-cc-nomap",

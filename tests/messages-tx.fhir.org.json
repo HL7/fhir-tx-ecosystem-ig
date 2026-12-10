@@ -2572,5 +2572,21 @@
   },
   "implicit-rules/params-lookup-response.json" : {
     "1" : "The request can't be processed: the Parameters resource has implicit rules that aren't understood (http://hl7.org/fhir/test/implicit-rules/unknown)"
+  },
+  "validation/group-unknown-first-response-parameters.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0"
+  },
+  "validation/group-unknown-last-response-parameters.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0"
+  },
+  "validation/include-unknown-first-bad-response-parameters.json" : {
+    "1" : "Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0",
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
+  },
+  "validation/include-unknown-last-bad-response-parameters.json" : {
+    "1" : "Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0",
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   }
 }
