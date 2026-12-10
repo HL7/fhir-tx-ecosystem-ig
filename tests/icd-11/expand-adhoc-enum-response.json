@@ -28,7 +28,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Intestinal infections due to Shigella"
       }],

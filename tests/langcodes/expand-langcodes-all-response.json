@@ -54,7 +54,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Adyghe"
       }]
@@ -87,7 +87,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Ainu (Japan)"
       }]
@@ -135,7 +135,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old English (ca. 450-1100)"
       }]
@@ -163,7 +163,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Official Aramaic (700-300 BCE)"
       }]
@@ -176,7 +176,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Mapudungun"
       }]
@@ -209,7 +209,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Asturian"
       }]
@@ -277,7 +277,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Basa (Cameroon)"
       }]
@@ -300,7 +300,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Beja"
       }]
@@ -313,7 +313,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Bemba (Zambia)"
       }]
@@ -351,7 +351,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Bini"
       }]
@@ -419,7 +419,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Bilin"
       }]
@@ -432,7 +432,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Catalan"
       }]
@@ -500,7 +500,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Mari (Russia)"
       }]
@@ -523,7 +523,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Chipewyan"
       }]
@@ -566,7 +566,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "English-based creoles and pidgins"
       }]
@@ -579,7 +579,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "French-based creoles and pidgins"
       }]
@@ -592,7 +592,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Portuguese-based creoles and pidgins"
       }]
@@ -610,7 +610,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Crimean Tatar"
       }]
@@ -638,7 +638,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Church Slavic"
       }]
@@ -701,7 +701,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Tlicho"
       }]
@@ -719,7 +719,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Dogri (macrolanguage)"
       }]
@@ -747,7 +747,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Middle Dutch (ca. 1050-1350)"
       }]
@@ -760,7 +760,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Dhivehi"
       }]
@@ -803,7 +803,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Modern Greek (1453-)"
       }]
@@ -826,7 +826,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Middle English (1100-1500)"
       }]
@@ -844,7 +844,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Spanish"
       }]
@@ -877,7 +877,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Fang (Equatorial Guinea)"
       }]
@@ -905,7 +905,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Filipino"
       }]
@@ -943,7 +943,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Middle French (ca. 1400-1600)"
       }]
@@ -956,7 +956,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old French (842-ca. 1400)"
       }]
@@ -1004,7 +1004,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Gbaya (Central African Republic)"
       }]
@@ -1017,7 +1017,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Scottish Gaelic"
       }]
@@ -1050,7 +1050,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Middle High German (ca. 1050-1500)"
       }]
@@ -1068,7 +1068,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old High German (ca. 750-1050)"
       }]
@@ -1101,7 +1101,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Ancient Greek (to 1453)"
       }]
@@ -1114,7 +1114,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Swiss German"
       }]
@@ -1137,7 +1137,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Gwichʼin"
       }]
@@ -1180,7 +1180,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Himachali languages"
       }]
@@ -1198,7 +1198,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Hmong"
       }]
@@ -1226,7 +1226,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Haitian"
       }]
@@ -1274,7 +1274,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Interlingue"
       }]
@@ -1292,7 +1292,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Sichuan Yi"
       }]
@@ -1405,7 +1405,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kachin"
       }]
@@ -1418,7 +1418,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kamba (Kenya)"
       }]
@@ -1461,7 +1461,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Khotanese"
       }]
@@ -1474,7 +1474,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kikuyu"
       }]
@@ -1487,7 +1487,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kuanyama"
       }]
@@ -1505,7 +1505,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kalaallisut"
       }]
@@ -1518,7 +1518,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Khmer"
       }]
@@ -1546,7 +1546,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Konkani (macrolanguage)"
       }]
@@ -1624,7 +1624,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kirghiz"
       }]
@@ -1657,7 +1657,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Luxembourgish"
       }]
@@ -1680,7 +1680,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Limburgan"
       }]
@@ -1798,7 +1798,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Mende (Sierra Leone)"
       }]
@@ -1816,7 +1816,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Middle Irish (900-1200)"
       }]
@@ -1839,7 +1839,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Mi'kmaq"
       }]
@@ -1912,7 +1912,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Malay (macrolanguage)"
       }]
@@ -1990,7 +1990,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Norwegian Bokmål"
       }]
@@ -2003,7 +2003,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "North Ndebele"
       }]
@@ -2016,7 +2016,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Low German"
       }]
@@ -2029,7 +2029,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Nepali (macrolanguage)"
       }]
@@ -2042,7 +2042,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Nepal Bhasa"
       }]
@@ -2075,7 +2075,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Dutch"
       }]
@@ -2088,7 +2088,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Norwegian Nynorsk"
       }]
@@ -2111,7 +2111,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old Norse"
       }]
@@ -2129,7 +2129,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "South Ndebele"
       }]
@@ -2142,7 +2142,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Pedi"
       }]
@@ -2160,7 +2160,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Navajo"
       }]
@@ -2173,7 +2173,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Classical Newari"
       }]
@@ -2186,7 +2186,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Nyanja"
       }]
@@ -2234,7 +2234,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Oriya (macrolanguage)"
       }]
@@ -2247,7 +2247,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Ossetian"
       }]
@@ -2265,7 +2265,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Ottoman Turkish (1500-1928)"
       }]
@@ -2283,7 +2283,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Panjabi"
       }]
@@ -2311,7 +2311,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Pampanga"
       }]
@@ -2334,7 +2334,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old Persian (ca. 600-400 B.C.)"
       }]
@@ -2377,7 +2377,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old Provençal (to 1500)"
       }]
@@ -2390,7 +2390,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Pushto"
       }]
@@ -2423,7 +2423,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Rarotongan"
       }]
@@ -2446,7 +2446,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Romanian"
       }]
@@ -2474,7 +2474,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Macedo-Romanian"
       }]
@@ -2572,7 +2572,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Old Irish (to 900)"
       }]
@@ -2585,7 +2585,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Sign languages"
       }]
@@ -2603,7 +2603,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Sinhala"
       }]
@@ -2731,7 +2731,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Southern Sotho"
       }]
@@ -2769,7 +2769,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Swahili (macrolanguage)"
       }]
@@ -2862,7 +2862,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Klingon"
       }]
@@ -2965,7 +2965,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Uighur"
       }]
@@ -3043,7 +3043,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Wolaytta"
       }]
@@ -3056,7 +3056,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Waray (Philippines)"
       }]
@@ -3084,7 +3084,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Kalmyk"
       }]
@@ -3127,7 +3127,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Zhuang"
       }]
@@ -3145,7 +3145,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Blissymbols"
       }]
@@ -3188,7 +3188,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "No linguistic content"
       }]
@@ -3201,7 +3201,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Zaza"
       }]

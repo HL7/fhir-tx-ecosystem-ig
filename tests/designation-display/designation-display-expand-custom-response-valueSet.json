@@ -50,7 +50,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Display 1"
       }]
@@ -63,7 +63,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Display 2a"
       }]
@@ -81,7 +81,7 @@
         "language" : "en",
         "use" : {
           "system" : "http://snomed.info/sct",
-          "code" : "900000000000003001"
+          "code" : "900000000000549004"
         },
         "value" : "Display 3"
       }]
