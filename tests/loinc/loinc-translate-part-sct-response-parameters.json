@@ -18,6 +18,11 @@
       "valueCode" : "equivalent"
     },
     {
+      "$optional$" : true,
+      "name" : "note",
+      "valueString" : "$string$"
+    },
+    {
       "name" : "originMap",
       "valueCanonical" : "http://loinc.org/cm/sct"
     },
