@@ -1,0 +1,25 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "supplement-scope",
+  "url": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+  "version": "1.0.0",
+  "name": "SupplementScopeTestCodeSystem",
+  "title": "Supplement Scope Test Code System",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "language": "en",
+  "caseSensitive": true,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "c1",
+      "display": "Code One"
+    },
+    {
+      "code": "c2",
+      "display": "Code Two"
+    }
+  ]
+}

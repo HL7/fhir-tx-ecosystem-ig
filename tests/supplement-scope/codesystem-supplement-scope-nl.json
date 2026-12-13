@@ -1,0 +1,55 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "supplement-scope-nl",
+  "url": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl",
+  "version": "1.0.0",
+  "name": "SupplementScopeTestSupplement",
+  "title": "Supplement Scope Test Supplement",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "language": "en",
+  "caseSensitive": true,
+  "content": "supplement",
+  "supplements": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+  "property": [
+    {
+      "code": "band",
+      "uri": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl#band",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "c1",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "Code Een"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "urgent"
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "Code Twee"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "routine"
+        }
+      ]
+    }
+  ]
+}
