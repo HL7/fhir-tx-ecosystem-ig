@@ -2598,5 +2598,22 @@
   "version/codeableconcept-import-group-any-response-parameters.json" : {
     "1" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/version-import-group-any|5.0.0'",
     "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version#code3' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-import-group-any|5.0.0'"
+  },
+  "simple/simple-expand-isnota-invalid-response-valueSet.json" : {
+    "1" : "The value set include filter 'concept is-not-a xxxx' refers to a code that is not in the code system 'http://hl7.org/fhir/test/CodeSystem/simple|0.1.0', so the filter matches no codes"
+  },
+  "simple/simple-expand-isnota-invalid-response-outcome.json" : {
+    "1" : "The value set include filter 'concept is-not-a xxxx' refers to a code that is not in the code system 'http://hl7.org/fhir/test/CodeSystem/simple|0.1.0', so the value set can't be expanded"
+  },
+  "simple/simple-validate-isnota-invalid-response-parameters.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/simple#code3' is not in the value set 'http://hl7.org/fhir/test/ValueSet/simple-filter-isnota-invalid|5.0.0'",
+    "2" : "The value set 'http://hl7.org/fhir/test/ValueSet/simple-filter-isnota-invalid|5.0.0' is not valid: The value set include filter 'concept is-not-a xxxx' refers to a code that is not in the code system 'http://hl7.org/fhir/test/CodeSystem/simple|0.1.0'",
+    "3" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/simple#code3' is not in the value set 'http://hl7.org/fhir/test/ValueSet/simple-filter-isnota-invalid|5.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/simple-filter-isnota-invalid|5.0.0' is not valid: The value set include filter 'concept is-not-a xxxx' refers to a code that is not in the code system 'http://hl7.org/fhir/test/CodeSystem/simple|0.1.0'"
+  },
+  "sct/expand-concept-in-language-refset-response.json" : {
+    "1" : "The members of reference set 900000000000509007 aren't concepts (a language reference set's members are descriptions), so concept in can't be evaluated for it"
+  },
+  "sct/validate-concept-in-language-refset-response.json" : {
+    "1" : "The members of reference set 900000000000509007 aren't concepts (a language reference set's members are descriptions), so concept in can't be evaluated for it"
   }
 }

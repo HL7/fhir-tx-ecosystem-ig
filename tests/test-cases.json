@@ -45,7 +45,7 @@
     "mode" : "general",
     "description" : "basic tests, setting up for the API tests to come",
     "runner" : "7.0.6",
-    "setup" : ["simple/codesystem-simple.json", "simple/valueset-all.json", "simple/valueset-active.json", "simple/valueset-inactive.json", "simple/valueset-enumerated.json", "simple/valueset-enumerated-bad.json", "simple/valueset-enumerated-invalid.json", "simple/valueset-filter-isa-invalid.json", "simple/valueset-filter-isa.json", "simple/valueset-filter-child-of.json", "simple/valueset-filter-concept-not-in.json", "simple/valueset-filter-code-not-in.json", "simple/valueset-filter-property.json", "simple/valueset-filter-regex.json", "simple/valueset-filter-regex-alt.json",
+    "setup" : ["simple/codesystem-simple.json", "simple/valueset-all.json", "simple/valueset-active.json", "simple/valueset-inactive.json", "simple/valueset-enumerated.json", "simple/valueset-enumerated-bad.json", "simple/valueset-enumerated-invalid.json", "simple/valueset-filter-isa-invalid.json", "simple/valueset-filter-isa.json", "simple/valueset-filter-isnota-invalid.json", "simple/valueset-filter-child-of.json", "simple/valueset-filter-concept-not-in.json", "simple/valueset-filter-code-not-in.json", "simple/valueset-filter-property.json", "simple/valueset-filter-regex.json", "simple/valueset-filter-regex-alt.json",
     "simple/valueset-filter-regex2.json", "simple/valueset-filter-regex-prop.json", "simple/valueset-filter-regex-none.json", "simple/valueset-filter-repeating-property.json",
     "simple/codesystem-sparse-properties.json", "simple/valueset-simple-filter-prop-exists-true.json", "simple/valueset-simple-filter-prop-exists-false.json", "simple/valueset-simple-filter-prop-not-in.json"],
     "tests" :[
@@ -109,6 +109,20 @@
         "operation" : "validate-code",
         "request" : "simple/simple-validate-isa-invalid-request-parameters.json",
         "response" : "simple/simple-validate-isa-invalid-response-parameters.json"
+      },{
+        "name" : "simple-expand-isnota-invalid",
+        "description" : "Expansion of a value set that includes a valid code, and everything that is-not-a xxxx (a code that is not in the code system). As for is-a, the server may refuse to expand the value set (4xx), or expand it with just the valid code, saying the filter referred to an invalid code in an expansion-issue (200): an unknown code doesn't make is-not-a select everything",
+        "operation" : "expand",
+        "http-code" : "200|4xx",
+        "request" : "simple/simple-expand-isnota-invalid-request-parameters.json",
+        "response:200" : "simple/simple-expand-isnota-invalid-response-valueSet.json",
+        "response:4xx" : "simple/simple-expand-isnota-invalid-response-outcome.json"
+      },{
+        "name" : "simple-validate-isnota-invalid",
+        "description" : "$validate-code of code3 (in the code system, and not below xxxx) against a value set that is invalid: it has an is-not-a filter on a code that is not in the code system (xxxx). Not in the value set, and an error saying that the value set is not valid, and why",
+        "operation" : "validate-code",
+        "request" : "simple/simple-validate-isnota-invalid-request-parameters.json",
+        "response" : "simple/simple-validate-isnota-invalid-response-parameters.json"
       },{
         "name" : "simple-expand-isa",
         "description" : "Expansion containing a filter on the code system using is-a relationship",
@@ -9216,7 +9230,7 @@
     "mode" : "snomed",
     "description" : "This snomed tests are based on the testing subset in the tx-ecosystem IG github repo (see /tx-source)",
     "runner" : "7.0.6",
-    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json", "sct/codesystem-sct-supplement-properties.json" ],
+    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json", "sct/codesystem-sct-supplement-properties.json", "sct/valueset-filter-in-language-refset.json" ],
     "tests" : [
       {
         "name" : "snomed-inactive-display-lenient",
@@ -10078,6 +10092,20 @@
         "operation" : "validate-code",
         "request" : "sct/validate-code-concept-in-request.json",
         "response" : "sct/validate-code-concept-in-response.json"
+      },{
+        "name" : "snomed-expand-concept-in-language-refset",
+        "description" : "concept in 900000000000509007 |US English|: a language reference set's members are descriptions, not concepts, so the filter can't be evaluated, and the value set can't be expanded",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "sct/expand-concept-in-language-refset-request.json",
+        "response" : "sct/expand-concept-in-language-refset-response.json"
+      },{
+        "name" : "snomed-validate-concept-in-language-refset",
+        "description" : "$validate-code against concept in 900000000000509007 |US English|: a language reference set's members are descriptions, not concepts, so the filter can't be evaluated",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "sct/validate-concept-in-language-refset-request.json",
+        "response" : "sct/validate-concept-in-language-refset-response.json"
       },{
         "name" : "snomed-expand-code-in",
         "description" : "code in with three plain codes: code is the same filter property as concept (value sets in production use it), so all three are in the expansion",

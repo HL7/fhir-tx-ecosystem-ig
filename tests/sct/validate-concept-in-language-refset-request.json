@@ -1,0 +1,17 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "url",
+      "valueUri": "http://hl7.org/fhir/test/ValueSet/sct-filter-in-language-refset"
+    },
+    {
+      "name": "code",
+      "valueCode": "71650008"
+    },
+    {
+      "name": "system",
+      "valueUri": "http://snomed.info/sct"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resourceType": "ValueSet",
+  "id": "sct-filter-in-language-refset",
+  "url": "http://hl7.org/fhir/test/ValueSet/sct-filter-in-language-refset",
+  "version": "5.0.0",
+  "name": "SCTFilterInLanguageRefsetValueSet",
+  "title": "SCT Filter In Language Refset ValueSet",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "description": "concept in 900000000000509007 |US English|: a language reference set, whose members are descriptions, not concepts",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/xsct/31000003106/version/20250909",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "in",
+            "value": "900000000000509007"
+          }
+        ]
+      }
+    ]
+  }
+}
