@@ -1,0 +1,19 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-all",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-all",
+  "version": "1.0.0",
+  "name": "SupplementScopeAll",
+  "title": "Supplement Scope: all codes, no supplement",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-parent-import",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-parent-import",
+  "version": "1.0.0",
+  "name": "SupplementScopeParentImport",
+  "title": "Supplement Scope: parent that imports the filtering child",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "compose": {
+    "include": [
+      {
+        "valueSet": [
+          "http://hl7.org/fhir/test/ValueSet/supplement-scope-child-filter"
+        ]
+      }
+    ]
+  }
+}

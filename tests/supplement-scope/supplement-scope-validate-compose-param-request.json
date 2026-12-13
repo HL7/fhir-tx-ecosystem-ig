@@ -1,0 +1,17 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "url",
+      "valueUri": "http://hl7.org/fhir/test/ValueSet/supplement-scope-compose-param"
+    },
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "code": "c1",
+        "display": "Code Een"
+      }
+    }
+  ]
+}

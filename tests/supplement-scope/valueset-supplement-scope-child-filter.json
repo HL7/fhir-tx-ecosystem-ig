@@ -1,0 +1,32 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-child-filter",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-child-filter",
+  "version": "1.0.0",
+  "name": "SupplementScopeChildFilter",
+  "title": "Supplement Scope: child that needs the supplement for a filter",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
+      "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl"
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "filter": [
+          {
+            "property": "band",
+            "op": "=",
+            "value": "urgent"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -8107,6 +8107,87 @@
       }
     ]
   },{
+    "name" : "supplement-scope",
+    "mode" : "general",
+    "description" : "Supplements and imported value sets: a supplement a value set asks for (valueset-supplement, or useSupplement in a valueset-expansion-parameter on its compose) applies to that value set and the value sets it imports, not to the value set that imports it; the request's useSupplement applies to all of them",
+    "setup" : [
+      "supplement-scope/codesystem-supplement-scope.json",
+      "supplement-scope/codesystem-supplement-scope-nl.json",
+      "supplement-scope/valueset-supplement-scope-all.json",
+      "supplement-scope/valueset-supplement-scope-compose-param.json",
+      "supplement-scope/valueset-supplement-scope-child-filter.json",
+      "supplement-scope/valueset-supplement-scope-child-supp.json",
+      "supplement-scope/valueset-supplement-scope-parent-import.json",
+      "supplement-scope/valueset-supplement-scope-parent-direct.json",
+      "supplement-scope/valueset-supplement-scope-group.json",
+      "supplement-scope/valueset-supplement-scope-group-supp.json"
+    ],
+    "tests" : [
+      {
+        "name" : "supplement-scope-validate-none",
+        "description" : "Base line: the value set doesn't ask for the supplement, so the display only the supplement has (Dutch) is not valid",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-none-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-none-response.json"
+      },
+      {
+        "name" : "supplement-scope-validate-compose-param",
+        "description" : "The value set asks for the supplement with a useSupplement valueset-expansion-parameter on its compose: the supplement's display is valid",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-compose-param-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-compose-param-response.json"
+      },
+      {
+        "name" : "supplement-scope-validate-import-in",
+        "description" : "The value set imports a value set that asks for the supplement (valueset-supplement) and filters on a property only the supplement defines: a code the filter selects is in the value set",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-import-in-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-import-in-response.json"
+      },
+      {
+        "name" : "supplement-scope-validate-import-out",
+        "description" : "As supplement-scope-validate-import-in: a code the supplement property filter doesn't select is not in the value set",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-import-out-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-import-out-response.json"
+      },
+      {
+        "name" : "supplement-scope-validate-parent-direct",
+        "description" : "The value set includes the code system itself, and imports a value set that asks for the supplement. The imported value set's supplement doesn't apply to the value set's own include of the code system, so the display only the supplement has is not valid",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-parent-direct-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-parent-direct-response.json"
+      },
+      {
+        "name" : "supplement-scope-validate-parent-direct-use",
+        "description" : "As supplement-scope-validate-parent-direct, with the supplement asked for by the request (useSupplement): the request's supplement applies to the whole value set, so the display is valid",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-parent-direct-use-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-parent-direct-use-response.json"
+      },
+      {
+        "name" : "supplement-scope-expand-group-none",
+        "description" : "Base line: a value set that only imports another, with no supplement: the Dutch display isn't available",
+        "operation" : "expand",
+        "request" : "supplement-scope/supplement-scope-expand-group-none-request.json",
+        "response" : "supplement-scope/supplement-scope-expand-group-none-response.json"
+      },
+      {
+        "name" : "supplement-scope-expand-group-supp",
+        "description" : "A value set that only imports another, and asks for the supplement (valueset-supplement): the supplement applies to the imported value set's codes, and is used",
+        "operation" : "expand",
+        "request" : "supplement-scope/supplement-scope-expand-group-supp-request.json",
+        "response" : "supplement-scope/supplement-scope-expand-group-supp-response.json"
+      },
+      {
+        "name" : "supplement-scope-expand-group-use",
+        "description" : "A value set that only imports another, with the supplement asked for by the request (useSupplement): the supplement applies to the imported value set's codes, and is used",
+        "operation" : "expand",
+        "request" : "supplement-scope/supplement-scope-expand-group-use-request.json",
+        "response" : "supplement-scope/supplement-scope-expand-group-use-response.json"
+      }
+    ]
+  },{
     "name" : "tx.fhir.org",
     "mode" : "tx.fhir.org",
     "description" : "These are tx.fhir.org specific tests. There's no expectation that other servers will pass these tests, and they are not executed by default. (other servers can, but they depend on other set up not controlled by the tests",

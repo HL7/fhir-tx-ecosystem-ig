@@ -1,0 +1,17 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "url",
+      "valueUri": "http://hl7.org/fhir/test/ValueSet/supplement-scope-group"
+    },
+    {
+      "name": "useSupplement",
+      "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl"
+    },
+    {
+      "name": "displayLanguage",
+      "valueCode": "nl"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "extension"
+  ],
+  "resourceType": "ValueSet",
+  "id": "$id$",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-group",
+  "version": "1.0.0",
+  "name": "SupplementScopeGroup",
+  "title": "Supplement Scope: grouping value set",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "id": "$id$",
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 2,
+    "parameter": [
+      {
+        "name": "displayLanguage",
+        "valueCode": "nl"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/supplement-scope|1.0.0"
+      },
+      {
+        "$optional$": true,
+        "name": "used-valueset",
+        "valueUri": "http://hl7.org/fhir/test/ValueSet/supplement-scope-all|1.0.0"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "code": "c1",
+        "display": "Code One"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "code": "c2",
+        "display": "Code Two"
+      }
+    ]
+  }
+}

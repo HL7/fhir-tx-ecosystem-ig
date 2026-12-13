@@ -1,0 +1,34 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-compose-param",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-compose-param",
+  "version": "1.0.0",
+  "name": "SupplementScopeComposeParam",
+  "title": "Supplement Scope: useSupplement as a compose expansion parameter",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "compose": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/valueset-expansion-parameter",
+        "extension": [
+          {
+            "url": "name",
+            "valueCode": "useSupplement"
+          },
+          {
+            "url": "value",
+            "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl"
+          }
+        ]
+      }
+    ],
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-group",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-group",
+  "version": "1.0.0",
+  "name": "SupplementScopeGroup",
+  "title": "Supplement Scope: grouping value set",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-12",
+  "publisher": "FHIR Project",
+  "compose": {
+    "include": [
+      {
+        "valueSet": [
+          "http://hl7.org/fhir/test/ValueSet/supplement-scope-all"
+        ]
+      }
+    ]
+  }
+}
