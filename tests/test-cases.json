@@ -3186,7 +3186,8 @@
     "description" : "Testing various version issues. There's two versions of a code system, and three value sets that select different versions",
     "setup" : ["simple/codesystem-simple.json", "simple/codesystem-noversion.json", "simple/valueset-all.json",
         "version/codesystem-version-1.json", "version/codesystem-version-2.json", "version/valueset-all-version-1.json", "version/valueset-all-version-2.json", "version/valueset-all-version.json",
-        "version/valueset-version-1.json", "version/valueset-version-2.json", "version/valueset-version-n.json", "version/valueset-version-w.json", "version/valueset-version-w-bad.json", "version/valueset-version-mixed.json", "version/valueset-version-import-child.json", "version/valueset-version-import-group.json", "version/valueset-version-import-group-any.json"
+        "version/valueset-version-1.json", "version/valueset-version-2.json", "version/valueset-version-n.json", "version/valueset-version-w.json", "version/valueset-version-w-bad.json", "version/valueset-version-mixed.json", "version/valueset-version-import-child.json", "version/valueset-version-import-group.json", "version/valueset-version-import-group-any.json",
+        "version/valueset-version-mixed-exclude.json"
       ],
     "tests" : [
       {
@@ -4902,6 +4903,20 @@
         "operation" : "validate-code",
         "request" : "version/codeableconcept-import-group-any-request-parameters.json",
         "response" : "version/codeableconcept-import-group-any-response-parameters.json"
+      },
+      {
+        "name" : "version-mixed-exclude-excluded",
+        "description" : "CodeableConcept with a code (no version) that only the later version of the code system has, against a value set that includes both versions and excludes the code with no version on the exclude: an exclude with no version applies to any version of the code system, so the code is not in the value set",
+        "operation" : "validate-code",
+        "request" : "version/codeableconcept-mixed-exclude-excluded-request-parameters.json",
+        "response" : "version/codeableconcept-mixed-exclude-excluded-response-parameters.json"
+      },
+      {
+        "name" : "version-mixed-exclude-included",
+        "description" : "As version-mixed-exclude-excluded, with a code the exclude doesn't list, that only the include of the later version has: it is in the value set, in that version",
+        "operation" : "validate-code",
+        "request" : "version/codeableconcept-mixed-exclude-included-request-parameters.json",
+        "response" : "version/codeableconcept-mixed-exclude-included-response-parameters.json"
       }
     ]
   },{
@@ -8120,7 +8135,8 @@
       "supplement-scope/valueset-supplement-scope-parent-import.json",
       "supplement-scope/valueset-supplement-scope-parent-direct.json",
       "supplement-scope/valueset-supplement-scope-group.json",
-      "supplement-scope/valueset-supplement-scope-group-supp.json"
+      "supplement-scope/valueset-supplement-scope-group-supp.json",
+      "supplement-scope/valueset-supplement-scope-parent-child-supp.json"
     ],
     "tests" : [
       {
@@ -8166,6 +8182,13 @@
         "response" : "supplement-scope/supplement-scope-validate-parent-direct-use-response.json"
       },
       {
+        "name" : "supplement-scope-validate-parent-child-supp",
+        "description" : "The value set only imports a value set that asks for the supplement: the code is in the value set through that import, and the supplement applies to it there, so the display only the supplement has is valid (as $expand of the value set shows it: supplement-scope-expand-parent-child-supp)",
+        "operation" : "validate-code",
+        "request" : "supplement-scope/supplement-scope-validate-parent-child-supp-request.json",
+        "response" : "supplement-scope/supplement-scope-validate-parent-child-supp-response.json"
+      },
+      {
         "name" : "supplement-scope-expand-group-none",
         "description" : "Base line: a value set that only imports another, with no supplement: the Dutch display isn't available",
         "operation" : "expand",
@@ -8185,6 +8208,13 @@
         "operation" : "expand",
         "request" : "supplement-scope/supplement-scope-expand-group-use-request.json",
         "response" : "supplement-scope/supplement-scope-expand-group-use-response.json"
+      },
+      {
+        "name" : "supplement-scope-expand-parent-child-supp",
+        "description" : "A value set that only imports one that asks for the supplement (valueset-supplement): the imported value set's codes have the supplement's displays, and the supplement is used",
+        "operation" : "expand",
+        "request" : "supplement-scope/supplement-scope-expand-parent-child-supp-request.json",
+        "response" : "supplement-scope/supplement-scope-expand-parent-child-supp-response.json"
       }
     ]
   },{

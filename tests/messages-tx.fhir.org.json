@@ -2615,5 +2615,9 @@
   },
   "sct/validate-concept-in-language-refset-response.json" : {
     "1" : "The members of reference set 900000000000509007 aren't concepts (a language reference set's members are descriptions), so concept in can't be evaluated for it"
+  },
+  "version/codeableconcept-mixed-exclude-excluded-response-parameters.json" : {
+    "1" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude|5.0.0'",
+    "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version#code3' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude|5.0.0'"
   }
 }

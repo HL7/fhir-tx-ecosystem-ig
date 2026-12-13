@@ -1,0 +1,21 @@
+{
+  "resourceType": "ValueSet",
+  "id": "supplement-scope-parent-child-supp",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-parent-child-supp",
+  "version": "1.0.0",
+  "name": "SupplementScopeParentChildSupp",
+  "title": "Supplement Scope: parent that only imports a child that asks for the supplement",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-13",
+  "publisher": "FHIR Project",
+  "compose": {
+    "include": [
+      {
+        "valueSet": [
+          "http://hl7.org/fhir/test/ValueSet/supplement-scope-child-supp"
+        ]
+      }
+    ]
+  }
+}

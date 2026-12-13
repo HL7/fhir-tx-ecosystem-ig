@@ -175,6 +175,14 @@ and only by negotiation with the terminology ecosystem managers (see also notes 
   * §Any other supplement SHALL only be used when it is referenced§ (by `useSupplement`, or the
     [valueset-supplement](http://hl7.org/fhir/StructureDefinition/valueset-supplement) extension) - passing it in
     tx-resource is not enough *(suite: `global-lang-pack`)*
+  * §A supplement a value set asks for (with the `valueset-supplement` extension, or `useSupplement` in a
+    [valueset-expansion-parameter](http://hl7.org/fhir/StructureDefinition/valueset-expansion-parameter)
+    extension on its compose) SHALL apply to that value set and to the value sets it imports, and SHALL NOT
+    apply to a value set that imports it§: the importing value set's own includes of the code system don't
+    get it. §A supplement the request asks for (`useSupplement`) SHALL apply to the value set and every value
+    set it imports§. §So for a code that is in a value set only through an import that asks for a supplement,
+    a display only the supplement has SHALL be valid in `$validate-code`§, as `$expand` of the value set
+    shows that display *(suite: `supplement-scope`)*
 
 * A code system can reserve code spaces for users to define their own codes in, with the
   [codesystem-reservedCodeSpace](http://hl7.org/fhir/StructureDefinition/codesystem-reservedCodeSpace) extension, whose `reservedCodeSpace`
@@ -557,6 +565,14 @@ supports, and SHALL observe the distinctions between them *(suites: `simple-case
   cannot express, and the filters SHALL honour all of them§
 * §A filter the server does not understand, or a filter with no value where one is required, SHALL
   produce an error§ - not an empty or a partial expansion
+* §A filter that selects by concept (`is-a`, `is-not-a`, `descendent-of`, `child-of`, `descendent-leaf`,
+  `generalizes`, `=`, or `in` with any code of its list) on a code that is not in the code system SHALL
+  NOT be evaluated as if it were a real code§. In particular, `is-not-a` on an unknown code does not
+  select every code in the code system. In `$expand`, §the server SHALL either refuse to expand the value
+  set (4xx), or leave out the include the filter is in and say so in an `expansion-issue` warning§; in
+  `$validate-code`, §the value set is invalid: the code is not in it, and an error says that the value set
+  is not valid, and why§ *(tests: `simple-expand-isa-invalid`, `simple-validate-isa-invalid`,
+  `simple-expand-isnota-invalid`, `simple-validate-isnota-invalid`)*
 
 #### Properties in expansions
 
@@ -1004,6 +1020,10 @@ the tests assert specific concepts, displays and counts that only that subontolo
   * `in` takes a comma-separated list of concepts, and means any of them *(tests:
     `snomed-expand-concept-in`, `snomed-validate-concept-in`)*. A listed concept that is a reference
     set stands for its members *(not yet tested)*
+  * §A reference set whose members are not concepts - a language reference set's members are
+    descriptions - can't be used with `in`: `$expand` and `$validate-code` SHALL fail with a 4xx§, not
+    treat the members as concepts *(tests: `snomed-expand-concept-in-language-refset`,
+    `snomed-validate-concept-in-language-refset`)*
   * §The server SHALL accept `code` as the same filter property as `concept`§: value sets in
     production use the two interchangeably *(tests: `snomed-expand-code-in`, `snomed-validate-code-in`)*
 * §The server SHALL support the `display` filter with the `regex` operator§ - published value sets

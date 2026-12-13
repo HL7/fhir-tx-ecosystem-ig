@@ -1,0 +1,60 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "extension"
+  ],
+  "resourceType": "ValueSet",
+  "id": "$id$",
+  "url": "http://hl7.org/fhir/test/ValueSet/supplement-scope-parent-child-supp",
+  "version": "1.0.0",
+  "name": "SupplementScopeParentChildSupp",
+  "title": "Supplement Scope: parent that only imports a child that asks for the supplement",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-13",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "id": "$id$",
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 2,
+    "parameter": [
+      {
+        "name": "displayLanguage",
+        "valueCode": "nl"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/supplement-scope|1.0.0"
+      },
+      {
+        "name": "used-supplement",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/supplement-scope-nl|1.0.0"
+      },
+      {
+        "$optional$": true,
+        "name": "used-valueset",
+        "valueUri": "http://hl7.org/fhir/test/ValueSet/supplement-scope-child-supp|1.0.0"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "code": "c1",
+        "display": "Code Een"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/supplement-scope",
+        "code": "c2",
+        "display": "Code Twee"
+      }
+    ]
+  }
+}

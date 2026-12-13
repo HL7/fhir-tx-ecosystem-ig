@@ -1,0 +1,39 @@
+{
+  "resourceType": "ValueSet",
+  "id": "version-mixed-exclude",
+  "url": "http://hl7.org/fhir/test/ValueSet/version-mixed-exclude",
+  "version": "5.0.0",
+  "name": "VersionMixedExclude",
+  "title": "Versioned ValueSet Mixed Versions With Unversioned Exclude",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-13",
+  "publisher": "FHIR Project",
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/version",
+        "version": "1.0.0",
+        "concept": [
+          {
+            "code": "code1"
+          }
+        ]
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/version",
+        "version": "1.2.0"
+      }
+    ],
+    "exclude": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/version",
+        "concept": [
+          {
+            "code": "code3"
+          }
+        ]
+      }
+    ]
+  }
+}
