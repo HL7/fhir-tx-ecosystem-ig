@@ -48,7 +48,11 @@
       {
         "url": "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
         "valueBoolean": true
-      }
+      },
+	    {
+	      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed-reason",
+	      "valueString" : "The code System 'http://snomed.info/sct' has a grammar and so has infinite members"
+	    }
     ],
     "id": "$id$",
     "identifier": "$uuid$",
