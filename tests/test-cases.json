@@ -3187,7 +3187,7 @@
     "setup" : ["simple/codesystem-simple.json", "simple/codesystem-noversion.json", "simple/valueset-all.json",
         "version/codesystem-version-1.json", "version/codesystem-version-2.json", "version/valueset-all-version-1.json", "version/valueset-all-version-2.json", "version/valueset-all-version.json",
         "version/valueset-version-1.json", "version/valueset-version-2.json", "version/valueset-version-n.json", "version/valueset-version-w.json", "version/valueset-version-w-bad.json", "version/valueset-version-mixed.json", "version/valueset-version-import-child.json", "version/valueset-version-import-group.json", "version/valueset-version-import-group-any.json",
-        "version/valueset-version-mixed-exclude.json"
+        "version/valueset-version-mixed-exclude.json", "version/valueset-version-mixed-exclude-version.json"
       ],
     "tests" : [
       {
@@ -4917,6 +4917,27 @@
         "operation" : "validate-code",
         "request" : "version/codeableconcept-mixed-exclude-included-request-parameters.json",
         "response" : "version/codeableconcept-mixed-exclude-included-response-parameters.json"
+      },
+      {
+        "name" : "version-mixed-exclude-version-other",
+        "description" : "Coding with version 1.2.0 of a code, against a value set that includes both versions of the code system (1.0.0, 1.2.0) and excludes the code in version 1.0.0: when a value set includes more than one version of a code system, an exclude that names a version applies to that version only, so the code is in the value set in version 1.2.0 (FHIRsmith #517)",
+        "operation" : "validate-code",
+        "request" : "version/coding-mixed-exclude-version-other-request-parameters.json",
+        "response" : "version/coding-mixed-exclude-version-other-response-parameters.json"
+      },
+      {
+        "name" : "version-mixed-exclude-version-same",
+        "description" : "As version-mixed-exclude-version-other, with the code in version 1.0.0, the version the exclude names: it is not in the value set",
+        "operation" : "validate-code",
+        "request" : "version/coding-mixed-exclude-version-same-request-parameters.json",
+        "response" : "version/coding-mixed-exclude-version-same-response-parameters.json"
+      },
+      {
+        "name" : "version-mixed-exclude-version-expand",
+        "description" : "The expansion of the value set of version-mixed-exclude-version-other: every code of both versions, except the excluded code in version 1.0.0 - what $validate-code says is in the value set",
+        "operation" : "expand",
+        "request" : "version/vs-expand-mixed-exclude-version-request-parameters.json",
+        "response" : "version/vs-expand-mixed-exclude-version-response-valueSet.json"
       }
     ]
   },{

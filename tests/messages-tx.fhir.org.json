@@ -2619,5 +2619,8 @@
   "version/codeableconcept-mixed-exclude-excluded-response-parameters.json" : {
     "1" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude|5.0.0'",
     "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version#code3' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude|5.0.0'"
+  },
+  "version/coding-mixed-exclude-version-same-response-parameters.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version|1.0.0#code1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude-version|5.0.0'"
   }
 }
