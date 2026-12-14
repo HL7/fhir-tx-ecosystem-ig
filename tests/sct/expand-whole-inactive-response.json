@@ -44,6 +44,12 @@
       "id",
       "offset"
     ],
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
+        "valueBoolean": true
+      }
+    ],
     "id": "$id$",
     "identifier": "$uuid$",
     "timestamp": "$instant$",
