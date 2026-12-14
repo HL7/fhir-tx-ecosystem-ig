@@ -916,6 +916,8 @@ For the CodeSystem resource:
 - if there is no status property for a concept, the standards-status extension (see below) may provide the status
 - for a designation, the only way to denote inactive (at this time) is to use the standards-status extension.
 
+For LOINC, a code whose `STATUS` is `DISCOURAGED` is inactive. Whether a code whose `STATUS` is `DEPRECATED` is inactive has not been settled yet (it is under discussion). Until it is, §a server MAY treat a DEPRECATED LOINC code as either active or inactive§, and the test cases accept both: `inactive` is optional on DEPRECATED LOINC codes in expansions.
+
 If a concept is defined as inactive:
 * §inactive SHALL be true when an inactive concept is found in an expansion§ 
 * §in expansions, the status property SHALL be populated with a status indicating why the concept is inactive (usually 'inactive', 'retired', or 'withdrawn'). This is not optional - a server that knows a concept is inactive SHALL say why§

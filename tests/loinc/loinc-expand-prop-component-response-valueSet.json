@@ -251,6 +251,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "20406-5",
       "display" : "Deprecated Glucose [Mass/volume] in Urine by Test strip",
       "property" : [{
@@ -540,6 +542,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "6777-7",
       "display" : "Deprecated Glucose [Mass/volume] in Serum or Plasma",
       "property" : [{

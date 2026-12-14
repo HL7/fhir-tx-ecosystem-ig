@@ -3769,6 +3769,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "100653-5",
       "display" : "Deprecated Pure tone air conduction threshold audiometry panel",
       "property" : [{

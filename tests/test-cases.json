@@ -12315,8 +12315,9 @@
       },
       {
         "name" : "expand-ucum-canonical",
-        "description" : "Tests the $expand operation for all codes (this is a special case)",
+        "description" : "Tests the $expand operation with a canonical filter, which lists the common units (ucum-common) with that canonical unit. The common units changed between R4 and R5; this expects R4's",
         "operation" : "expand",
+        "version" : "4.0",
         "request" : "ucum/expand-ucum-canonical-request.json",
         "response" : "ucum/expand-ucum-canonical-response.json"
       },

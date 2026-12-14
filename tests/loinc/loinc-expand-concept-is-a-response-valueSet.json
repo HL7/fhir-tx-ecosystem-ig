@@ -247,6 +247,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "14320-6",
       "display" : "Deprecated Bacteria identified in Urine by Culture @1:100",
       "property" : [{
@@ -741,6 +743,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "17969-7",
       "display" : "Deprecated Bacteria identified in Urine by Aerobe culture",
       "property" : [{
@@ -900,6 +904,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "41741-0",
       "display" : "Deprecated Bacteria identified in Unspecified specimen",
       "property" : [{
@@ -919,6 +925,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "42806-0",
       "display" : "Deprecated Bacteria identified in Isolate",
       "property" : [{
@@ -1403,6 +1411,8 @@
     },
     {
       "system" : "http://loinc.org",
+      "$optional-properties$" : ["inactive"],
+      "inactive" : true,
       "code" : "629-6",
       "display" : "Deprecated Bacteria identified in Ulcer by Aerobe culture",
       "property" : [{

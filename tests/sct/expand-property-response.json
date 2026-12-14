@@ -29,15 +29,15 @@
     }],
     "property" : [{
       "$optional-properties$" : ["uri"],
-      "code" : "363698007"
-    },
-    {
-      "$optional-properties$" : ["uri"],
       "code" : "moduleId"
     },
     {
       "$optional-properties$" : ["uri"],
       "code" : "sufficientlyDefined"
+    },
+    {
+      "$optional-properties$" : ["uri"],
+      "code" : "363698007"
     }],
     "contains" : [{
       "system" : "http://snomed.info/sct",
