@@ -1,0 +1,20 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "url",
+      "valueUri": "http://snomed.info/sct?fhir_vs"
+    },
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://snomed.info/sct",
+        "code": "155728006"
+      }
+    },
+    {
+      "name": "system-version",
+      "valueUri": "http://snomed.info/sct|http://snomed.info/xsct/31000003106/version/20250909"
+    }
+  ]
+}

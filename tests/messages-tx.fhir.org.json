@@ -2622,5 +2622,8 @@
   },
   "version/coding-mixed-exclude-version-same-response-parameters.json" : {
     "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version|1.0.0#code1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-mixed-exclude-version|5.0.0'"
+  },
+  "sct/validate-whole-inactive-response.json" : {
+    "1" : "The concept '155728006' has a status of inactive and its use should be reviewed"
   }
 }

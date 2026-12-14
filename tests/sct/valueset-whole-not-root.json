@@ -1,0 +1,34 @@
+{
+  "resourceType": "ValueSet",
+  "id": "sct-whole-not-root",
+  "url": "http://hl7.org/fhir/test/ValueSet/sct-whole-not-root",
+  "version": "5.0.0",
+  "name": "SCTWholeNotRootValueSet",
+  "title": "SCT Whole Edition Less The Root Hierarchy",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-14",
+  "publisher": "FHIR Project",
+  "description": "The whole of the testing edition, less the root concept and everything below it: what is left is the concepts with no active parent - three active ones (the modules and the model component) and the seven inactive concepts",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/xsct/31000003106/version/20250909"
+      }
+    ],
+    "exclude": [
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/xsct/31000003106/version/20250909",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "is-a",
+            "value": "138875005"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -9362,7 +9362,7 @@
     "mode" : "snomed",
     "description" : "This snomed tests are based on the testing subset in the tx-ecosystem IG github repo (see /tx-source)",
     "runner" : "7.0.6",
-    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json", "sct/codesystem-sct-supplement-properties.json", "sct/valueset-filter-in-language-refset.json" ],
+    "setup" : [ "sct/valueset-inactive.json", "sct/valueset-enumerated-invalid.json", "sct/valueset-enumerated-invalid-check-digit.json", "sct/valueset-filter-isa-invalid.json", "sct/valueset-filter-isa-invalid-check-digit.json", "sct/valueset-filter-in-invalid.json", "sct/valueset-pc-none.json", "sct/valueset-pc-list.json", "sct/valueset-pc-list-no-pc.json", "sct/valueset-pc-filter.json", "sct/codesystem-sct-supplement-properties.json", "sct/valueset-filter-in-language-refset.json", "sct/valueset-whole-not-root.json" ],
     "tests" : [
       {
         "name" : "snomed-inactive-display-lenient",
@@ -9504,10 +9504,24 @@
       },
       {
         "name" : "snomed-expand-count-all",
-        "description" : "Smoke test: total concept count for the loaded SNOMED edition subset must be 2206.",
+        "description" : "Smoke test: total concept count for the loaded SNOMED edition subset must be 2286 (2279 active concepts and 7 inactive ones).",
         "operation" : "expand",
         "request" : "sct/expand-count-all-request.json",
         "response" : "sct/expand-count-all-response.json"
+      },
+      {
+        "name" : "snomed-expand-whole-inactive",
+        "description" : "An include of the whole edition includes its inactive concepts, as an include of any whole code system does (unless compose.inactive is false, or activeOnly is true). The value set includes the whole edition and excludes the root concept and everything below it, so the expansion is small: the 3 active concepts with no parent, and the 7 inactive concepts, marked inactive",
+        "operation" : "expand",
+        "request" : "sct/expand-whole-inactive-request.json",
+        "response" : "sct/expand-whole-inactive-response.json"
+      },
+      {
+        "name" : "snomed-validate-whole-inactive",
+        "description" : "An inactive concept is in the value set of the whole edition (http://snomed.info/sct?fhir_vs), with a warning that it is inactive - what snomed-expand-count-all counts and snomed-expand-whole-inactive lists",
+        "operation" : "validate-code",
+        "request" : "sct/validate-whole-inactive-request.json",
+        "response" : "sct/validate-whole-inactive-response.json"
       },
       {
         "name" : "snomed-expand-too-big",
