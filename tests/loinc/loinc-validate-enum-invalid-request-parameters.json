@@ -5,7 +5,7 @@
     "valueUri" : "http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid"
   },{
     "name" : "code",
-    "valueCode" : "99973-0"
+    "valueCode" : "99999-5"
   },{
     "name" : "system",
     "valueUri" : "http://loinc.org"

@@ -5,7 +5,7 @@
     "valueUri" : "http://hl7.org/fhir/test/ValueSet/sct-enumerated-invalid-check-digit"
   },{
     "name" : "code",
-    "valueCode" : "999998003"
+    "valueCode" : "999999007"
   },{
     "name" : "system",
     "valueUri" : "http://snomed.info/sct"

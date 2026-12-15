@@ -99,10 +99,22 @@
         "response:4xx" : "simple/simple-expand-isa-invalid-response-outcome.json"
       },{
         "name" : "simple-validate-enum-invalid",
-        "description" : "$validate-code of an unknown code (yyyy) against a value set that is invalid: it lists a code that is not in the code system (xxxx). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
+        "description" : "$validate-code of a code that the value set lists, but that is not in the code system (xxxx): the value set is invalid. Not valid, and as well as the usual errors (not in the value set, unknown code), an error saying that the value set is not valid, and why: it is why this code failed, and a server can tell by looking at this code alone",
         "operation" : "validate-code",
         "request" : "simple/simple-validate-enum-invalid-request-parameters.json",
         "response" : "simple/simple-validate-enum-invalid-response-parameters.json"
+      },{
+        "name" : "simple-validate-enum-invalid-other-code",
+        "description" : "$validate-code of an unknown code (yyyy) against a value set that is invalid because it lists a different code that is not in the code system (xxxx). Not valid, with the usual errors (not in the value set, unknown code). The other code in the list is not why this code failed, so a server doesn't have to check every code the value set lists in order to answer: the error saying that the value set is not valid is optional",
+        "operation" : "validate-code",
+        "request" : "simple/simple-validate-enum-invalid-other-code-request-parameters.json",
+        "response" : "simple/simple-validate-enum-invalid-other-code-response-parameters.json"
+      },{
+        "name" : "simple-validate-enum-invalid-other-system",
+        "description" : "$validate-code of a valid code from a code system the value set doesn't include (sparse-properties#mg) against a value set that is invalid: it lists a code that is not in its own code system (simple#xxxx). Not valid: the code is not in the value set. Nothing in an include for another code system can be why this code failed, so a server doesn't have to check the value set's content in order to answer: the error saying that the value set is not valid is optional",
+        "operation" : "validate-code",
+        "request" : "simple/simple-validate-enum-invalid-other-system-request-parameters.json",
+        "response" : "simple/simple-validate-enum-invalid-other-system-response-parameters.json"
       },{
         "name" : "simple-validate-isa-invalid",
         "description" : "$validate-code of an unknown code (yyyy) against a value set that is invalid: it has an is-a filter on a code that is not in the code system (xxxx). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
@@ -8655,14 +8667,14 @@
       },
       {
         "name" : "loinc-validate-enum-invalid",
-        "description" : "$validate-code of an unknown code (99973-0) against a value set that is invalid: it lists a code that is not in the code system (99999-5). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
+        "description" : "$validate-code of a code that the value set lists, but that is not in the code system (99999-5): the value set is invalid. Not valid, and as well as the usual errors (not in the value set, unknown code), an error saying that the value set is not valid, and why: it is why this code failed, and a server can tell by looking at this code alone",
         "operation" : "validate-code",
         "request" : "loinc/loinc-validate-enum-invalid-request-parameters.json",
         "response" : "loinc/loinc-validate-enum-invalid-response-parameters.json"
       },
       {
         "name" : "loinc-validate-enum-invalid-check-digit",
-        "description" : "$validate-code of an unknown code (99973-0) against a value set that is invalid: it lists a code that is not in the code system (99999-6). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
+        "description" : "$validate-code of a code that the value set lists, but that is not in the code system (99999-6): the value set is invalid. Not valid, and as well as the usual errors (not in the value set, unknown code), an error saying that the value set is not valid, and why: it is why this code failed, and a server can tell by looking at this code alone",
         "operation" : "validate-code",
         "request" : "loinc/loinc-validate-enum-invalid-check-digit-request-parameters.json",
         "response" : "loinc/loinc-validate-enum-invalid-check-digit-response-parameters.json"
@@ -9460,14 +9472,14 @@
       },
       {
         "name" : "snomed-validate-enum-invalid",
-        "description" : "$validate-code of an unknown code (999998003) against a value set that is invalid: it lists a code that is not in the code system (999999006). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
+        "description" : "$validate-code of a code that the value set lists, but that is not in the code system (999999006): the value set is invalid. Not valid, and as well as the usual errors (not in the value set, unknown code), an error saying that the value set is not valid, and why: it is why this code failed, and a server can tell by looking at this code alone",
         "operation" : "validate-code",
         "request" : "sct/validate-enum-invalid-request.json",
         "response" : "sct/validate-enum-invalid-response.json"
       },
       {
         "name" : "snomed-validate-enum-invalid-check-digit",
-        "description" : "$validate-code of an unknown code (999998003) against a value set that is invalid: it lists a code that is not in the code system (999999007). Not valid, and as well as the usual errors, an error saying that the value set is not valid, and why",
+        "description" : "$validate-code of a code that the value set lists, but that is not in the code system (999999007): the value set is invalid. Not valid, and as well as the usual errors (not in the value set, unknown code), an error saying that the value set is not valid, and why: it is why this code failed, and a server can tell by looking at this code alone",
         "operation" : "validate-code",
         "request" : "sct/validate-enum-invalid-check-digit-request.json",
         "response" : "sct/validate-enum-invalid-check-digit-response.json"

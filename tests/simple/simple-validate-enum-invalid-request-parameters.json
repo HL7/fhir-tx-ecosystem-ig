@@ -5,7 +5,7 @@
     "valueUri" : "http://hl7.org/fhir/test/ValueSet/simple-enumerated-invalid"
   },{
     "name" : "code",
-    "valueCode" : "yyyy"
+    "valueCode" : "xxxx"
   },{
     "name" : "system",
     "valueUri" : "http://hl7.org/fhir/test/CodeSystem/simple"
