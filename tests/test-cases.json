@@ -6049,6 +6049,18 @@
         "request" : "stored-expansion/compose-unavailable-refuse-request.json",
         "response" : "stored-expansion/compose-unavailable-refuse-response.json"
       },{
+        "name" : "stored-expansion-import-unavailable",
+        "description" : "With a compose that imports a value set that isn't available: the stored expansion, with what's asked applied",
+        "operation" : "expand",
+        "request" : "stored-expansion/import-unavailable-request.json",
+        "response" : "stored-expansion/import-unavailable-response.json"
+      },{
+        "name" : "stored-expansion-validate-import-unavailable",
+        "description" : "With a compose that imports a value set that isn't available: a code in the stored expansion is in the value set",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/validate-import-unavailable-request.json",
+        "response" : "stored-expansion/validate-import-unavailable-response.json"
+      },{
         "name" : "stored-expansion-import",
         "description" : "An import of a value set with a stored expansion",
         "operation" : "expand",
