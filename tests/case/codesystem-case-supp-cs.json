@@ -1,0 +1,54 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "case-supp-cs",
+  "url": "http://hl7.org/fhir/test/CodeSystem/case-supp-cs",
+  "version": "0.1.0",
+  "name": "CaseSensitiveSupplement",
+  "title": "Supplement to a case sensitive code system (caseSensitive not stated)",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-16",
+  "publisher": "FHIR Project",
+  "language": "en",
+  "content": "supplement",
+  "supplements": "http://hl7.org/fhir/test/CodeSystem/case-sensitive",
+  "property": [
+    {
+      "code": "band",
+      "uri": "http://hl7.org/fhir/test/CodeSystem/case-supp-cs#band",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "code1",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "kleine letters"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "lower"
+        }
+      ]
+    },
+    {
+      "code": "CODE1",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "HOOFDLETTERS"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "upper"
+        }
+      ]
+    }
+  ]
+}

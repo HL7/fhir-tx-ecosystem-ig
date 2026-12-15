@@ -7166,6 +7166,145 @@
       }
     ]
   },{
+    "name" : "case-supplement",
+    "mode" : "general",
+    "description" : "Supplements and case sensitivity: a supplement has the case sensitivity of the code system it supplements, and if it states caseSensitive itself, it must be the same",
+    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-supp-cs.json", "case/codesystem-case-supp-ci.json", "case/codesystem-case-supp-cs-stated.json", "case/codesystem-case-supp-ci-stated.json", "case/codesystem-case-supp-cs-wrong.json", "case/codesystem-case-supp-ci-wrong.json" ],
+    "tests" : [
+      {
+        "name" : "case-supp-cs-lookup-upper",
+        "description" : "A case sensitive code system with the codes code1 and CODE1, and a supplement (caseSensitive not stated) that has a designation and a property for each: $lookup on CODE1 gets what the supplement says about CODE1, not code1",
+        "operation" : "lookup",
+        "request" : "case/case-supp-cs-lookup-upper-request-parameters.json",
+        "response" : "case/case-supp-cs-lookup-upper-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-cs-lookup-lower",
+        "description" : "The same for code1: it gets what the supplement says about code1, not CODE1",
+        "operation" : "lookup",
+        "request" : "case/case-supp-cs-lookup-lower-request-parameters.json",
+        "response" : "case/case-supp-cs-lookup-lower-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-cs-expand",
+        "description" : "The whole code system expanded with the supplement, in Dutch: code1 and CODE1 each have their own display and property from the supplement, and CODE2 (not in the supplement) has the code system's display",
+        "operation" : "expand",
+        "request" : "case/case-supp-cs-expand-request-parameters.json",
+        "response" : "case/case-supp-cs-expand-response-valueSet.json"
+      },
+      {
+        "name" : "case-supp-cs-validate",
+        "description" : "CODE1 with the display the supplement gives CODE1: valid",
+        "operation" : "validate-code",
+        "request" : "case/case-supp-cs-validate-request-parameters.json",
+        "response" : "case/case-supp-cs-validate-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-cs-validate-other-display",
+        "description" : "CODE1 with the display the supplement gives code1: the display is wrong, since the supplement's code1 is a different code",
+        "operation" : "validate-code",
+        "request" : "case/case-supp-cs-validate-other-display-request-parameters.json",
+        "response" : "case/case-supp-cs-validate-other-display-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-ci-lookup",
+        "description" : "A code system that is not case sensitive with the code code1, and a supplement (caseSensitive not stated) that calls it CODE1: $lookup on code1 gets the supplement's designation and property",
+        "operation" : "lookup",
+        "request" : "case/case-supp-ci-lookup-request-parameters.json",
+        "response" : "case/case-supp-ci-lookup-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-ci-lookup-other-case",
+        "description" : "The same asked for as Code1, the case neither the code system nor the supplement uses: the same answer",
+        "operation" : "lookup",
+        "request" : "case/case-supp-ci-lookup-other-case-request-parameters.json",
+        "response" : "case/case-supp-ci-lookup-other-case-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-ci-expand",
+        "description" : "The whole code system expanded with the supplement, in Dutch: code1 and CoDE1x have the supplement's displays and properties though the supplement writes them CODE1 and code1X, and CODE2 (not in the supplement) has the code system's display",
+        "operation" : "expand",
+        "request" : "case/case-supp-ci-expand-request-parameters.json",
+        "response" : "case/case-supp-ci-expand-response-valueSet.json"
+      },
+      {
+        "name" : "case-supp-ci-validate",
+        "description" : "code1 with the display the supplement gives CODE1: valid",
+        "operation" : "validate-code",
+        "request" : "case/case-supp-ci-validate-request-parameters.json",
+        "response" : "case/case-supp-ci-validate-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-ci-validate-x",
+        "description" : "CoDE1x with the display the supplement gives code1X: valid",
+        "operation" : "validate-code",
+        "request" : "case/case-supp-ci-validate-x-request-parameters.json",
+        "response" : "case/case-supp-ci-validate-x-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-cs-stated-lookup",
+        "description" : "A supplement that states caseSensitive = true, on a case sensitive code system: that is allowed, and CODE1 gets what the supplement says about CODE1",
+        "operation" : "lookup",
+        "request" : "case/case-supp-cs-stated-lookup-request-parameters.json",
+        "response" : "case/case-supp-cs-stated-lookup-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-ci-stated-lookup",
+        "description" : "A supplement that states caseSensitive = false, on a code system that is not case sensitive: that is allowed, and code1 gets what the supplement says about CODE1",
+        "operation" : "lookup",
+        "request" : "case/case-supp-ci-stated-lookup-request-parameters.json",
+        "response" : "case/case-supp-ci-stated-lookup-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-cs-wrong-lookup",
+        "description" : "A supplement that states caseSensitive = false, on a case sensitive code system: a supplement has the case sensitivity of the code system it supplements, so this is an error",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-cs-wrong-lookup-request-parameters.json",
+        "response" : "case/case-supp-cs-wrong-lookup-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-cs-wrong-expand",
+        "description" : "The same supplement used in an expansion: an error",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-cs-wrong-expand-request-parameters.json",
+        "response" : "case/case-supp-cs-wrong-expand-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-cs-wrong-validate",
+        "description" : "The same supplement used in a validation: an error",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-cs-wrong-validate-request-parameters.json",
+        "response" : "case/case-supp-cs-wrong-validate-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-ci-wrong-lookup",
+        "description" : "A supplement that states caseSensitive = true, on a code system that is not case sensitive: a supplement has the case sensitivity of the code system it supplements, so this is an error",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-ci-wrong-lookup-request-parameters.json",
+        "response" : "case/case-supp-ci-wrong-lookup-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-ci-wrong-expand",
+        "description" : "The same supplement used in an expansion: an error",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-ci-wrong-expand-request-parameters.json",
+        "response" : "case/case-supp-ci-wrong-expand-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-ci-wrong-validate",
+        "description" : "The same supplement used in a validation: an error",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-ci-wrong-validate-request-parameters.json",
+        "response" : "case/case-supp-ci-wrong-validate-response-outcome.json"
+      }
+    ]
+  },{
     "mode" : "general",
     "name" : "translate",
     "description" : "Tests for ConceptMap.$translate",

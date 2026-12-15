@@ -1,0 +1,32 @@
+{
+  "resourceType": "OperationOutcome",
+  "issue": [
+    {
+      "$optional-properties$": [
+        "expression",
+        "location"
+      ],
+      "extension": [
+        {
+          "$optional$": "!tx.fhir.org",
+          "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueString": "CODESYSTEM_CS_SUPP_CASE_SENSITIVE"
+        }
+      ],
+      "severity": "error",
+      "code": "invalid",
+      "details": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+            "code": "invalid-data"
+          }
+        ],
+        "text": "$external:1:case-supp-cs-wrong|caseSensitive$"
+      },
+      "expression": [
+        "CodeSystem.caseSensitive"
+      ]
+    }
+  ]
+}

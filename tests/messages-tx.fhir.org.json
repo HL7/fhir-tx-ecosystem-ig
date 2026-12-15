@@ -2636,5 +2636,26 @@
   },
   "sct/validate-whole-inactive-response.json" : {
     "1" : "The concept '155728006' has a status of inactive and its use should be reviewed"
+  },
+  "case/case-supp-ci-wrong-expand-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-ci-wrong|0.1.0' declares caseSensitive = true, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-insensitive|0.1.0' (caseSensitive = false)"
+  },
+  "case/case-supp-ci-wrong-lookup-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-ci-wrong|0.1.0' declares caseSensitive = true, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-insensitive|0.1.0' (caseSensitive = false)"
+  },
+  "case/case-supp-ci-wrong-validate-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-ci-wrong|0.1.0' declares caseSensitive = true, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-insensitive|0.1.0' (caseSensitive = false)"
+  },
+  "case/case-supp-cs-validate-other-display-response-parameters.json" : {
+    "1" : "Wrong Display Name 'kleine letters' for http://hl7.org/fhir/test/CodeSystem/case-sensitive#CODE1. Valid display is 'HOOFDLETTERS' (nl) (for the language(s) 'nl')"
+  },
+  "case/case-supp-cs-wrong-expand-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-cs-wrong|0.1.0' declares caseSensitive = false, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-sensitive|0.1.0' (caseSensitive = true)"
+  },
+  "case/case-supp-cs-wrong-lookup-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-cs-wrong|0.1.0' declares caseSensitive = false, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-sensitive|0.1.0' (caseSensitive = true)"
+  },
+  "case/case-supp-cs-wrong-validate-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-cs-wrong|0.1.0' declares caseSensitive = false, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-sensitive|0.1.0' (caseSensitive = true)"
   }
 }

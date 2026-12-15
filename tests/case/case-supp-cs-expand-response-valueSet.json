@@ -1,0 +1,81 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "language",
+    "experimental",
+    "name",
+    "title"
+  ],
+  "resourceType": "ValueSet",
+  "id": "$id$",
+  "url": "http://hl7.org/fhir/test/ValueSet/case-sensitive",
+  "version": "5.0.0",
+  "name": "CaseSensitiveTestValueSet",
+  "title": "Case Sensitive Test ValueSet",
+  "status": "active",
+  "experimental": false,
+  "date": "2023-04-01",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "id": "$id$",
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "displayLanguage",
+        "valueCode": "nl"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/case-sensitive|0.1.0"
+      },
+      {
+        "name": "used-supplement",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/case-supp-cs|0.1.0"
+      }
+    ],
+    "property": [
+      {
+        "code": "band",
+        "uri": "http://hl7.org/fhir/test/CodeSystem/case-supp-cs#band"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-sensitive",
+        "code": "CODE1",
+        "display": "HOOFDLETTERS",
+        "property": [
+          {
+            "code": "band",
+            "valueCode": "upper"
+          }
+        ]
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-sensitive",
+        "code": "CODE2",
+        "display": "Other Code"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-sensitive",
+        "code": "code1",
+        "display": "kleine letters",
+        "property": [
+          {
+            "code": "band",
+            "valueCode": "lower"
+          }
+        ]
+      }
+    ]
+  }
+}

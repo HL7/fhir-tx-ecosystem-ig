@@ -1,0 +1,21 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "url",
+      "valueUri": "http://hl7.org/fhir/test/ValueSet/case-insensitive"
+    },
+    {
+      "name": "useSupplement",
+      "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/case-supp-ci-wrong"
+    },
+    {
+      "name": "displayLanguage",
+      "valueCode": "nl"
+    },
+    {
+      "name": "property",
+      "valueString": "band"
+    }
+  ]
+}

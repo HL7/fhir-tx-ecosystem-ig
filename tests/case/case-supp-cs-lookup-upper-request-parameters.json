@@ -1,0 +1,17 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "system",
+      "valueUri": "http://hl7.org/fhir/test/CodeSystem/case-sensitive"
+    },
+    {
+      "name": "code",
+      "valueCode": "CODE1"
+    },
+    {
+      "name": "useSupplement",
+      "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/case-supp-cs"
+    }
+  ]
+}

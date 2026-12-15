@@ -1,0 +1,54 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "case-supp-ci",
+  "url": "http://hl7.org/fhir/test/CodeSystem/case-supp-ci",
+  "version": "0.1.0",
+  "name": "CaseInsensitiveSupplement",
+  "title": "Supplement to a case insensitive code system (caseSensitive not stated), its codes in a different case from the code system's",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-16",
+  "publisher": "FHIR Project",
+  "language": "en",
+  "content": "supplement",
+  "supplements": "http://hl7.org/fhir/test/CodeSystem/case-insensitive",
+  "property": [
+    {
+      "code": "band",
+      "uri": "http://hl7.org/fhir/test/CodeSystem/case-supp-ci#band",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "CODE1",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "Weergave Een"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "one"
+        }
+      ]
+    },
+    {
+      "code": "code1X",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "Weergave Een X"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "one-x"
+        }
+      ]
+    }
+  ]
+}

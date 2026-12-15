@@ -1,0 +1,81 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "language",
+    "experimental",
+    "name",
+    "title"
+  ],
+  "resourceType": "ValueSet",
+  "id": "$id$",
+  "url": "http://hl7.org/fhir/test/ValueSet/case-insensitive",
+  "version": "5.0.0",
+  "name": "CaseInsensitiveTestValueSet",
+  "title": "Case Insensitive Test ValueSet",
+  "status": "active",
+  "experimental": false,
+  "date": "2023-04-01",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "id": "$id$",
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "displayLanguage",
+        "valueCode": "nl"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/case-insensitive|0.1.0"
+      },
+      {
+        "name": "used-supplement",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/case-supp-ci|0.1.0"
+      }
+    ],
+    "property": [
+      {
+        "code": "band",
+        "uri": "http://hl7.org/fhir/test/CodeSystem/case-supp-ci#band"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-insensitive",
+        "code": "CODE2",
+        "display": "Display 2"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-insensitive",
+        "code": "CoDE1x",
+        "display": "Weergave Een X",
+        "property": [
+          {
+            "code": "band",
+            "valueCode": "one-x"
+          }
+        ]
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/case-insensitive",
+        "code": "code1",
+        "display": "Weergave Een",
+        "property": [
+          {
+            "code": "band",
+            "valueCode": "one"
+          }
+        ]
+      }
+    ]
+  }
+}
