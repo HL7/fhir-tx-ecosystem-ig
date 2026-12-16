@@ -42,14 +42,14 @@
       "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed-reason",
       "valueString" : "The code System 'http://www.ama-assn.org/go/cpt' has a grammar and so has infinite members"
     }],
-    "total" : 11064,
+    "total" : 17454,
     "parameter" : [{
       "name" : "count",
       "valueInteger" : 1100
     },
     {
       "name" : "used-codesystem",
-      "valueUri" : "http://www.ama-assn.org/go/cpt|2023"
+      "valueUri" : "http://www.ama-assn.org/go/cpt|2027-1"
     }],
     "contains" : [
       {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
