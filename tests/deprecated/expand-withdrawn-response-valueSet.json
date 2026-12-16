@@ -31,10 +31,12 @@
       "valueUri" : "http://hl7.org/fhir/test/CodeSystem/deprecated|0.1.0"
     },
     {
+      "$optional$" : true,
       "name" : "warning-deprecated",
       "valueUri" : "http://hl7.org/fhir/test/CodeSystem/deprecated|0.1.0"
     },
     {
+      "$optional$" : "!tx.fhir.org",
       "name" : "warning-withdrawn",
       "valueUri" : "http://hl7.org/fhir/test/ValueSet/withdrawn|5.0.0"
     }],

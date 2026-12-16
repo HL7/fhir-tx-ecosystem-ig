@@ -22,6 +22,7 @@
       "valueUri" : "http://unitsofmeasure.org|2.2"
     },
     {
+      "$optional$" : "!tx.fhir.org",
       "name" : "warning-experimental",
       "valueUri" : "http://hl7.org/fhir/ValueSet/ucum-common|5.0.0"
     }],

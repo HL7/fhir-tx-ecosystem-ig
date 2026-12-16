@@ -9,10 +9,12 @@
       "valueString" : "Display 1"
     },
     {
+      "$optional$" : "!tx.fhir.org",
       "name" : "issues",
       "resource" : {
         "resourceType" : "OperationOutcome",
         "issue" : [{
+            "$optional$" : true,
             "$optional-properties$" : ["extension"],
             "extension" : [{
                 "$optional$" : "!tx.fhir.org",
@@ -30,6 +32,7 @@
             }
           },
           {
+            "$optional$" : "!tx.fhir.org",
             "$optional-properties$" : ["extension"],
             "extension" : [{
                 "$optional$" : "!tx.fhir.org",

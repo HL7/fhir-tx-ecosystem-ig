@@ -13,6 +13,7 @@
       "resource" : {
         "resourceType" : "OperationOutcome",
         "issue" : [{
+            "$optional$" : "!tx.fhir.org",
             "$optional-properties$" : ["extension"],
             "extension" : [{
                 "$optional$" : "!tx.fhir.org",

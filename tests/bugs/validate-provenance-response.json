@@ -9,10 +9,12 @@
       "valueString" : "Completed"
     },
     {
+      "$optional$" : "!tx.fhir.org",
       "name" : "issues",
       "resource" : {
         "resourceType" : "OperationOutcome",
         "issue" : [{
+            "$optional$" : "!tx.fhir.org",
             "extension" : [{
                 "$optional$" : "!tx.fhir.org",
                 "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",

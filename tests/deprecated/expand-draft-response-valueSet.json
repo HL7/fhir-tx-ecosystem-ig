@@ -27,6 +27,7 @@
       "valueUri" : "http://hl7.org/fhir/test/CodeSystem/draft|0.1.0"
     },
     {
+      "$optional$" : "!tx.fhir.org",
       "name" : "warning-draft",
       "valueUri" : "http://hl7.org/fhir/test/CodeSystem/draft|0.1.0"
     }],
