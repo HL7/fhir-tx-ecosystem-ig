@@ -2404,7 +2404,7 @@
         "validation/valueset-unknown-systems.json",
         "validation/valueset-unknown-version-child.json", "validation/valueset-other-system-child.json",
         "validation/valueset-group-unknown-first.json", "validation/valueset-group-unknown-last.json",
-        "validation/valueset-include-unknown-first.json", "validation/valueset-include-unknown-last.json"
+        "validation/valueset-include-unknown-first.json", "validation/valueset-include-unknown-last.json", "validation/valueset-include-unknown-twice.json"
       ],
     "tests" : [
       {
@@ -2689,6 +2689,13 @@
         "operation" : "validate-code",
         "request" : "validation/include-unknown-last-bad-request-parameters.json",
         "response" : "validation/include-unknown-last-bad-response-parameters.json"
+      },
+      {
+        "name" : "validation-include-unknown-twice-bad",
+        "description" : "As validation-include-unknown-first-bad, with two includes of the version no server has, each listing codes: whether the code is in either can't be said, and that is reported once, not once for each include",
+        "operation" : "validate-code",
+        "request" : "validation/include-unknown-twice-bad-request-parameters.json",
+        "response" : "validation/include-unknown-twice-bad-response-parameters.json"
       },
       {
         "name" : "validation-simple-coding-bad-system2",
@@ -4960,7 +4967,7 @@
     "setup" : ["overload/codesystem-overload-1.json", "overload/codesystem-overload-2.json",
         "overload/valueset-overload-all.json", "overload/valueset-overload-all-versioned.json", "overload/valueset-overload-all-merged.json",
         "overload/valueset-overload-exclude.json", "overload/valueset-overload-exclude-versioned.json", "overload/valueset-overload-exclude-merged.json",
-        "overload/valueset-overload-enum-good.json", "overload/valueset-overload-enum-bad.json", "overload/valueset-overload-exclude-enum.json",
+        "overload/valueset-overload-enum-good.json", "overload/valueset-overload-enum-bad.json", "overload/valueset-overload-exclude-enum.json", "overload/valueset-overload-exclude-enum-merged.json",
         "overload/valueset-overload-mixed.json", "overload/valueset-overload-sysver-default.json"
       ],
     "tests" : [
@@ -5182,6 +5189,27 @@
         "operation" : "validate-code",
         "request" : "overload/validate-good2a-request.json",
         "response" :  "overload/validate-good2a-response.json"
+      },
+      {
+        "name" : "expand-exclude-enum-merged",
+        "description" : "Expands a value set that includes all of both versions and excludes code2 from v1 by enumeration, where the value set itself declares versionsMatch = true: the exclusion applies whatever the version, so code2 is not in the expansion at all",
+        "operation" : "expand",
+        "request" : "overload/overload-expand-exclude-enum-merged-request.json",
+        "response" : "overload/overload-expand-exclude-enum-merged-response.json"
+      },
+      {
+        "name" : "validate-bad-exclude-enum-merged-code2",
+        "description" : "Validates that code2 is rejected by that value set: the versionsMatch the value set declares applies to $validate-code as it does to $expand, so the exclusion of code2 from v1 excludes it from v2 too",
+        "operation" : "validate-code",
+        "request" : "overload/validate-bad-exclude-enum-merged-code2-request.json",
+        "response" : "overload/validate-bad-exclude-enum-merged-code2-response.json"
+      },
+      {
+        "name" : "validate-good-exclude-versioned-code1",
+        "description" : "Validates that code1 is accepted by the exclude-versioned value set, which declares versionsMatch = false: the exclusion of v1 does not apply to v2, so code1 (in the expansion as v2) is in the value set",
+        "operation" : "validate-code",
+        "request" : "overload/validate-good-exclude-versioned-code1-request.json",
+        "response" : "overload/validate-good-exclude-versioned-code1-response.json"
       }
     ]
   },{
