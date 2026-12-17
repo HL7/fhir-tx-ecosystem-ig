@@ -2657,5 +2657,8 @@
   },
   "case/case-supp-cs-wrong-validate-response-outcome.json" : {
     "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-cs-wrong|0.1.0' declares caseSensitive = false, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-sensitive|0.1.0' (caseSensitive = true)"
+  },
+  "case/case-supp-unstated-true-lookup-response-outcome.json" : {
+    "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-unstated-true|0.1.0' declares caseSensitive = true, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-unstated|0.1.0' (caseSensitive = false)"
   }
 }

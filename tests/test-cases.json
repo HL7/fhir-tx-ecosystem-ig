@@ -7197,7 +7197,7 @@
     "name" : "case-supplement",
     "mode" : "general",
     "description" : "Supplements and case sensitivity: a supplement has the case sensitivity of the code system it supplements, and if it states caseSensitive itself, it must be the same",
-    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-supp-cs.json", "case/codesystem-case-supp-ci.json", "case/codesystem-case-supp-cs-stated.json", "case/codesystem-case-supp-ci-stated.json", "case/codesystem-case-supp-cs-wrong.json", "case/codesystem-case-supp-ci-wrong.json" ],
+    "setup" : [ "case/codesystem-case-insensitive.json", "case/codesystem-case-sensitive.json", "case/valueset-case-insensitive.json", "case/valueset-case-sensitive.json", "case/codesystem-case-supp-cs.json", "case/codesystem-case-supp-ci.json", "case/codesystem-case-supp-cs-stated.json", "case/codesystem-case-supp-ci-stated.json", "case/codesystem-case-supp-cs-wrong.json", "case/codesystem-case-supp-ci-wrong.json", "case/codesystem-case-unstated.json", "case/codesystem-case-supp-unstated-false.json", "case/codesystem-case-supp-unstated-true.json" ],
     "tests" : [
       {
         "name" : "case-supp-cs-lookup-upper",
@@ -7330,6 +7330,21 @@
         "http-code" : "4xx",
         "request" : "case/case-supp-ci-wrong-validate-request-parameters.json",
         "response" : "case/case-supp-ci-wrong-validate-response-outcome.json"
+      },
+      {
+        "name" : "case-supp-unstated-false-lookup",
+        "description" : "A supplement that states caseSensitive = false, on a code system that doesn't say whether it is case sensitive: a code system that doesn't say is not case sensitive, so that is allowed, and code1 gets what the supplement says about it",
+        "operation" : "lookup",
+        "request" : "case/case-supp-unstated-false-lookup-request-parameters.json",
+        "response" : "case/case-supp-unstated-false-lookup-response-parameters.json"
+      },
+      {
+        "name" : "case-supp-unstated-true-lookup",
+        "description" : "A supplement that states caseSensitive = true, on a code system that doesn't say whether it is case sensitive: a code system that doesn't say is not case sensitive, so this is an error",
+        "operation" : "lookup",
+        "http-code" : "4xx",
+        "request" : "case/case-supp-unstated-true-lookup-request-parameters.json",
+        "response" : "case/case-supp-unstated-true-lookup-response-outcome.json"
       }
     ]
   },{

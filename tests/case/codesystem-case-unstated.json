@@ -1,0 +1,24 @@
+{
+  "resourceType": "CodeSystem",
+  "language": "en",
+  "id": "case-unstated",
+  "url": "http://hl7.org/fhir/test/CodeSystem/case-unstated",
+  "version": "0.1.0",
+  "name": "CaseUnstatedTestCodeSystem",
+  "title": "Case Unstated Test Code System (does not say whether it is case sensitive)",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "FHIR Project",
+  "content": "complete",
+  "concept": [
+    {
+      "code": "code1",
+      "display": "Display 1"
+    },
+    {
+      "code": "CODE2",
+      "display": "Display 2"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "case-supp-unstated-false",
+  "url": "http://hl7.org/fhir/test/CodeSystem/case-supp-unstated-false",
+  "version": "0.1.0",
+  "name": "CaseUnstatedSupplementFalse",
+  "title": "Supplement that states caseSensitive = false, to a code system that does not say (which means it is not case sensitive)",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-18",
+  "publisher": "FHIR Project",
+  "language": "en",
+  "caseSensitive": false,
+  "content": "supplement",
+  "supplements": "http://hl7.org/fhir/test/CodeSystem/case-unstated",
+  "property": [
+    {
+      "code": "band",
+      "uri": "http://hl7.org/fhir/test/CodeSystem/case-supp-unstated-false#band",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "code1",
+      "designation": [
+        {
+          "language": "nl",
+          "value": "Onvermeld Een"
+        }
+      ],
+      "property": [
+        {
+          "code": "band",
+          "valueCode": "one"
+        }
+      ]
+    }
+  ]
+}
