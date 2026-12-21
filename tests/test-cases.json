@@ -14830,9 +14830,10 @@
   },{
     "mode" : "general",
     "name" : "regex-bad",
-    "description" : "Bad Regex - checking defences against denial of service attack. These are unusual because servers have the option to succeed, or to refuse the request",
+    "description" : "Bad Regex - checking defences against denial of service attack. These are unusual because servers have the option to succeed, or to refuse the request. Also a regex that is not valid: an error in the request, whatever the filter is on",
     "setup" : ["regex-bad/codesystem-bad-regex.json", "regex-bad/valueset-regex-bad.json",
-               "regex-bad/codesystem-bad-regex-2.json", "regex-bad/valueset-regex-bad-2.json"],
+               "regex-bad/codesystem-bad-regex-2.json", "regex-bad/valueset-regex-bad-2.json",
+               "regex-bad/valueset-regex-invalid.json", "regex-bad/valueset-regex-invalid-prop.json", "regex-bad/valueset-regex-invalid-status.json"],
     "tests" : [
       {
         "name" : "expand-regex-bad",
@@ -14863,6 +14864,46 @@
         "request": "regex-bad/validate-regex-bad-2-request.json",
         "response2" : "regex-bad/validate-regex-bad-2-error.json",
         "response" : "regex-bad/validate-regex-bad-2-response.json"
+      },
+      {
+        "name" : "expand-regex-invalid",
+        "description" : "A regex filter on the code whose value is not a valid regex: the value set can't be expanded, and that's an error in the request (4xx)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "regex-bad/expand-regex-invalid-request.json",
+        "response" : "regex-bad/expand-regex-invalid-response.json"
+      },
+      {
+        "name" : "expand-regex-invalid-prop",
+        "description" : "A regex filter on a property the code system defines whose value is not a valid regex: the value set can't be expanded, and that's an error in the request (4xx)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "regex-bad/expand-regex-invalid-prop-request.json",
+        "response" : "regex-bad/expand-regex-invalid-prop-response.json"
+      },
+      {
+        "name" : "expand-regex-invalid-status",
+        "description" : "A regex filter on the built-in status property whose value is not a valid regex: the value set can't be expanded, and that's an error in the request (4xx)",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "regex-bad/expand-regex-invalid-status-request.json",
+        "response" : "regex-bad/expand-regex-invalid-status-response.json"
+      },
+      {
+        "name" : "validate-regex-invalid",
+        "description" : "A regex filter on the code whose value is not a valid regex: membership can't be decided, and that's an error in the request (4xx)",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "regex-bad/validate-regex-invalid-request.json",
+        "response" : "regex-bad/validate-regex-invalid-response.json"
+      },
+      {
+        "name" : "validate-regex-invalid-prop",
+        "description" : "A regex filter on a property the code system defines whose value is not a valid regex: membership can't be decided, and that's an error in the request (4xx)",
+        "operation" : "validate-code",
+        "http-code" : "4xx",
+        "request" : "regex-bad/validate-regex-invalid-prop-request.json",
+        "response" : "regex-bad/validate-regex-invalid-prop-response.json"
       }
     ]
   }, {

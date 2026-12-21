@@ -1,0 +1,26 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "simple-filter-regex-invalid-status",
+  "url" : "http://hl7.org/fhir/test/ValueSet/simple-filter-regex-invalid-status",
+  "version" : "5.0.0",
+  "name" : "SimpleValueSetFilterRegexInvalidStatus",
+  "title" : "Simple ValueSet Filter by Regex (Invalid Regex on status)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2023-04-01",
+  "publisher" : "FHIR Project",
+  "compose" : {
+    "include" : [
+      {
+        "system" : "http://hl7.org/fhir/test/CodeSystem/regex-bad",
+        "filter" : [
+          {
+            "property" : "status",
+            "op" : "regex",
+            "value" : "[unclosed(regex"
+          }
+        ]
+      }
+    ]
+  }
+}

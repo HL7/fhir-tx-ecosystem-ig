@@ -1,0 +1,26 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "simple-filter-regex-invalid-prop",
+  "url" : "http://hl7.org/fhir/test/ValueSet/simple-filter-regex-invalid-prop",
+  "version" : "5.0.0",
+  "name" : "SimpleValueSetFilterRegexInvalidProp",
+  "title" : "Simple ValueSet Filter by Regex (Invalid Regex on a property)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2023-04-01",
+  "publisher" : "FHIR Project",
+  "compose" : {
+    "include" : [
+      {
+        "system" : "http://hl7.org/fhir/test/CodeSystem/regex-bad",
+        "filter" : [
+          {
+            "property" : "prop",
+            "op" : "regex",
+            "value" : "[unclosed(regex"
+          }
+        ]
+      }
+    ]
+  }
+}

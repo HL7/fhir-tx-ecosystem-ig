@@ -2861,5 +2861,20 @@
   },
   "version/vs-expand-v-n-check-response-outcome.json" : {
     "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
+  },
+  "regex-bad/expand-regex-invalid-response.json" : {
+    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
+  },
+  "regex-bad/expand-regex-invalid-prop-response.json" : {
+    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
+  },
+  "regex-bad/expand-regex-invalid-status-response.json" : {
+    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
+  },
+  "regex-bad/validate-regex-invalid-response.json" : {
+    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
+  },
+  "regex-bad/validate-regex-invalid-prop-response.json" : {
+    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
   }
 }
