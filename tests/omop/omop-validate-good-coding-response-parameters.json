@@ -1,24 +1,24 @@
 {
   "resourceType" : "Parameters",
   "parameter" : [{
-      "name" : "code",
-      "valueCode" : "1029267"
-    },
-    {
-      "name" : "display",
-      "valueString" : "Pulse oximetry"
-    },
-    {
-      "name" : "result",
-      "valueBoolean" : true
-    },
-    {
-      "name" : "system",
-      "valueUri" : "https://fhir-terminology.ohdsi.org"
-    },
-    {
-      "name" : "version",
-      "valueString" : "20240716",
-      "$optional$" : "warning:version"
-    }]
+    "name" : "code",
+    "valueCode" : "45773555"
+  },
+  {
+    "name" : "display",
+    "valueString" : "Pulse oximeter probe"
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "system",
+    "valueUri" : "https://fhir-terminology.ohdsi.org"
+  },
+  {
+    "name" : "version",
+    "valueString" : "20260829-test",
+    "$optional$" : "warning:version"
+  }]
 }

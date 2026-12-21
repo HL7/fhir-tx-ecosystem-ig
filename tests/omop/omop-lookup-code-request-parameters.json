@@ -6,5 +6,8 @@
   },{
     "name" : "code",
     "valueCode" : "45772705"
+  },{
+    "name" : "version",
+    "valueString" : "20260829-test"
   }]
 }

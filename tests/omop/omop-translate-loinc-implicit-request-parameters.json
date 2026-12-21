@@ -1,11 +1,12 @@
 {
   "resourceType" : "Parameters",
   "parameter" : [{
-    "name" : "sourceSystem",
-    "valueUri" : "https://fhir-terminology.ohdsi.org"
-  },{
-    "name" : "sourceCode",
-    "valueCode" : "37073203"
+    "name" : "sourceCoding",
+    "valueCoding" : {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "version" : "20260829-test",
+      "code" : "37073203"
+    }
   },{
     "name": "targetSystem",
     "valueUri" : "http://loinc.org"

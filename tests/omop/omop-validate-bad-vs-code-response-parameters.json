@@ -25,7 +25,7 @@
                   "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
                   "code" : "not-in-vs"
                 }],
-              "text" : "$external:1:https://fhir-terminology.ohdsi.org#36274733|https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716$"
+              "text" : "$external:1:https://fhir-terminology.ohdsi.org#36274733|https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test$"
             },
             "location" : ["code"],
             "expression" : ["code"]
@@ -34,7 +34,7 @@
     },
     {
       "name" : "message",
-      "valueString" : "$external:2:36274733|https://fhir-terminology.ohdsi.org#36274733|https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716$"
+      "valueString" : "$external:2:36274733|https://fhir-terminology.ohdsi.org#36274733|https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test$"
     },
     {
       "name" : "result",
@@ -46,7 +46,7 @@
     },
     {
       "name" : "version",
-      "valueString" : "20240716",
+      "valueString" : "20260829-test",
       "$optional$" : "warning:version"
     }]
 }

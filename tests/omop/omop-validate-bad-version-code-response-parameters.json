@@ -21,7 +21,7 @@
                   "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
                   "code" : "not-found"
                 }],
-              "text" : "$external:1:https://fhir-terminology.ohdsi.org|20250101|20240716$"
+              "text" : "$external:1:https://fhir-terminology.ohdsi.org|20250101|20260829-test$"
             },
             "location" : ["system"],
             "expression" : ["system"]
@@ -30,7 +30,7 @@
     },
     {
       "name" : "message",
-      "valueString" : "$external:1:https://fhir-terminology.ohdsi.org|20250101|20240716$"
+      "valueString" : "$external:1:https://fhir-terminology.ohdsi.org|20250101|20260829-test$"
     },
     {
       "name" : "result",

@@ -9,5 +9,8 @@
   },{
     "name" : "display",
     "valueString" : "Not the display"
+  },{
+    "name" : "version",
+    "valueString" : "20260829-test"
   }]
 }

@@ -5,10 +5,14 @@
   "expansion" : {
     "identifier" : "$uuid$",
     "timestamp" : "$instant$",
-    "total" : 3,
+    "total" : 258,
     "parameter" : [{
+      "name" : "system-version",
+      "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
+    },
+    {
       "name" : "used-codesystem",
-      "valueUri" : "https://fhir-terminology.ohdsi.org|20240716"
+      "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
     }],
     "property" : [{
       "$optional-properties$" : ["uri"],
@@ -19,6 +23,760 @@
       "code" : "domain-id"
     }],
     "contains" : [{
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1036059",
+      "display" : "antipyrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1101703",
+      "display" : "homatropine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1102527",
+      "display" : "meperidine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1103314",
+      "display" : "tramadol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1103518",
+      "display" : "isometheptene",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1105889",
+      "display" : "triprolidine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1107830",
+      "display" : "loratadine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1112807",
+      "display" : "aspirin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1115008",
+      "display" : "naproxen",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1119510",
+      "display" : "dextromethorphan",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1123904",
+      "display" : "phenyltoloxamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1124300",
+      "display" : "diclofenac",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1124957",
+      "display" : "oxycodone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1125315",
+      "display" : "acetaminophen",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1126557",
+      "display" : "dihydroergotamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1126984",
+      "display" : "acetaminophen 250 MG Rectal Suppository",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1127500",
+      "display" : "acetaminophen 250 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1129625",
+      "display" : "diphenhydramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1130585",
+      "display" : "pentazocine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1130863",
+      "display" : "brompheniramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1134439",
+      "display" : "caffeine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1135766",
+      "display" : "phenylephrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1139699",
+      "display" : "butalbital",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1139993",
+      "display" : "phenylpropanolamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1143374",
+      "display" : "ephedrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1146810",
+      "display" : "piroxicam",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1149196",
+      "display" : "cetirizine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1150362",
+      "display" : "cinnamedrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1150886",
+      "display" : "chlophedianol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1151422",
+      "display" : "probenecid",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1153013",
+      "display" : "promethazine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1153664",
+      "display" : "propoxyphene",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1154332",
+      "display" : "pseudoephedrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1159811",
+      "display" : "pyrilamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1163944",
+      "display" : "guaifenesin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1164108",
+      "display" : "salicylamide",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1168079",
+      "display" : "magnesium salicylate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1172206",
+      "display" : "pamabrom",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1174888",
+      "display" : "hydrocodone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1177480",
+      "display" : "ibuprofen",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1185922",
+      "display" : "ketoprofen",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1188052",
+      "display" : "dexbrompheniramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1188114",
+      "display" : "dexchlorpheniramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1189490",
+      "display" : "dichloralphenazone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1189596",
+      "display" : "dihydrocodeine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1192710",
+      "display" : "chlorpheniramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1197677",
+      "display" : "clemastine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1197736",
+      "display" : "mefenamate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1201620",
+      "display" : "codeine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1236493",
+      "display" : "sulfinpyrazone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1301152",
+      "display" : "melatonin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322184",
+      "display" : "clopidogrel",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322185",
+      "display" : "clopidogrel 75 MG Oral Tablet [Plavix]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322187",
+      "display" : "clopidogrel 75 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322188",
+      "display" : "clopidogrel 300 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322189",
+      "display" : "clopidogrel 300 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322190",
+      "display" : "clopidogrel 300 MG Oral Tablet [Plavix]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1353228",
+      "display" : "vitamin B6",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
       "system" : "https://fhir-terminology.ohdsi.org",
       "code" : "1367571",
       "display" : "heparin",
@@ -46,11 +804,2572 @@
     },
     {
       "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525538",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525539",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525540",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.05 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525542",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.05 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525543",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.05 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525544",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525545",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525734",
+      "display" : "0.3 ML SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Quant Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1545958",
+      "display" : "atorvastatin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1702364",
+      "display" : "ticarcillin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1703026",
+      "display" : "merbromin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1713332",
+      "display" : "amoxicillin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1728416",
+      "display" : "penicillin G",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1750500",
+      "display" : "clarithromycin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759203",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML [Comirnaty]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759205",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injectable Suspension [Comirnaty]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759206",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension [Comirnaty]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759842",
+      "display" : "clavulanate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759843",
+      "display" : "clavulanate 125 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1777417",
+      "display" : "rifabutin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1778162",
+      "display" : "cefuroxime",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1836241",
+      "display" : "sulbactam",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1837289",
+      "display" : "thiabendazole",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19002662",
+      "display" : "mephenesin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19003296",
+      "display" : "tolperisone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19004724",
+      "display" : "methionine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19009540",
+      "display" : "vitamin E",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19011773",
+      "display" : "ascorbic acid",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19022015",
+      "display" : "novobiocin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19023817",
+      "display" : "adiphenine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19024063",
+      "display" : "acenocoumarol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19029322",
+      "display" : "propyphenazone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19029393",
+      "display" : "aceclofenac",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030330",
+      "display" : "clopidogrel 300 MG [Plavix]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030387",
+      "display" : "bromelains",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030493",
+      "display" : "bromhexine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19031397",
+      "display" : "dipyrone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19033193",
+      "display" : "pertussis vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19035704",
+      "display" : "calcium carbonate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19037038",
+      "display" : "calcium gluconate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19037833",
+      "display" : "domperidone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19039265",
+      "display" : "brovanexine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19041813",
+      "display" : "thiocolchicoside",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19041843",
+      "display" : "carbocysteine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19049709",
+      "display" : "lornoxicam",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19050346",
+      "display" : "eucalyptol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19050768",
+      "display" : "clemizolpenicillin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19054936",
+      "display" : "floxacillin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19059202",
+      "display" : "styramate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19060033",
+      "display" : "acenocoumarol 1 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19060837",
+      "display" : "racemethionine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19063847",
+      "display" : "lithium citrate 104 MG/ML Oral Solution",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19071314",
+      "display" : "oxatomide",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19075601",
+      "display" : "clopidogrel 75 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19081195",
+      "display" : "buclizine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19083494",
+      "display" : "amoxicillin 875 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19086519",
+      "display" : "acenocoumarol 1 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19087036",
+      "display" : "amoxicillin 1000 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19088167",
+      "display" : "ambroxol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19092290",
+      "display" : "chlormezanone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19095288",
+      "display" : "ethaverine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19099129",
+      "display" : "clonixin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19100379",
+      "display" : "serratiopeptidase",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19108613",
+      "display" : "acetaminophen 100 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19112519",
+      "display" : "fursultiamin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19115197",
+      "display" : "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19120256",
+      "display" : "clopidogrel 75 MG [Plavix]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19137312",
+      "display" : "thiamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "35603223",
+      "display" : "furosemide Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
       "code" : "36274733",
       "display" : "Furosemide Injection [Lasix]",
       "property" : [{
         "code" : "concept-class-id",
         "valueCode" : "Branded Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003432",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003433",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003435",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003436",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003517",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.2 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003518",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.2 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40003464",
+      "display" : "acenocoumarol Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40005797",
+      "display" : "acetaminophen Rectal Suppository",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40058989",
+      "display" : "lithium citrate Oral Solution",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40095878",
+      "display" : "clopidogrel Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40095879",
+      "display" : "clopidogrel Oral Tablet [Plavix]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40105046",
+      "display" : "amoxicillin / clavulanate Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163718",
+      "display" : "prasugrel",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163719",
+      "display" : "prasugrel 10 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163720",
+      "display" : "prasugrel 10 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163721",
+      "display" : "prasugrel 10 MG Oral Tablet [Effient]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163722",
+      "display" : "prasugrel 10 MG [Effient]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163723",
+      "display" : "prasugrel 5 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163724",
+      "display" : "prasugrel 5 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163725",
+      "display" : "prasugrel 5 MG Oral Tablet [Effient]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163726",
+      "display" : "prasugrel 5 MG [Effient]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163727",
+      "display" : "prasugrel Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163728",
+      "display" : "prasugrel Oral Tablet [Effient]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40171288",
+      "display" : "tocilizumab",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213143",
+      "display" : "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, preservative free",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213153",
+      "display" : "Influenza, split virus, trivalent, injectable, contains preservative",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213158",
+      "display" : "influenza virus vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213160",
+      "display" : "poliovirus vaccine, inactivated",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213163",
+      "display" : "Japanese Encephalitis vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213175",
+      "display" : "meningococcal B, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213176",
+      "display" : "meningococcal C conjugate vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213183",
+      "display" : "measles, mumps and rubella virus vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213200",
+      "display" : "Pneumococcal Conjugate, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213202",
+      "display" : "pneumococcal vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213203",
+      "display" : "poliovirus vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213209",
+      "display" : "rabies vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213227",
+      "display" : "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213228",
+      "display" : "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (2 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213232",
+      "display" : "tetanus toxoid, adsorbed",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213245",
+      "display" : "typhoid vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213257",
+      "display" : "yellow fever vaccine live",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213263",
+      "display" : "unknown vaccine or immune globulin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213268",
+      "display" : "Anthrax vaccine, adsorbed, pre-exposure and post-exposure prophylaxis",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213271",
+      "display" : "Bacillus Calmette-Guerin vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213275",
+      "display" : "cholera vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213280",
+      "display" : "diphtheria and tetanus toxoids, adsorbed for pediatric use",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213281",
+      "display" : "diphtheria, tetanus toxoids and acellular pertussis vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213288",
+      "display" : "diphtheria, tetanus toxoids and acellular pertussis vaccine, Haemophilus influenzae type b conjugate, and poliovirus vaccine, inactivated (DTaP-Hib-IPV)",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213289",
+      "display" : "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213301",
+      "display" : "hepatitis A vaccine, pediatric dosage, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213302",
+      "display" : "hepatitis A vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213303",
+      "display" : "hepatitis A and hepatitis B vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213308",
+      "display" : "hepatitis B vaccine, unspecified formulation",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213313",
+      "display" : "Haemophilus influenzae type b vaccine, PRP-D conjugate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213317",
+      "display" : "Haemophilus influenzae type b conjugate and Hepatitis B vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241186",
+      "display" : "ticagrelor",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241187",
+      "display" : "ticagrelor 90 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241188",
+      "display" : "ticagrelor 90 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241189",
+      "display" : "ticagrelor 90 MG Oral Tablet [Brilinta]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241190",
+      "display" : "ticagrelor 90 MG [Brilinta]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241191",
+      "display" : "ticagrelor Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241192",
+      "display" : "ticagrelor Oral Tablet [Brilinta]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "42899698",
+      "display" : "N-methylephedrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "45776730",
+      "display" : "dihydrostreptomycin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46275115",
+      "display" : "tocilizumab Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46276277",
+      "display" : "diphtheria toxoid vaccine, inactivated / tetanus toxoid vaccine, inactivated Injection",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287537",
+      "display" : "ticagrelor 60 MG",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287538",
+      "display" : "ticagrelor 60 MG Oral Tablet",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287539",
+      "display" : "ticagrelor 60 MG [Brilinta]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287540",
+      "display" : "ticagrelor 60 MG Oral Tablet [Brilinta]",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Branded Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529118",
+      "display" : "Haemophilus influenzae type b, capsular polysaccharide inactivated tetanus toxoid conjugate vaccine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529303",
+      "display" : "diphtheria toxoid vaccine, inactivated",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529411",
+      "display" : "tetanus toxoid vaccine, inactivated",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702117",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702118",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702865",
+      "display" : "meprobamate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "704943",
+      "display" : "methocarbamol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "724394",
+      "display" : "orphenadrine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "724904",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Vaccine Group"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "734275",
+      "display" : "phenobarbital",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "738818",
+      "display" : "doxylamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739902",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector non-replicating",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739903",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector - Ad26 100000000000 UNT/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739905",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector non-replicating Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739906",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector - Ad26 100000000000 UNT/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "740560",
+      "display" : "carbidopa",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742007",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.025 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742008",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.025 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742009",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.025 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.025 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742036",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.025 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742037",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.025 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742038",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.025 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.025 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742039",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.0075 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742040",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.0075 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742041",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.0075 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.0075 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "747306",
+      "display" : "taurolidine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "749910",
+      "display" : "carisoprodol",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767410",
+      "display" : "lithium citrate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767445",
+      "display" : "lithium citrate 60 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767448",
+      "display" : "lithium citrate 104 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779413",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.1 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779414",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.1 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779947",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.015 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779948",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.015 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780152",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780153",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, protein NVX-CoV2373 0.01 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780155",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Form"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780156",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, protein NVX-CoV2373 0.01 MG/ML Injectable Suspension",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790052",
+      "display" : "chlorpheniramine maleate 0.0253 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790054",
+      "display" : "pseudoephedrine hydrochloride 0.38 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790056",
+      "display" : "dextromethorphan hydrobromide 0.19 MG/ML",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Clinical Drug Comp"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "795113",
+      "display" : "chlorzoxazone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "905418",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, D614, prefusion spike recombinant protein subunit (CoV2 preS dTM), AS03 adjuvant added, preservative free, 5mcg/0.5mL dose",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "CVX"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "906780",
+      "display" : "metoclopramide",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "908464",
+      "display" : "magnesium carbonate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "914335",
+      "display" : "atropine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "922570",
+      "display" : "nystatin",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "923645",
+      "display" : "omeprazole",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "928744",
+      "display" : "dimenhydrinate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "929887",
+      "display" : "lansoprazole",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "930604",
+      "display" : "aluminum acetate",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "933952",
+      "display" : "pheniramine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "956874",
+      "display" : "furosemide",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "959174",
+      "display" : "butabarbital",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "964204",
+      "display" : "benzhydrocodone",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "964407",
+      "display" : "salicylic acid",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "965748",
+      "display" : "scopolamine",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
+      },
+      {
+        "code" : "domain-id",
+        "valueCode" : "Drug"
+      }]
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "993631",
+      "display" : "magnesium oxide",
+      "property" : [{
+        "code" : "concept-class-id",
+        "valueCode" : "Ingredient"
       },
       {
         "code" : "domain-id",

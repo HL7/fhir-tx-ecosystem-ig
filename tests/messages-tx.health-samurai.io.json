@@ -383,7 +383,8 @@
   },
   "validation/missing-vs-cc-no-code-response-parameters.json" : {
     "1" : "Code 'http://hl7.org/fhir/test/CodeSystem/simple#' is not in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'; Coding has no code; None of the codings is in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",
-    "2" : "None of the codings is in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'"
+    "2" : "None of the codings is in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",
+    "3" : "Code 'http://hl7.org/fhir/test/CodeSystem/simple#' is not in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'; Coding has no code; None of the codings is in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'"
   },
   "validation/missing-vs-cc-no-system-response-parameters.json" : {
     "1" : "Code 'code1' is not in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'; Coding has no system; None of the codings is in ValueSet 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",

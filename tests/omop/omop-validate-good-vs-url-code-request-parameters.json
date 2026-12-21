@@ -9,5 +9,8 @@
   },{
     "name" : "url",
     "valueUri" : "http://hl7.org/fhir/test/ValueSet/omop-filter-domain"
+  },{
+    "name" : "system-version",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
   }]
 }

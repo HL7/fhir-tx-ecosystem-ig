@@ -12,6 +12,17 @@
       "valueCode" : "en"
     },
     {
+      "name" : "value",
+      "valueString" : "Chemistry; Level; Na; Na+; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "en"
+    },
+    {
 	  "$optional$" : true,
       "name" : "use",
       "valueCoding" : {
@@ -24,6 +35,39 @@
     {
       "name" : "value",
       "valueString" : "Sodium [Mass or Moles/volume] in Serum or Plasma"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "en"
+    },
+    {
+      "name" : "value",
+      "valueString" : "Sodium SerPl-msCnc"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "en"
+    },
+    {
+      "name" : "value",
+      "valueString" : "Sodium, Blood"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "en"
+    },
+    {
+      "name" : "value",
+      "valueString" : "钠:质量或物质的量浓度:时间点:血清/血浆:定量型"
     }]
   },
   {
@@ -98,6 +142,21 @@
     {
       "name" : "value",
       "valueString" : "D"
+    }]
+  },
+  {
+    "name" : "property",
+    "part" : [{
+      "name" : "code",
+      "valueCode" : "Is a"
+    },
+    {
+      "name" : "value",
+      "valueCoding" : {
+        "system" : "https://fhir-terminology.ohdsi.org",
+        "code" : "45876002",
+        "display" : "Chemistry"
+      }
     }]
   },
   {
@@ -191,6 +250,6 @@
   },
   {
     "name" : "version",
-    "valueString" : "20240716"
+    "valueString" : "20260829-test"
   }]
 }

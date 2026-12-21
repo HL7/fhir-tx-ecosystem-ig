@@ -21,7 +21,7 @@
             "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
             "code" : "invalid-code"
           }],
-          "text" : "$external:1:04097430|https://fhir-terminology.ohdsi.org|20240716$"
+          "text" : "$external:1:04097430|https://fhir-terminology.ohdsi.org|20260829-test$"
         },
         "location" : ["code"],
         "expression" : ["code"]
@@ -30,7 +30,7 @@
   },
   {
     "name" : "message",
-    "valueString" : "$external:1:04097430|https://fhir-terminology.ohdsi.org|20240716$"
+    "valueString" : "$external:1:04097430|https://fhir-terminology.ohdsi.org|20260829-test$"
   },
   {
     "name" : "result",
@@ -43,6 +43,6 @@
   {
     "$optional$" : "warning:version",
     "name" : "version",
-    "valueString" : "20240716"
+    "valueString" : "20260829-test"
   }]
 }

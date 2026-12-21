@@ -5,12 +5,306 @@
   "expansion" : {
     "identifier" : "$uuid$",
     "timestamp" : "$instant$",
-    "total" : 3,
+    "total" : 258,
     "parameter" : [{
+      "name" : "system-version",
+      "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
+    },
+    {
       "name" : "used-codesystem",
-      "valueUri" : "https://fhir-terminology.ohdsi.org|20240716"
+      "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
     }],
     "contains" : [{
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1036059",
+      "display" : "antipyrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1101703",
+      "display" : "homatropine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1102527",
+      "display" : "meperidine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1103314",
+      "display" : "tramadol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1103518",
+      "display" : "isometheptene"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1105889",
+      "display" : "triprolidine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1107830",
+      "display" : "loratadine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1112807",
+      "display" : "aspirin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1115008",
+      "display" : "naproxen"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1119510",
+      "display" : "dextromethorphan"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1123904",
+      "display" : "phenyltoloxamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1124300",
+      "display" : "diclofenac"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1124957",
+      "display" : "oxycodone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1125315",
+      "display" : "acetaminophen"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1126557",
+      "display" : "dihydroergotamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1126984",
+      "display" : "acetaminophen 250 MG Rectal Suppository"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1127500",
+      "display" : "acetaminophen 250 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1129625",
+      "display" : "diphenhydramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1130585",
+      "display" : "pentazocine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1130863",
+      "display" : "brompheniramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1134439",
+      "display" : "caffeine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1135766",
+      "display" : "phenylephrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1139699",
+      "display" : "butalbital"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1139993",
+      "display" : "phenylpropanolamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1143374",
+      "display" : "ephedrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1146810",
+      "display" : "piroxicam"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1149196",
+      "display" : "cetirizine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1150362",
+      "display" : "cinnamedrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1150886",
+      "display" : "chlophedianol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1151422",
+      "display" : "probenecid"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1153013",
+      "display" : "promethazine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1153664",
+      "display" : "propoxyphene"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1154332",
+      "display" : "pseudoephedrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1159811",
+      "display" : "pyrilamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1163944",
+      "display" : "guaifenesin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1164108",
+      "display" : "salicylamide"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1168079",
+      "display" : "magnesium salicylate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1172206",
+      "display" : "pamabrom"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1174888",
+      "display" : "hydrocodone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1177480",
+      "display" : "ibuprofen"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1185922",
+      "display" : "ketoprofen"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1188052",
+      "display" : "dexbrompheniramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1188114",
+      "display" : "dexchlorpheniramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1189490",
+      "display" : "dichloralphenazone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1189596",
+      "display" : "dihydrocodeine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1192710",
+      "display" : "chlorpheniramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1197677",
+      "display" : "clemastine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1197736",
+      "display" : "mefenamate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1201620",
+      "display" : "codeine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1236493",
+      "display" : "sulfinpyrazone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1301152",
+      "display" : "melatonin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322184",
+      "display" : "clopidogrel"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322185",
+      "display" : "clopidogrel 75 MG Oral Tablet [Plavix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322187",
+      "display" : "clopidogrel 75 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322188",
+      "display" : "clopidogrel 300 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322189",
+      "display" : "clopidogrel 300 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1322190",
+      "display" : "clopidogrel 300 MG Oral Tablet [Plavix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1353228",
+      "display" : "vitamin B6"
+    },
+    {
       "system" : "https://fhir-terminology.ohdsi.org",
       "code" : "1367571",
       "display" : "heparin"
@@ -22,8 +316,993 @@
     },
     {
       "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525538",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525539",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525540",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.05 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525542",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.05 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525543",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.05 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525544",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525545",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1525734",
+      "display" : "0.3 ML SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.05 MG/ML Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1545958",
+      "display" : "atorvastatin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1702364",
+      "display" : "ticarcillin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1703026",
+      "display" : "merbromin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1713332",
+      "display" : "amoxicillin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1728416",
+      "display" : "penicillin G"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1750500",
+      "display" : "clarithromycin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759203",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML [Comirnaty]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759205",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injectable Suspension [Comirnaty]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759206",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension [Comirnaty]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759842",
+      "display" : "clavulanate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1759843",
+      "display" : "clavulanate 125 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1777417",
+      "display" : "rifabutin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1778162",
+      "display" : "cefuroxime"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1836241",
+      "display" : "sulbactam"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "1837289",
+      "display" : "thiabendazole"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19002662",
+      "display" : "mephenesin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19003296",
+      "display" : "tolperisone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19004724",
+      "display" : "methionine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19009540",
+      "display" : "vitamin E"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19011773",
+      "display" : "ascorbic acid"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19022015",
+      "display" : "novobiocin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19023817",
+      "display" : "adiphenine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19024063",
+      "display" : "acenocoumarol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19029322",
+      "display" : "propyphenazone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19029393",
+      "display" : "aceclofenac"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030330",
+      "display" : "clopidogrel 300 MG [Plavix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030387",
+      "display" : "bromelains"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19030493",
+      "display" : "bromhexine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19031397",
+      "display" : "dipyrone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19033193",
+      "display" : "pertussis vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19035704",
+      "display" : "calcium carbonate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19037038",
+      "display" : "calcium gluconate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19037833",
+      "display" : "domperidone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19039265",
+      "display" : "brovanexine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19041813",
+      "display" : "thiocolchicoside"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19041843",
+      "display" : "carbocysteine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19049709",
+      "display" : "lornoxicam"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19050346",
+      "display" : "eucalyptol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19050768",
+      "display" : "clemizolpenicillin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19054936",
+      "display" : "floxacillin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19059202",
+      "display" : "styramate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19060033",
+      "display" : "acenocoumarol 1 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19060837",
+      "display" : "racemethionine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19063847",
+      "display" : "lithium citrate 104 MG/ML Oral Solution"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19071314",
+      "display" : "oxatomide"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19075601",
+      "display" : "clopidogrel 75 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19081195",
+      "display" : "buclizine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19083494",
+      "display" : "amoxicillin 875 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19086519",
+      "display" : "acenocoumarol 1 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19087036",
+      "display" : "amoxicillin 1000 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19088167",
+      "display" : "ambroxol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19092290",
+      "display" : "chlormezanone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19095288",
+      "display" : "ethaverine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19099129",
+      "display" : "clonixin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19100379",
+      "display" : "serratiopeptidase"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19108613",
+      "display" : "acetaminophen 100 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19112519",
+      "display" : "fursultiamin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19115197",
+      "display" : "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19120256",
+      "display" : "clopidogrel 75 MG [Plavix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "19137312",
+      "display" : "thiamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "35603223",
+      "display" : "furosemide Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
       "code" : "36274733",
       "display" : "Furosemide Injection [Lasix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003432",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003433",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003435",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003436",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003517",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.2 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "37003518",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.2 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40003464",
+      "display" : "acenocoumarol Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40005797",
+      "display" : "acetaminophen Rectal Suppository"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40058989",
+      "display" : "lithium citrate Oral Solution"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40095878",
+      "display" : "clopidogrel Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40095879",
+      "display" : "clopidogrel Oral Tablet [Plavix]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40105046",
+      "display" : "amoxicillin / clavulanate Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163718",
+      "display" : "prasugrel"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163719",
+      "display" : "prasugrel 10 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163720",
+      "display" : "prasugrel 10 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163721",
+      "display" : "prasugrel 10 MG Oral Tablet [Effient]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163722",
+      "display" : "prasugrel 10 MG [Effient]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163723",
+      "display" : "prasugrel 5 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163724",
+      "display" : "prasugrel 5 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163725",
+      "display" : "prasugrel 5 MG Oral Tablet [Effient]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163726",
+      "display" : "prasugrel 5 MG [Effient]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163727",
+      "display" : "prasugrel Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40163728",
+      "display" : "prasugrel Oral Tablet [Effient]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40171288",
+      "display" : "tocilizumab"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213143",
+      "display" : "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, preservative free"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213153",
+      "display" : "Influenza, split virus, trivalent, injectable, contains preservative"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213158",
+      "display" : "influenza virus vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213160",
+      "display" : "poliovirus vaccine, inactivated"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213163",
+      "display" : "Japanese Encephalitis vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213175",
+      "display" : "meningococcal B, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213176",
+      "display" : "meningococcal C conjugate vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213183",
+      "display" : "measles, mumps and rubella virus vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213200",
+      "display" : "Pneumococcal Conjugate, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213202",
+      "display" : "pneumococcal vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213203",
+      "display" : "poliovirus vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213209",
+      "display" : "rabies vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213227",
+      "display" : "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213228",
+      "display" : "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (2 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213232",
+      "display" : "tetanus toxoid, adsorbed"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213245",
+      "display" : "typhoid vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213257",
+      "display" : "yellow fever vaccine live"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213263",
+      "display" : "unknown vaccine or immune globulin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213268",
+      "display" : "Anthrax vaccine, adsorbed, pre-exposure and post-exposure prophylaxis"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213271",
+      "display" : "Bacillus Calmette-Guerin vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213275",
+      "display" : "cholera vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213280",
+      "display" : "diphtheria and tetanus toxoids, adsorbed for pediatric use"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213281",
+      "display" : "diphtheria, tetanus toxoids and acellular pertussis vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213288",
+      "display" : "diphtheria, tetanus toxoids and acellular pertussis vaccine, Haemophilus influenzae type b conjugate, and poliovirus vaccine, inactivated (DTaP-Hib-IPV)"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213289",
+      "display" : "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213301",
+      "display" : "hepatitis A vaccine, pediatric dosage, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213302",
+      "display" : "hepatitis A vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213303",
+      "display" : "hepatitis A and hepatitis B vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213308",
+      "display" : "hepatitis B vaccine, unspecified formulation"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213313",
+      "display" : "Haemophilus influenzae type b vaccine, PRP-D conjugate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40213317",
+      "display" : "Haemophilus influenzae type b conjugate and Hepatitis B vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241186",
+      "display" : "ticagrelor"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241187",
+      "display" : "ticagrelor 90 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241188",
+      "display" : "ticagrelor 90 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241189",
+      "display" : "ticagrelor 90 MG Oral Tablet [Brilinta]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241190",
+      "display" : "ticagrelor 90 MG [Brilinta]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241191",
+      "display" : "ticagrelor Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "40241192",
+      "display" : "ticagrelor Oral Tablet [Brilinta]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "42899698",
+      "display" : "N-methylephedrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "45776730",
+      "display" : "dihydrostreptomycin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46275115",
+      "display" : "tocilizumab Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46276277",
+      "display" : "diphtheria toxoid vaccine, inactivated / tetanus toxoid vaccine, inactivated Injection"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287537",
+      "display" : "ticagrelor 60 MG"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287538",
+      "display" : "ticagrelor 60 MG Oral Tablet"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287539",
+      "display" : "ticagrelor 60 MG [Brilinta]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "46287540",
+      "display" : "ticagrelor 60 MG Oral Tablet [Brilinta]"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529118",
+      "display" : "Haemophilus influenzae type b, capsular polysaccharide inactivated tetanus toxoid conjugate vaccine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529303",
+      "display" : "diphtheria toxoid vaccine, inactivated"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "529411",
+      "display" : "tetanus toxoid vaccine, inactivated"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702117",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702118",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.05 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "702865",
+      "display" : "meprobamate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "704943",
+      "display" : "methocarbamol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "724394",
+      "display" : "orphenadrine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "724904",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "734275",
+      "display" : "phenobarbital"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "738818",
+      "display" : "doxylamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739902",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector non-replicating"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739903",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector - Ad26 100000000000 UNT/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739905",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector non-replicating Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "739906",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, vector - Ad26 100000000000 UNT/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "740560",
+      "display" : "carbidopa"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742007",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.025 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742008",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.025 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742009",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.025 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.025 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742036",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.025 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742037",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.025 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742038",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.025 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (BA.4/BA.5) 0.025 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742039",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.0075 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742040",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.0075 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "742041",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.0075 MG/ML / SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (BA.4/BA.5) 0.0075 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "747306",
+      "display" : "taurolidine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "749910",
+      "display" : "carisoprodol"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767410",
+      "display" : "lithium citrate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767445",
+      "display" : "lithium citrate 60 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "767448",
+      "display" : "lithium citrate 104 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779413",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.1 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779414",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 0.1 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779947",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.015 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "779948",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.015 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780152",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780153",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, protein NVX-CoV2373 0.01 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780155",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "780156",
+      "display" : "SARS-CoV-2 (COVID-19) vaccine, protein NVX-CoV2373 0.01 MG/ML Injectable Suspension"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790052",
+      "display" : "chlorpheniramine maleate 0.0253 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790054",
+      "display" : "pseudoephedrine hydrochloride 0.38 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "790056",
+      "display" : "dextromethorphan hydrobromide 0.19 MG/ML"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "795113",
+      "display" : "chlorzoxazone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "905418",
+      "display" : "SARS-COV-2 (COVID-19) vaccine, D614, prefusion spike recombinant protein subunit (CoV2 preS dTM), AS03 adjuvant added, preservative free, 5mcg/0.5mL dose"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "906780",
+      "display" : "metoclopramide"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "908464",
+      "display" : "magnesium carbonate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "914335",
+      "display" : "atropine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "922570",
+      "display" : "nystatin"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "923645",
+      "display" : "omeprazole"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "928744",
+      "display" : "dimenhydrinate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "929887",
+      "display" : "lansoprazole"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "930604",
+      "display" : "aluminum acetate"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "933952",
+      "display" : "pheniramine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "956874",
+      "display" : "furosemide"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "959174",
+      "display" : "butabarbital"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "964204",
+      "display" : "benzhydrocodone"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "964407",
+      "display" : "salicylic acid"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "965748",
+      "display" : "scopolamine"
+    },
+    {
+      "system" : "https://fhir-terminology.ohdsi.org",
+      "code" : "993631",
+      "display" : "magnesium oxide"
     }]
   }
 }

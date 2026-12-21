@@ -51,7 +51,7 @@
     },
     {
       "name" : "message",
-      "valueString" : "$external:1:no code$"
+      "valueString" : "$external:3:no code$"
     },
     {
       "name" : "result",

@@ -425,15 +425,6 @@
     "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simpleXX' could not be found, so the code cannot be validated; The provided code 'http://hl7.org/fhir/test/CodeSystem/simpleXX#code1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/unknown-system|5.0.0'",
     "3" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/simpleXX#code1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/unknown-system|5.0.0'"
   },
-  "omop/omop-validate-bad-version-code-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20240716"
-  },
-  "omop/omop-validate-bad-version-codeableconcept-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20240716"
-  },
-  "omop/omop-validate-bad-version-coding-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20240716"
-  },
   "regex-bad/validate-regex-bad-response.json" : {
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/bad-regex' could not be found, so the code cannot be validated",
     "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/bad-regex' could not be found, so the code cannot be validated; The provided code 'http://hl7.org/fhir/test/CodeSystem/bad-regex#aaaaaaaaaaaaaaaaaaaaaaaaaaaaX' is not in the value set 'http://hl7.org/fhir/test/ValueSet/simple-filter-regex-bad|5.0.0'",
@@ -959,38 +950,38 @@
     "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/notSelectable-unprop#codeU' is not in the value set 'http://hl7.org/fhir/test/ValueSet/notSelectable-unprop-true|5.0.0'"
   },
   "omop/omop-lookup-code2-response-outcome.json" : {
-    "1" : "Unknown code '500000801' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20240716'"
+    "1" : "Unknown code '500000801' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20260829-test'"
   },
   "omop/omop-validate-bad-code-response-parameters.json" : {
-    "1" : "Unknown code '04097430' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20240716'"
+    "1" : "Unknown code '04097430' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20260829-test'"
   },
   "omop/omop-validate-bad-codeableconcept-response-parameters.json" : {
-    "1" : "Unknown code '4097430.0' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20240716'"
+    "1" : "Unknown code '4097430.0' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20260829-test'"
   },
   "omop/omop-validate-bad-coding-response-parameters.json" : {
-    "1" : "Unknown code '1029267C' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20240716'"
+    "1" : "Unknown code '1029267C' in the CodeSystem 'https://fhir-terminology.ohdsi.org' version '20260829-test'"
   },
   "omop/omop-validate-bad-display-code-response-parameters.json" : {
-    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is 'Sodium measurement' (en) (for the language(s) '--')"
+    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is one of 4 choices: 'Sodium measurement' (en), 'Sodium measurement (procedure)' (en), 'medición de sodio' (es) or 'medición de sodio (procedimiento)' (es) (for the language(s) '--')"
   },
   "omop/omop-validate-bad-display-codeableconcept-response-parameters.json" : {
-    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is 'Sodium measurement' (en) (for the language(s) '--')"
+    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is one of 4 choices: 'Sodium measurement' (en), 'Sodium measurement (procedure)' (en), 'medición de sodio' (es) or 'medición de sodio (procedimiento)' (es) (for the language(s) '--')"
   },
   "omop/omop-validate-bad-display-coding-response-parameters.json" : {
-    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is 'Sodium measurement' (en) (for the language(s) '--')"
+    "1" : "Wrong Display Name 'Not the display' for https://fhir-terminology.ohdsi.org#4097430. Valid display is one of 4 choices: 'Sodium measurement' (en), 'Sodium measurement (procedure)' (en), 'medición de sodio' (es) or 'medición de sodio (procedimiento)' (es) (for the language(s) '--')"
   },
   "omop/omop-validate-bad-vs-code-response-parameters.json" : {
-    "1" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'",
-    "2" : "Code '36274733' is not in the value set; The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'"
+    "1" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'",
+    "2" : "Code '36274733' is not in the value set; The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'"
   },
   "omop/omop-validate-bad-vs-codeableconcept-response-parameters.json" : {
-    "1" : "No valid coding was found for the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'",
-    "2" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'",
-    "3" : "Code '36274733' is not in the value set; No valid coding was found for the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'"
+    "1" : "No valid coding was found for the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'",
+    "2" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'",
+    "3" : "Code '36274733' is not in the value set; No valid coding was found for the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'"
   },
   "omop/omop-validate-bad-vs-coding-response-parameters.json" : {
-    "1" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733 ('Furosemide Injection [Lasix]')' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'",
-    "2" : "Code '36274733' is not in the value set; The provided code 'https://fhir-terminology.ohdsi.org#36274733 ('Furosemide Injection [Lasix]')' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20240716'"
+    "1" : "The provided code 'https://fhir-terminology.ohdsi.org#36274733 ('Furosemide Injection [Lasix]')' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'",
+    "2" : "Code '36274733' is not in the value set; The provided code 'https://fhir-terminology.ohdsi.org#36274733 ('Furosemide Injection [Lasix]')' is not in the value set 'https://fhir-terminology.ohdsi.org/ValueSet/Route|20260829-test'"
   },
   "omop/omop-validate-bad-vs-url-code-response-parameters.json" : {
     "1" : "The provided code 'https://fhir-terminology.ohdsi.org#45773555' is not in the value set 'http://hl7.org/fhir/test/ValueSet/omop-filter-domain'",
@@ -2660,5 +2651,215 @@
   },
   "case/case-supp-unstated-true-lookup-response-outcome.json" : {
     "1" : "The supplement 'http://hl7.org/fhir/test/CodeSystem/case-supp-unstated-true|0.1.0' declares caseSensitive = true, which does not match the base code system 'http://hl7.org/fhir/test/CodeSystem/case-unstated|0.1.0' (caseSensitive = false)"
+  },
+  "icd-11/cs-validate-bad-code-response.json" : {
+    "1" : "Unknown code 'XXXX9' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'",
+    "2" : "Unknown code 'XXXX9' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/cs-validate-bad-display-response.json" : {
+    "1" : "Wrong Display Name 'Kolera' for http://id.who.int/icd/release/11/mms#1A00. Valid display is one of 3 choices: 'Cholera' (en), 'Cólera' (es) or 'Choléra' (fr) (for the language(s) '--')",
+    "2" : "Wrong Display Name 'Kolera' for http://id.who.int/icd/release/11/mms#1A00. Valid display is one of 3 choices: 'Cholera' (en), 'Cólera' (es) or 'Choléra' (fr) (for the language(s) '--')"
+  },
+  "icd-11/cs-validate-case-response.json" : {
+    "1" : "Unknown code '1a00' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'",
+    "2" : "Unknown code '1a00' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/cs-validate-lang-response.json" : {
+    "1" : "Wrong Display Name 'Cholera' for http://id.who.int/icd/release/11/mms#1A00. Valid display is 'Choléra' (fr) (for the language(s) 'fr')",
+    "2" : "Wrong Display Name 'Cholera' for http://id.who.int/icd/release/11/mms#1A00. Valid display is 'Choléra' (fr) (for the language(s) 'fr')"
+  },
+  "icd-11/cs-validate-uri-response.json" : {
+    "1" : "Unknown code 'http://id.who.int/icd/release/11/mms/257068234' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'",
+    "2" : "Unknown code 'http://id.who.int/icd/release/11/mms/257068234' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/expand-adhoc-bad-code-response.json" : {
+    "1" : "The value set includes the code 'XXXX9', which is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so it is not in the expansion"
+  },
+  "icd-11/expand-adhoc-enum-uri-response.json" : {
+    "1" : "The value set includes the code 'http://id.who.int/icd/release/11/mms/257068234', which is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so it is not in the expansion"
+  },
+  "icd-11/expand-adhoc-isa-uri-response-valueSet.json" : {
+    "1" : "The value set include filter 'concept is-a http://id.who.int/icd/release/11/mms/824826401' refers to a code that is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so the filter matches no codes"
+  },
+  "icd-11/expand-bad-url-response.json" : {
+    "1" : "ValueSet not found: http://id.who.int/icd/release/11/mms/999999999/postcoordinationScale/infectiousAgent"
+  },
+  "icd-11/expand-pcs-uri-form-response-valueSet.json" : {
+    "1" : "The value set include filter 'concept is-a http://id.who.int/icd/release/11/mms/194483911' refers to a code that is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so the filter matches no codes",
+    "2" : "The value set include filter 'concept is-a http://id.who.int/icd/release/11/mms/802386629' refers to a code that is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so the filter matches no codes",
+    "3" : "The value set include filter 'concept is-a http://id.who.int/icd/release/11/mms/21927667' refers to a code that is not in the code system 'http://id.who.int/icd/release/11/mms|2026-01', so the filter matches no codes"
+  },
+  "icd-11/lookup-bad-code-response.json" : {
+    "1" : "Unknown code 'XXXX9' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/lookup-bad-system-response.json" : {
+    "1" : "CodeSystem not found: http://id.who.int/icd/release/11/nope"
+  },
+  "icd-11/lookup-bad-version-response.json" : {
+    "1" : "CodeSystem not found: http://id.who.int/icd/release/11/mms version 2020-01"
+  },
+  "icd-11/lookup-foundation-bare-response.json" : {
+    "1" : "Unknown code '257068234' in the CodeSystem 'http://id.who.int/icd/entity' version '2026-01'"
+  },
+  "icd-11/lookup-foundation-residual-response.json" : {
+    "1" : "Unknown code 'http://id.who.int/icd/entity/1363559646/other' in the CodeSystem 'http://id.who.int/icd/entity' version '2026-01'"
+  },
+  "icd-11/lookup-icf-pc-old-response.json" : {
+    "1" : "Unknown code 'd5409.3' in the CodeSystem 'http://id.who.int/icd/release/11/icf' version '2026-01'"
+  },
+  "icd-11/lookup-mms-foundation-only-response.json" : {
+    "1" : "Unknown code '2119181386' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/lookup-mms-uri-response.json" : {
+    "1" : "Unknown code 'http://id.who.int/icd/release/11/mms/257068234' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/lookup-pc-uri-form-response.json" : {
+    "1" : "Unknown code 'http://id.who.int/icd/release/11/mms/257068234 & http://id.who.int/icd/release/11/mms/194483911' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/vs-validate-adhoc-out-response.json" : {
+    "1" : "The provided code 'http://id.who.int/icd/release/11/mms|2026-01#XN8P1' is not in the value set 'http://hl7.org/fhir/uv/tx-ecosystem/ValueSet/icd11-enumerated|2026-01'",
+    "2" : "The provided code 'http://id.who.int/icd/release/11/mms|2026-01#XN8P1' is not in the value set 'http://hl7.org/fhir/uv/tx-ecosystem/ValueSet/icd11-enumerated|2026-01'"
+  },
+  "icd-11/vs-validate-adhoc-uri-response.json" : {
+    "1" : "The provided code 'http://id.who.int/icd/release/11/mms|2026-01#http://id.who.int/icd/release/11/mms/257068234' is not in the value set 'http://hl7.org/fhir/uv/tx-ecosystem/ValueSet/icd11-enumerated|2026-01'",
+    "2" : "Unknown code 'http://id.who.int/icd/release/11/mms/257068234' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'",
+    "3" : "The provided code 'http://id.who.int/icd/release/11/mms|2026-01#http://id.who.int/icd/release/11/mms/257068234' is not in the value set 'http://hl7.org/fhir/uv/tx-ecosystem/ValueSet/icd11-enumerated|2026-01'; Unknown code 'http://id.who.int/icd/release/11/mms/257068234' in the CodeSystem 'http://id.who.int/icd/release/11/mms' version '2026-01'"
+  },
+  "icd-11/vs-validate-out-response.json" : {
+    "1" : "The provided code 'http://id.who.int/icd/release/11/mms|2026-01#1A00' is not in the value set 'http://id.who.int/icd/release/11/mms/257068234/postcoordinationScale/infectiousAgent|2026-01'",
+    "2" : "'1A00' is not in the value set; The provided code 'http://id.who.int/icd/release/11/mms|2026-01#1A00' is not in the value set 'http://id.who.int/icd/release/11/mms/257068234/postcoordinationScale/infectiousAgent|2026-01'"
+  },
+  "loinc/loinc-validate-enum-invalid-response-parameters.json" : {
+    "1" : "The provided code 'http://loinc.org|2.83#99999-5' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid|5.0.0'",
+    "2" : "Unknown code '99999-5' in the CodeSystem 'http://loinc.org' version '2.83'",
+    "3" : "The value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid|5.0.0' is not valid: The value set includes the code '99999-5', which is not in the code system 'http://loinc.org|2.83'",
+    "4" : "The provided code 'http://loinc.org|2.83#99999-5' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid|5.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid|5.0.0' is not valid: The value set includes the code '99999-5', which is not in the code system 'http://loinc.org|2.83'; Unknown code '99999-5' in the CodeSystem 'http://loinc.org' version '2.83'"
+  },
+  "loinc/loinc-validate-enum-invalid-check-digit-response-parameters.json" : {
+    "1" : "The provided code 'http://loinc.org|2.83#99999-6' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid-check-digit|5.0.0'",
+    "2" : "Unknown code '99999-6' in the CodeSystem 'http://loinc.org' version '2.83'",
+    "3" : "The value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid-check-digit|5.0.0' is not valid: The value set includes the code '99999-6', which is not in the code system 'http://loinc.org|2.83'",
+    "4" : "The provided code 'http://loinc.org|2.83#99999-6' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid-check-digit|5.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/loinc-enumerated-invalid-check-digit|5.0.0' is not valid: The value set includes the code '99999-6', which is not in the code system 'http://loinc.org|2.83'; Unknown code '99999-6' in the CodeSystem 'http://loinc.org' version '2.83'"
+  },
+  "loinc/loinc-validate-isa-invalid-response-parameters.json" : {
+    "1" : "The provided code 'http://loinc.org|2.83#99973-0' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid|5.0.0'",
+    "2" : "Unknown code '99973-0' in the CodeSystem 'http://loinc.org' version '2.83'",
+    "3" : "The value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid|5.0.0' is not valid: The value set include filter 'concept is-a 99999-5' refers to a code that is not in the code system 'http://loinc.org|2.83'",
+    "4" : "The provided code 'http://loinc.org|2.83#99973-0' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid|5.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid|5.0.0' is not valid: The value set include filter 'concept is-a 99999-5' refers to a code that is not in the code system 'http://loinc.org|2.83'; Unknown code '99973-0' in the CodeSystem 'http://loinc.org' version '2.83'"
+  },
+  "loinc/loinc-validate-isa-invalid-check-digit-response-parameters.json" : {
+    "1" : "The provided code 'http://loinc.org|2.83#99973-0' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid-check-digit|5.0.0'",
+    "2" : "Unknown code '99973-0' in the CodeSystem 'http://loinc.org' version '2.83'",
+    "3" : "The value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid-check-digit|5.0.0' is not valid: The value set include filter 'concept is-a 99999-6' refers to a code that is not in the code system 'http://loinc.org|2.83'",
+    "4" : "The provided code 'http://loinc.org|2.83#99973-0' is not in the value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid-check-digit|5.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/loinc-filter-isa-invalid-check-digit|5.0.0' is not valid: The value set include filter 'concept is-a 99999-6' refers to a code that is not in the code system 'http://loinc.org|2.83'; Unknown code '99973-0' in the CodeSystem 'http://loinc.org' version '2.83'"
+  },
+  "mimetypes/mimetype-expand-registered-response-outcome.json" : {
+    "1" : "The value set 'http://hl7.org/fhir/test/ValueSet/mimetype-registered' expansion has too many codes to produce (>1000)"
+  },
+  "overload/overload-expand-enum-bad-response.json" : {
+    "1" : "The value set includes the code 'code3', which is not in the code system 'http://hl7.org/fhir/test/CodeSystem/overload|2.0.0', so it is not in the expansion"
+  },
+  "overload/validate-bad-exclude-enum-merged-code2-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/overload#code2' is not in the value set 'http://hl7.org/fhir/test/ValueSet/overload-exclude-enum-merged|5.0.0'"
+  },
+  "supplement-scope/supplement-scope-validate-import-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/supplement-scope#c2' is not in the value set 'http://hl7.org/fhir/test/ValueSet/supplement-scope-parent-import|1.0.0'"
+  },
+  "supplement-scope/supplement-scope-validate-none-response.json" : {
+    "1" : "Wrong Display Name 'Code Een' for http://hl7.org/fhir/test/CodeSystem/supplement-scope#c1. Valid display is 'Code One' (en) (for the language(s) '--')"
+  },
+  "supplement-scope/supplement-scope-validate-parent-direct-response.json" : {
+    "1" : "Wrong Display Name 'Code Een' for http://hl7.org/fhir/test/CodeSystem/supplement-scope#c1. Valid display is 'Code One' (en) (for the language(s) '--')"
+  },
+  "translate/translate-2b-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 has no mapping for http://hl7.org/fhir/test/CodeSystem/source#code-2b"
+  },
+  "translate/translate-4-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 has no mapping for http://hl7.org/fhir/test/CodeSystem/source#code-4"
+  },
+  "translate/translate-map-no-group-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/novs|0.1.0 has no group that maps from http://hl7.org/fhir/test/CodeSystem/source to http://hl7.org/fhir/test/CodeSystem/target"
+  },
+  "translate/translate-map-no-mapping-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 has no mapping for http://hl7.org/fhir/test/CodeSystem/source#code-4"
+  },
+  "translate/translate-map-target-scope-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 maps http://hl7.org/fhir/test/CodeSystem/source#code-2 to http://hl7.org/fhir/test/CodeSystem/target#code2, which is not in the target scope http://hl7.org/fhir/test/ValueSet/target-some"
+  },
+  "translate/translate-map-unknown-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/unknown is not known, so it can't translate http://hl7.org/fhir/test/CodeSystem/source#code-1"
+  },
+  "translate/translate-6a-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 doesn't apply: http://hl7.org/fhir/test/CodeSystem/source#code-6 is not in its source scope http://hl7.org/fhir/test/ValueSet/source",
+    "2" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/othermap2|0.1.0 doesn't apply: http://hl7.org/fhir/test/CodeSystem/source#code-6 is not in its source scope http://hl7.org/fhir/test/ValueSet/source",
+    "3" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/othermap|0.1.0 doesn't apply: http://hl7.org/fhir/test/CodeSystem/source#code-6 is not in its source scope http://hl7.org/fhir/test/ValueSet/source"
+  },
+  "translate/translate-6b-response-parameters.json" : {
+    "1" : "The ConceptMap http://hl7.org/fhir/test/ConceptMap/full|0.1.0 doesn't apply: http://hl7.org/fhir/test/CodeSystem/source#code-6 is not in its source scope http://hl7.org/fhir/test/ValueSet/source"
+  },
+  "validation/include-unknown-twice-bad-response-parameters.json" : {
+    "1" : "Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0",
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
+  },
+  "validation/missing-cs-cc-no-code-response-parameters.json" : {
+    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+  },
+  "validation/missing-cs-code-no-url-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code in parameters)"
+  },
+  "validation/missing-cs-coding-no-code-response-parameters.json" : {
+    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+  },
+  "validation/missing-cs-nothing-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code in parameters)"
+  },
+  "validation/missing-cs-url-no-code-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code in parameters)"
+  },
+  "validation/missing-vs-cc-no-code-response-parameters.json" : {
+    "2" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",
+    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated",
+    "3" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated; No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'"
+  },
+  "validation/missing-vs-code-no-system-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code+system | code+inferSystem in parameters"
+  },
+  "validation/missing-vs-coding-no-code-response-parameters.json" : {
+    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+  },
+  "validation/missing-vs-nothing-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code+system | code+inferSystem in parameters"
+  },
+  "validation/missing-vs-system-no-code-response-outcome.json" : {
+    "1" : "Unable to find code to validate (looked for coding | codeableConcept | code+system | code+inferSystem in parameters"
+  },
+  "validation/simple-code-bad-display-lenient-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Display 1X' for http://hl7.org/fhir/test/CodeSystem/version#code1. Valid display is 'Display 1 (1.0)' (en) (for the language(s) '--')",
+    "2" : "Wrong Display Name 'Display 1X' for http://hl7.org/fhir/test/CodeSystem/version#code1. Valid display is 'Display 1 (1.0)' (en) (for the language(s) '--')"
+  },
+  "validation/simple-code-bad-display-not-lenient-response-parameters.json" : {
+    "1" : "Wrong Display Name 'Display 1X' for http://hl7.org/fhir/test/CodeSystem/version#code1. Valid display is 'Display 1 (1.0)' (en) (for the language(s) '--')",
+    "2" : "Wrong Display Name 'Display 1X' for http://hl7.org/fhir/test/CodeSystem/version#code1. Valid display is 'Display 1 (1.0)' (en) (for the language(s) '--')"
+  },
+  "validation/simple-codeableconcept-unknown-system-response-parameters.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/simplex#code1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",
+    "2" : "A definition for the code system 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set",
+    "3" : "A definition for the code system 'http://hl7.org/fhir/test/CodeSystem/simplex' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set"
+  },
+  "version/code-vnn-vsnn-check-response-parameters.json" : {
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
+  },
+  "version/codeableconcept-vnn-vsnn-check-response-parameters.json" : {
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
+  },
+  "version/coding-vnn-vsnn-check-response-parameters.json" : {
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter",
+    "2" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
+  },
+  "version/vs-expand-v-n-check-response-outcome.json" : {
+    "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
   }
 }

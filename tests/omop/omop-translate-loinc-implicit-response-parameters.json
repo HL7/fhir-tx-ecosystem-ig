@@ -33,6 +33,7 @@
       "name" : "sourceConcept",
       "valueCoding" : {
         "system" : "https://fhir-terminology.ohdsi.org",
+        "version" : "20260829-test",
         "code" : "37073203"
       }
     }]
@@ -43,10 +44,10 @@
   },
   {
     "name" : "used-conceptmap",
-    "valueUri" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20240716"
+    "valueUri" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
   },
   {
     "name" : "used-system",
-    "valueUri" : "https://fhir-terminology.ohdsi.org|20240716"
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
   }]
 }

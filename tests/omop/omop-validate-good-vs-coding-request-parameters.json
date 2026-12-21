@@ -10,5 +10,8 @@
   },{
     "name" : "url",
     "valueUri" : "https://fhir-terminology.ohdsi.org/ValueSet/Drug"
+  },{
+    "name" : "system-version",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
   }]
 }

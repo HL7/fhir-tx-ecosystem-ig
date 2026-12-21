@@ -27,6 +27,39 @@
     }]
   },
   {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "en"
+    },
+    {
+      "name" : "value",
+      "valueString" : "Denies alcohol use (finding)"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "es"
+    },
+    {
+      "name" : "value",
+      "valueString" : "niega consumo de alcohol"
+    }]
+  },
+  {
+    "name" : "designation",
+    "part" : [{
+      "name" : "language",
+      "valueCode" : "es"
+    },
+    {
+      "name" : "value",
+      "valueString" : "niega consumo de alcohol (hallazgo)"
+    }]
+  },
+  {
     "name" : "display",
     "valueString" : "Denies alcohol use"
   },
@@ -210,6 +243,6 @@
   },
   {
     "name" : "version",
-    "valueString" : "20240716"
+    "valueString" : "20260829-test"
   }]
 }

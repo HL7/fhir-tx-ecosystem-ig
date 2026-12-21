@@ -9,5 +9,8 @@
   },{
     "name" : "property",
     "valueString" : "concept-class-id"
+  },{
+    "name" : "system-version",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
   }]
 }
