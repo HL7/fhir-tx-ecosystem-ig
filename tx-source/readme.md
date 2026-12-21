@@ -91,3 +91,70 @@ loinc-subset.txt in this folder
 The test set is prepared by hand by taking subsets
 from the first few lines of NDC
 
+## OMOP
+
+The OMOP tests run against a cut of an OMOP vocabulary release, not the whole of it. The cut
+isn't kept here: it is made from an Athena download, using the list of concepts in
+`omop-seeds.txt`.
+
+### omop-seeds.txt
+
+The file lists the concepts the cut is built from (the "seeds"):
+
+- one OMOP `concept_id` per line. Everything after a `#` is a comment, and blank lines are ignored
+- a duplicate `concept_id` is an error, and so is a line that isn't a number
+- the comment on each line says where the seed comes from and why it is there (`SOURCE | reason`),
+  and a verification tag (`[v20260227]`: checked against that release; `[proposed]`: not checked)
+- the seeds are grouped in blocks by source:
+  - MANDATORY: concepts the tests refer to. Don't remove a line from this block without changing
+    the tests that depend on it
+  - F2O: the HL7 Vulcan FHIR to OMOP IG's example ConceptMaps
+  - RWD: the Vulcan Real World Data IG
+  - IPS: the International Patient Summary
+  - CONFORMANCE: concepts for the proposed server conventions
+
+To add a concept to the cut, add a line, with a comment saying why it's there, then make the cut
+again (below), and update any test responses that change.
+
+### What goes in the cut
+
+The seeds alone are not enough for a working code system, so the cut is closed over them,
+repeating until nothing new is added:
+
+- the ancestors of every concept in the cut (`CONCEPT_ANCESTOR`), so that hierarchy and
+  subsumption work
+- the `Maps to` targets of the seeds, and the seeds' `Mapped from` sources. A source added this
+  way brings its own `Maps to` targets, but not its ancestors
+
+Then the cut adds:
+
+- the concepts behind every domain, vocabulary, concept class and relationship, and the language
+  concepts of the synonyms of the concepts included
+
+Some concepts are then dropped:
+
+- concepts reached only through `Mapped from` that are placeholders: an `invalid_reason` of `U`, or
+  a name that begins with "Retired" or contains "do not use"
+- SPL and NDC concepts, unless they are seeds
+- concepts the release doesn't have. A seed the release doesn't have stops the import
+
+Finally, the relationships between two concepts in the cut and the synonyms of the concepts in the
+cut are kept. With the 29-AUG-26 release, the 892 seeds give a cut of about 9,000 concepts.
+
+### Making the cut
+
+1. Download the vocabularies from [Athena](https://athena.ohdsi.org). The download must include
+   CVX, ICD10, ICD10PCS, PCORNet, EORTC QLQ and Specimen Type, besides the default vocabularies.
+   CPT4 concepts are only included if Athena's `cpt.sh` has been run on the download.
+2. Import it with FHIRsmith's `omop-v2` importer, with the seeds and the cut's version:
+
+```
+tx-import omop-v2 import -s /path/to/athena/vocabulary_download_v5 \
+  -d omop-20260829-test.db --seeds omop-seeds.txt -v 20260829-test
+```
+
+The version is a label for the cut: the release date with `-test` on the end. The tests name that
+version in every request (`version`, the coding's `version`, or `system-version`), so a server can
+hold the cut beside the full release without the two getting mixed up. In FHIRsmith, list the cut
+with `?` (`omop?:omop-20260829-test.db`): it is then used only by requests that name its version.
+When the cut moves to a new release, change the version in the tests' requests and responses too.

@@ -1,6 +1,8 @@
 # omop-seeds.txt
 # One concept_id per line, followed by "#" and a comment: SOURCE | reason.
-# Lines beginning with "#" are ignored by make-omop-subset.py.
+# Lines beginning with "#" are ignored. Two tools read this file and make the same cut from it:
+# make-omop-subset.py, and FHIRsmith's importer ("tx-import omop-v2 import --seeds omop-seeds.txt";
+# see readme.md, OMOP).
 # Sources: MANDATORY (referenced by existing or drafted tests), F2O (HL7 Vulcan FHIR to OMOP IG
 # example ConceptMaps), RWD (Vulcan Real World Data IG core resources), IPS (International Patient
 # Summary sections).
