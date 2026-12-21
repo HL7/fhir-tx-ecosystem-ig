@@ -1,0 +1,53 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "match",
+    "part" : [{
+      "name" : "concept",
+      "valueCoding" : {
+        "system" : "http://loinc.org",
+        "code" : "LP405117-5",
+        "display" : "Chest | X-ray | Radiology"
+      }
+    },
+    {
+      "$only$" : "version:4",
+      "name" : "equivalence",
+      "valueCode" : "equivalent"
+    },
+    {
+      "name" : "originMap",
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
+    },
+    {
+      "$only$" : "version:5",
+      "name" : "relationship",
+      "valueCode" : "equivalent"
+    },
+    {
+      "$only$" : "version:4",
+      "name" : "source",
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
+    },
+    {
+      "name" : "sourceConcept",
+      "valueCoding" : {
+        "system" : "https://fhir-terminology.ohdsi.org",
+        "version" : "20260829-test",
+        "code" : "37073203"
+      }
+    }]
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "used-conceptmap",
+    "valueUri" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
+  },
+  {
+    "name" : "used-system",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
+  }]
+}

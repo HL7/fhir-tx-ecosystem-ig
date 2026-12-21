@@ -17,7 +17,7 @@
     },
     {
       "name" : "originMap",
-      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/44819102"
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
     },
     {
       "$only$" : "version:5",
@@ -27,7 +27,7 @@
     {
       "$only$" : "version:4",
       "name" : "source",
-      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/44819102"
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/to-44819102|20260829-test"
     },
     {
       "name" : "sourceConcept",

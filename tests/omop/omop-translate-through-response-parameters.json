@@ -1,0 +1,53 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "match",
+    "part" : [{
+      "name" : "concept",
+      "valueCoding" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "312469006",
+        "display" : "Sodium measurement, blood"
+      }
+    },
+    {
+      "$only$" : "version:4",
+      "name" : "equivalence",
+      "valueCode" : "relatedto"
+    },
+    {
+      "name" : "originMap",
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/44819102-maps-to-44819097|20260829-test"
+    },
+    {
+      "$only$" : "version:5",
+      "name" : "relationship",
+      "valueCode" : "related-to"
+    },
+    {
+      "$only$" : "version:4",
+      "name" : "source",
+      "valueCanonical" : "https://fhir-terminology.ohdsi.org/ConceptMap/44819102-maps-to-44819097|20260829-test"
+    },
+    {
+      "name" : "sourceConcept",
+      "valueCoding" : {
+        "system" : "http://loinc.org",
+        "code" : "42570-2"
+      }
+    }]
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "used-conceptmap",
+    "valueUri" : "https://fhir-terminology.ohdsi.org/ConceptMap/44819102-maps-to-44819097|20260829-test"
+  },
+  {
+    "$optional$" : true,
+    "name" : "used-system",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
+  }]
+}

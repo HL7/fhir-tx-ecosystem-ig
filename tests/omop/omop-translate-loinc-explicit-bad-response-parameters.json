@@ -1,0 +1,15 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "message",
+    "valueString" : "No translations found"
+  },
+  {
+    "name" : "result",
+    "valueBoolean" : false
+  },
+  {
+    "name" : "used-system",
+    "valueUri" : "https://fhir-terminology.ohdsi.org|20260829-test"
+  }]
+}

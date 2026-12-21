@@ -12516,6 +12516,34 @@
         "operation" : "translate",
         "request" : "omop/omop-translate-loinc-implicit-bad-request-parameters.json",
         "response" : "omop/omop-translate-loinc-implicit-bad-response-parameters.json"
+      },
+      {
+        "name" : "translate-loinc-explicit",
+        "description" : "translating sucessfully from OMOP to LOINC with the concept map OMOP publishes for it, named by its URL",
+        "operation" : "translate",
+        "request" : "omop/omop-translate-loinc-explicit-request-parameters.json",
+        "response" : "omop/omop-translate-loinc-explicit-response-parameters.json"
+      },
+      {
+        "name" : "translate-loinc-explicit-bad",
+        "description" : "translating unsucessfully from OMOP to LOINC with the concept map OMOP publishes for it, named by its URL: the concept has no LOINC code",
+        "operation" : "translate",
+        "request" : "omop/omop-translate-loinc-explicit-bad-request-parameters.json",
+        "response" : "omop/omop-translate-loinc-explicit-bad-response-parameters.json"
+      },
+      {
+        "name" : "translate-maps-to",
+        "description" : "translating within OMOP, from a non-standard concept (a LOINC code) to the standard concept it Maps to, leaving it to the server to choose the concept map (OMOP's Maps to relationships)",
+        "operation" : "translate",
+        "request" : "omop/omop-translate-maps-to-request-parameters.json",
+        "response" : "omop/omop-translate-maps-to-response-parameters.json"
+      },
+      {
+        "name" : "translate-through",
+        "description" : "translating LOINC to SNOMED CT through OMOP: the LOINC code's OMOP concept Maps to a standard concept whose SNOMED CT code is the answer. The concept map is named, since neither code system names OMOP's version",
+        "operation" : "translate",
+        "request" : "omop/omop-translate-through-request-parameters.json",
+        "response" : "omop/omop-translate-through-response-parameters.json"
       }
     ]
   },{
