@@ -22,7 +22,7 @@
             "code" : "vs-invalid"
           }
         ],
-        "text" : "$external:1:[unclosed(regex$"
+        "text" : "$fragments:The regex '[unclosed(regex' is not valid$"
       }
     }
   ]

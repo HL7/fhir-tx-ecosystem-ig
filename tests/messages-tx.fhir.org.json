@@ -2800,16 +2800,16 @@
   "validation/include-unknown-twice-bad-response-parameters.json" : {
     "1" : "Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
     "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0",
-    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },
   "validation/missing-cs-cc-no-code-response-parameters.json" : {
-    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+    "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },
   "validation/missing-cs-code-no-url-response-outcome.json" : {
     "1" : "Unable to find code to validate (looked for coding | codeableConcept | code in parameters)"
   },
   "validation/missing-cs-coding-no-code-response-parameters.json" : {
-    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+    "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },
   "validation/missing-cs-nothing-response-outcome.json" : {
     "1" : "Unable to find code to validate (looked for coding | codeableConcept | code in parameters)"
@@ -2819,14 +2819,14 @@
   },
   "validation/missing-vs-cc-no-code-response-parameters.json" : {
     "2" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'",
-    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated",
-    "3" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated; No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'"
+    "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
+    "3" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'; No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/simple-all|5.0.0'"
   },
   "validation/missing-vs-code-no-system-response-outcome.json" : {
     "1" : "Unable to find code to validate (looked for coding | codeableConcept | code+system | code+inferSystem in parameters"
   },
   "validation/missing-vs-coding-no-code-response-parameters.json" : {
-    "1" : "Coding has no code for system http://hl7.org/fhir/test/CodeSystem/simple and cannot be validated"
+    "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },
   "validation/missing-vs-nothing-response-outcome.json" : {
     "1" : "Unable to find code to validate (looked for coding | codeableConcept | code+system | code+inferSystem in parameters"
@@ -2861,20 +2861,5 @@
   },
   "version/vs-expand-v-n-check-response-outcome.json" : {
     "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
-  },
-  "regex-bad/expand-regex-invalid-response.json" : {
-    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
-  },
-  "regex-bad/expand-regex-invalid-prop-response.json" : {
-    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
-  },
-  "regex-bad/expand-regex-invalid-status-response.json" : {
-    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
-  },
-  "regex-bad/validate-regex-invalid-response.json" : {
-    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
-  },
-  "regex-bad/validate-regex-invalid-prop-response.json" : {
-    "1" : "The regex '[unclosed(regex' is not valid: error parsing regexp: missing closing ]: `[unclosed(regex)$`"
   }
 }
