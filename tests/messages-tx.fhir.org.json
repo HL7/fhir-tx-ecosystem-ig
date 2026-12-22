@@ -2861,14 +2861,5 @@
   },
   "version/vs-expand-v-n-check-response-outcome.json" : {
     "1" : "The version '1.2.0' is not allowed for system 'http://hl7.org/fhir/test/CodeSystem/version': required to be '1.0.x' by a version-check parameter"
-  },
-  "omop/omop-validate-bad-version-code-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20260829 or 20260829-test"
-  },
-  "omop/omop-validate-bad-version-codeableconcept-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20260829 or 20260829-test"
-  },
-  "omop/omop-validate-bad-version-coding-response-parameters.json" : {
-    "1" : "A definition for CodeSystem 'https://fhir-terminology.ohdsi.org' version '20250101' could not be found, so the code cannot be validated. Valid versions: 20260829 or 20260829-test"
   }
 }
