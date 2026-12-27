@@ -33,7 +33,7 @@
     "id" : "$id$",
     "identifier" : "$uuid$",
     "timestamp" : "$instant$",
-    "total" : 1976,
+    "total" : 1977,
     "parameter" : [{
       "name" : "count",
       "valueInteger" : 3000
@@ -9680,6 +9680,11 @@
       "system" : "http://snomed.info/sct",
       "code" : "900000000000487009",
       "display" : "Moved elsewhere"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "code" : "900000000000490003",
+      "display" : "Description inactivation indicator attribute value reference set"
     },
     {
       "system" : "http://snomed.info/sct",

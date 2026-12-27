@@ -1,0 +1,33 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "url": "http://hl7.org/fhir/test/ValueSet/sct-ecl-memberOf-description-refset",
+        "version": "5.0.0",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-10-20",
+        "publisher": "FHIR Project",
+        "description": "Member-of on a reference set whose rows are about descriptions and that is not a language reference set (the description inactivation indicator reference set). As for a language reference set, there are no concept members to return - the concepts that own the descriptions are not its members - so the server reports that it cannot evaluate the expression rather than returning them, or an empty expansion.",
+        "compose": {
+          "include": [
+            {
+              "system": "http://snomed.info/sct",
+              "version": "http://snomed.info/xsct/31000003106/version/20250909",
+              "filter": [
+                {
+                  "property": "constraint",
+                  "op": "=",
+                  "value": "^ 900000000000490003 |Description inactivation indicator|"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

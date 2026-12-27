@@ -11506,6 +11506,14 @@
         "response" : "sct/ecl/expand-ecl-memberOf-descriptions-response.json"
       },
       {
+        "name" : "snomed-expand-ecl-memberOf-description-refset",
+        "description" : "^ on a reference set whose rows are about descriptions and that is not a language reference set (description inactivation indicator): as for a language reference set, it has no concept members. The server reports that the expression cannot be evaluated (UNSUPPORTED_ECL), rather than returning the concepts that own the descriptions, or an empty expansion.",
+        "operation" : "expand",
+        "http-code" : "4xx",
+        "request" : "sct/ecl/expand-ecl-memberOf-description-refset-request.json",
+        "response" : "sct/ecl/expand-ecl-memberOf-description-refset-response.json"
+      },
+      {
         "name" : "snomed-expand-ecl-memberOf-field-selection",
         "description" : "Reference set field selection ^ [referencedComponentId] on a language reference set: syntactically valid ECL 2.x whose result would be descriptions. Expected to be reported as not supported (UNSUPPORTED_ECL), not as a syntax error. Whether field selection on concept-valued fields (^ [targetComponentId] ...) is in scope is for the committee.",
         "operation" : "expand",
