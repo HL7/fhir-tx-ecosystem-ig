@@ -1,0 +1,147 @@
+ {
+  "$optional-properties$" : ["id", "date", "publisher", "compose"],
+  "resourceType" : "ValueSet",
+  "id" : "$id$",
+  "url" : "http://hl7.org/fhir/test/ValueSet/ucum-canonical-unit",
+  "status" : "active",
+  "expansion" : {
+    "$optional-properties$" : ["id","offset"],
+    "id" : "$id$",
+    "identifier" : "$uuid$",
+    "timestamp" : "$instant$",
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
+      "valueBoolean" : true
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed-reason",
+      "valueString" : "The code System 'http://unitsofmeasure.org' has a grammar and so has infinite members. This extension is based on http://hl7.org/fhir/ValueSet/ucum-common"
+    }],
+    "total" : 24,
+    
+    "parameter" : [{
+      "name" : "used-codesystem",
+      "valueUri" : "http://unitsofmeasure.org|2.2"
+    }],
+    "contains" : [{
+      "system" : "http://unitsofmeasure.org",
+      "code" : "/U",
+      "display" : "/U"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "24.h",
+      "display" : "24.h"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "Ms",
+      "display" : "Ms"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[S]",
+      "display" : "[S]"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "a",
+      "display" : "a"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "a_g",
+      "display" : "a_g"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "a_j",
+      "display" : "a_j"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "a_t",
+      "display" : "a_t"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "d",
+      "display" : "d"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "h",
+      "display" : "h"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "ks",
+      "display" : "ks"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "min",
+      "display" : "min"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mo",
+      "display" : "mo"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mo_g",
+      "display" : "mo_g"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mo_j",
+      "display" : "mo_j"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mo_s",
+      "display" : "mo_s"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "ms",
+      "display" : "ms"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "ns",
+      "display" : "ns"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "ps",
+      "display" : "ps"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "s",
+      "display" : "s"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "s/{control}",
+      "display" : "s/{control}"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "us",
+      "display" : "us"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "wk",
+      "display" : "wk"
+    },
+    {
+      "system" : "http://unitsofmeasure.org",
+      "code" : "{EIA'U}/U",
+      "display" : "{EIA'U}/U"
+    }]
+  }
+}

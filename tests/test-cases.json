@@ -12569,7 +12569,8 @@
     "name" : "UCUM",
     "mode" : "tx.fhir.org",
     "description" : "UCUM Test Cases",
-    "setup" : ["ucum/valueset-ucum-all.json", "ucum/valueset-ucum-canonical.json", "ucum/valueset-ucum-enumerated.json"],
+    "runner" : "7.0.6",
+    "setup" : ["ucum/valueset-ucum-all.json", "ucum/valueset-ucum-canonical.json", "ucum/valueset-ucum-canonical-unit.json", "ucum/valueset-ucum-enumerated.json"],
     "tests" : [
       {
         "name" : "lookup",
@@ -12587,11 +12588,13 @@
       },
       {
         "name" : "expand-ucum-all-4",
-        "description" : "Tests the $expand operation for all codes (this is a special case). The special value set changed between R4 and R5",
+        "description" : "Tests the $expand operation for all codes (this is a special case). The special value set changed between R4 and R5. R4's common units include codes that are not valid UCUM (a space in an annotation): the server may refuse to expand the value set (4xx), or expand it without them, saying so in an expansion-issue (200)",
         "operation" : "expand",
         "version" : "4.0",
+        "http-code" : "200|4xx",
         "request" : "ucum/expand-ucum-all-request.json",
-        "response" : "ucum/expand-ucum-all-4-response.json"
+        "response:200" : "ucum/expand-ucum-all-4-response.json",
+        "response:4xx" : "ucum/expand-ucum-all-4-response-outcome.json"
       },
       {
         "name" : "expand-ucum-all-5",
@@ -12629,6 +12632,42 @@
         "operation" : "validate-code",
         "request" : "ucum/validate-ucum-canonical-bad-request.json",
         "response" : "ucum/validate-ucum-canonical-bad-response.json"
+      },
+      {
+        "name" : "expand-ucum-canonical-unit",
+        "description" : "The value of a canonical filter is a unit, and the filter selects the codes that have the same canonical units as it: it need not be in canonical form itself. canonical = a (year) is the units of time, as canonical = s is (this is how the all-time-units value set in the FHIR specification is defined). This lists the common units (ucum-common) that are units of time; it expects R4's",
+        "operation" : "expand",
+        "version" : "4.0",
+        "request" : "ucum/expand-ucum-canonical-unit-request.json",
+        "response" : "ucum/expand-ucum-canonical-unit-response.json"
+      },
+      {
+        "name" : "validate-ucum-canonical-unit-good",
+        "description" : "canonical = a: a week (wk) is a unit of time, so it is in the value set",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-canonical-unit-good-request.json",
+        "response" : "ucum/validate-ucum-canonical-unit-good-response.json"
+      },
+      {
+        "name" : "validate-ucum-canonical-unit-self",
+        "description" : "canonical = a: the unit the filter names (a) is in the value set, though it is not its own canonical form",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-canonical-unit-self-request.json",
+        "response" : "ucum/validate-ucum-canonical-unit-self-response.json"
+      },
+      {
+        "name" : "validate-ucum-canonical-unit-canonical",
+        "description" : "canonical = a: the canonical unit of time (s) is in the value set",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-canonical-unit-canonical-request.json",
+        "response" : "ucum/validate-ucum-canonical-unit-canonical-response.json"
+      },
+      {
+        "name" : "validate-ucum-canonical-unit-bad",
+        "description" : "canonical = a: a metre (m) is not a unit of time, so it is not in the value set",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-canonical-unit-bad-request.json",
+        "response" : "ucum/validate-ucum-canonical-unit-bad-response.json"
       },
       {
         "name" : "validate-all-canonical-good",
@@ -12685,6 +12724,48 @@
         "operation" : "validate-code",
         "request" : "ucum/validate-ucum-all-annotated-bracket-request.json",
         "response" : "ucum/validate-ucum-all-annotated-bracket-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-space",
+        "description" : "An invalid UCUM code: {delivered dose} - an annotation is made of the characters 33 - 126 other than the curly braces, so it can't contain a space",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-space-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-space-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-space-in-term",
+        "description" : "An invalid UCUM code: mg/{delivered dose} - an annotation can't contain a space, wherever the annotation is",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-space-in-term-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-space-in-term-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-nested",
+        "description" : "An invalid UCUM code: {a{b}} - curly braces can't be nested, so an annotation can't contain a '{'",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-nested-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-nested-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-unclosed",
+        "description" : "An invalid UCUM code: m{a - an annotation that isn't closed",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-unclosed-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-unclosed-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-chars",
+        "description" : "A valid UCUM code: an annotation can contain any of the characters 33 - 126 other than the curly braces, including the ones that are operators and brackets outside an annotation",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-chars-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-chars-response.json"
+      },
+      {
+        "name" : "validate-ucum-all-annotation-underscore",
+        "description" : "A valid UCUM code: mg/{delivered_dose} - what to write instead of a space in an annotation",
+        "operation" : "validate-code",
+        "request" : "ucum/validate-ucum-all-annotation-underscore-request.json",
+        "response" : "ucum/validate-ucum-all-annotation-underscore-response.json"
       },
       {
         "name" : "ucum-subsumes-equivalent",
