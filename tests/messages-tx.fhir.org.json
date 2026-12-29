@@ -2470,6 +2470,9 @@
     "10" : "The value set includes the code '{clock time}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
     "11" : "The value set includes the code '{P2Y12 Reaction Units}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion"
   },
+  "ucum/expand-ucum-all-4-response-outcome.json" : {
+    "1" : "The value set includes the code '%{Negative Control}', which is not in the code system 'http://unitsofmeasure.org|2.2', so the value set can't be expanded"
+  },
   "ucum/validate-ucum-canonical-unit-bad-response.json" : {
     "1" : "The provided code 'http://unitsofmeasure.org#m' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-canonical-unit'",
     "2" : "Code m has canonical form m, not s as required; The provided code 'http://unitsofmeasure.org#m' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-canonical-unit'"

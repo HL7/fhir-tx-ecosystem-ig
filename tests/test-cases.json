@@ -12569,6 +12569,7 @@
     "name" : "UCUM",
     "mode" : "tx.fhir.org",
     "description" : "UCUM Test Cases",
+    "runner" : "7.0.6",
     "setup" : ["ucum/valueset-ucum-all.json", "ucum/valueset-ucum-canonical.json", "ucum/valueset-ucum-canonical-unit.json", "ucum/valueset-ucum-enumerated.json"],
     "tests" : [
       {
@@ -12587,11 +12588,13 @@
       },
       {
         "name" : "expand-ucum-all-4",
-        "description" : "Tests the $expand operation for all codes (this is a special case). The special value set changed between R4 and R5",
+        "description" : "Tests the $expand operation for all codes (this is a special case). The special value set changed between R4 and R5. R4's common units include codes that are not valid UCUM (a space in an annotation): the server may refuse to expand the value set (4xx), or expand it without them, saying so in an expansion-issue (200)",
         "operation" : "expand",
         "version" : "4.0",
+        "http-code" : "200|4xx",
         "request" : "ucum/expand-ucum-all-request.json",
-        "response" : "ucum/expand-ucum-all-4-response.json"
+        "response:200" : "ucum/expand-ucum-all-4-response.json",
+        "response:4xx" : "ucum/expand-ucum-all-4-response-outcome.json"
       },
       {
         "name" : "expand-ucum-all-5",
