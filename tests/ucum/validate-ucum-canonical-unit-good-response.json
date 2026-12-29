@@ -1,0 +1,24 @@
+{
+  "resourceType" : "Parameters",
+  "parameter" : [{
+      "name" : "code",
+      "valueCode" : "wk"
+    },
+    {
+      "name" : "display",
+      "valueString" : "wk"
+    },
+    {
+      "name" : "result",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "system",
+      "valueUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "name" : "version",
+      "valueString" : "2.2",
+      "$optional$" : "warning:version"
+    }]
+}

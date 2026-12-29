@@ -2,7 +2,7 @@
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "code",
-    "valueCode" : "mg/dL{milligram per deciliter}"
+    "valueCode" : "mg/dL{milligram-per-deciliter}"
   },
   {
     "name" : "designation",
@@ -43,12 +43,12 @@
     },
     {
       "name" : "value",
-      "valueString" : "mg/dL{milligram per deciliter}"
+      "valueString" : "mg/dL{milligram-per-deciliter}"
     }]
   },
   {
     "name" : "display",
-    "valueString" : "mg/dL{milligram per deciliter}"
+    "valueString" : "mg/dL{milligram-per-deciliter}"
   },
   {
     "name" : "name",

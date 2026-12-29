@@ -2437,6 +2437,43 @@
     "2" : "Unknown code 'mg//dL' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
     "3" : "The provided code 'http://unitsofmeasure.org#mg//dL' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'mg//dL' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
   },
+  "ucum/validate-ucum-all-annotation-space-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#{delivered dose}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code '{delivered dose}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#{delivered dose}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code '{delivered dose}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-annotation-space-in-term-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#mg/{delivered dose}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'mg/{delivered dose}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#mg/{delivered dose}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'mg/{delivered dose}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-annotation-nested-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#{a{b}}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code '{a{b}}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#{a{b}}' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code '{a{b}}' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/validate-ucum-all-annotation-unclosed-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#m{a' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
+    "2" : "Unknown code 'm{a' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",
+    "3" : "The provided code 'http://unitsofmeasure.org#m{a' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'; Unknown code 'm{a' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'"
+  },
+  "ucum/expand-ucum-all-4-response.json" : {
+    "1" : "The value set includes the code '%{Negative Control}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "2" : "The value set includes the code '{# of calculi}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "3" : "The value set includes the code '{# of donor informative markers}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "4" : "The value set includes the code '{# of fetuses}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "5" : "The value set includes the code '{# of informative markers}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "6" : "The value set includes the code '{2 or 3 times}/d', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "7" : "The value set includes the code '{3 times}/d', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "8" : "The value set includes the code '{4 times}/d', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "9" : "The value set includes the code '{5 times}/d', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "10" : "The value set includes the code '{clock time}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion",
+    "11" : "The value set includes the code '{P2Y12 Reaction Units}', which is not in the code system 'http://unitsofmeasure.org|2.2', so it is not in the expansion"
+  },
+  "ucum/validate-ucum-canonical-unit-bad-response.json" : {
+    "1" : "The provided code 'http://unitsofmeasure.org#m' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-canonical-unit'",
+    "2" : "Code m has canonical form m, not s as required; The provided code 'http://unitsofmeasure.org#m' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-canonical-unit'"
+  },
   "ucum/validate-ucum-all-stray-close-response.json" : {
     "1" : "The provided code 'http://unitsofmeasure.org#m)' is not in the value set 'http://hl7.org/fhir/test/ValueSet/ucum-all'",
     "2" : "Unknown code 'm)' in the CodeSystem 'http://unitsofmeasure.org' version '2.2'",

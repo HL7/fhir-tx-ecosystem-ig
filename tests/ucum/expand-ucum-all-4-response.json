@@ -2,6 +2,186 @@
   "$optional-properties$" : ["id", "date", "publisher", "compose"],
   "resourceType" : "ValueSet",
   "id" : "$id$",
+  "contained" : [{
+    "resourceType" : "OperationOutcome",
+    "id" : "oo1",
+    "issue" : [{
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:1:%{Negative Control}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:2:{# of calculi}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:3:{# of donor informative markers}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:4:{# of fetuses}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:5:{# of informative markers}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:6:{2 or 3 times}/d$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:7:{3 times}/d$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:8:{4 times}/d$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:9:{5 times}/d$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:10:{clock time}$"
+      }
+    },
+    {
+      "extension" : [{
+        "$optional$" : "!tx.fhir.org",
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+        "valueString" : "VALUESET_EXPANSION_INCLUDE_UNKNOWN_CODE"
+      }],
+      "severity" : "warning",
+      "code" : "code-invalid",
+      "details" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+          "code" : "invalid-code"
+        }],
+        "text" : "$external:11:{P2Y12 Reaction Units}$"
+      }
+    }]
+  }],
   "url" : "http://hl7.org/fhir/test/ValueSet/ucum-all",
   "status" : "active",
   "expansion" : {
@@ -10,6 +190,12 @@
     "identifier" : "$uuid$",
     "timestamp" : "$instant$",
     "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/expansion-issue",
+      "valueReference" : {
+        "reference" : "#oo1"
+      }
+    },
+    {
       "url" : "http://hl7.org/fhir/StructureDefinition/valueset-unclosed",
       "valueBoolean" : true
     },
@@ -155,11 +341,6 @@
       "system" : "http://unitsofmeasure.org",
       "code" : "%{Live}",
       "display" : "percent Live"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%{Negative Control}",
-      "display" : "percent Negative Control"
     },
     {
       "system" : "http://unitsofmeasure.org",
@@ -5698,26 +5879,6 @@
     },
     {
       "system" : "http://unitsofmeasure.org",
-      "code" : "{# of calculi}",
-      "display" : "# of calculi"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{# of donor informative markers}",
-      "display" : "# of donor informative markers"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{# of fetuses}",
-      "display" : "# of fetuses"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{# of informative markers}",
-      "display" : "# of informative markers"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
       "code" : "{#}",
       "display" : "#"
     },
@@ -5750,26 +5911,6 @@
       "system" : "http://unitsofmeasure.org",
       "code" : "{#}/uL",
       "display" : "number per microliter"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{2 or 3 times}/d",
-      "display" : "2 or 3 times / day"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{3 times}/d",
-      "display" : "3 times / day"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{4 times}/d",
-      "display" : "4 times / day"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{5 times}/d",
-      "display" : "5 times / day"
     },
     {
       "system" : "http://unitsofmeasure.org",
@@ -6393,11 +6534,6 @@
     },
     {
       "system" : "http://unitsofmeasure.org",
-      "code" : "{P2Y12 Reaction Units}",
-      "display" : "P2Y12 Reaction Units"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
       "code" : "{PackYears}",
       "display" : "PackYears"
     },
@@ -6635,11 +6771,6 @@
       "system" : "http://unitsofmeasure.org",
       "code" : "{cfu}/mL",
       "display" : "cfu / milliliter"
-    },
-    {
-      "system" : "http://unitsofmeasure.org",
-      "code" : "{clock time}",
-      "display" : "clock time"
     },
     {
       "system" : "http://unitsofmeasure.org",

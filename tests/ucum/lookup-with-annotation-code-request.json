@@ -7,7 +7,7 @@
         },
         {
             "name": "code",
-            "valueCode": "mg/dL{milligram per deciliter}"
+            "valueCode": "mg/dL{milligram-per-deciliter}"
         }
   ]
 }
