@@ -2839,7 +2839,90 @@
   "validation/include-unknown-twice-bad-response-parameters.json" : {
     "1" : "Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
     "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0",
-    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '9.9.9' could not be found, so the code cannot be validated. Valid versions: 0.1.0; The provided code 'http://hl7.org/fhir/test/CodeSystem/simple#code99' is not in the value set 'http://hl7.org/fhir/test/ValueSet/include-unknown-twice|5.0.0'; Unknown code 'code99' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'",
+    "4" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/simple#code99' is not in the value set 'http://hl7.org/fhir/test/ValueSet/include-unknown-twice|5.0.0'"
+  },
+  "validation/enumerated-not-available-not-listed-response-parameters.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/not-available' could not be found, so the code cannot be validated",
+    "2" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/not-available' could not be found, so the code cannot be validated; The provided code 'http://hl7.org/fhir/test/CodeSystem/not-available#code99' is not in the value set 'http://hl7.org/fhir/test/ValueSet/enumerated-not-available|5.0.0'",
+    "3" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/not-available#code99' is not in the value set 'http://hl7.org/fhir/test/ValueSet/enumerated-not-available|5.0.0'"
+  },
+  "validation/enumerated-not-available-case-response-parameters.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/not-available' could not be found, so it is not known whether the code 'CODE1' is the code 'code1' that the value set 'http://hl7.org/fhir/test/ValueSet/enumerated-not-available|5.0.0' lists"
+  },
+  "validation/enumerated-not-available-listed-response-parameters.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/not-available' could not be found, so the code cannot be validated"
+  },
+  "membership/fragment-list-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-fragment#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-fragment-list|1.0.0'"
+  },
+  "membership/fragment-list-unknown-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-fragment#z' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-fragment-list|1.0.0'",
+    "2" : "Unknown Code 'z' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/membership-fragment' version '1.0.0' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment"
+  },
+  "membership/fragment-exclude-named-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-fragment#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-fragment-exclude|1.0.0'"
+  },
+  "membership/fragment-filter-not-known-response.json" : {
+    "1" : "The code 'b' is not selected by the filter 'concept is-a a' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/membership-fragment' - note that the code system is labeled as a fragment, so the filter may select the code in the complete code system"
+  },
+  "membership/listed-excluded-coding-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-listed-excluded|1.0.0'"
+  },
+  "membership/listed-excluded-codeableconcept-response.json" : {
+    "1" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/membership-listed-excluded|1.0.0'",
+    "2" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-listed-excluded|1.0.0'"
+  },
+  "membership/listed-intersect-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-listed-intersect|1.0.0'"
+  },
+  "membership/property-eq-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-properties#t' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-property-eq-out|1.0.0'"
+  },
+  "membership/property-in-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-properties#t' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-property-in-out|1.0.0'"
+  },
+  "membership/property-not-in-second-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-properties#s' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-property-not-in-second|1.0.0'"
+  },
+  "membership/property-regex-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-properties#t' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-property-regex-out|1.0.0'"
+  },
+  "membership/property-exclude-second-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-properties#s' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-property-exclude|1.0.0'"
+  },
+  "membership/code-eq-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#a' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-code-eq|1.0.0'"
+  },
+  "membership/code-eq-child-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-code-eq|1.0.0'"
+  },
+  "membership/code-eq-exclude-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-code-eq-exclude|1.0.0'"
+  },
+  "membership/concept-eq-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#a' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-concept-eq|1.0.0'"
+  },
+  "membership/concept-eq-child-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b1' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-concept-eq|1.0.0'"
+  },
+  "membership/concept-eq-exclude-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-concept-eq-exclude|1.0.0'"
+  },
+  "membership/generalizes-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-simple#a' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-generalizes|1.0.0'"
+  },
+  "membership/hierarchy-isa-other-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-hierarchy#other' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-hierarchy-isa|1.0.0'"
+  },
+  "membership/hierarchy-descendent-root-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-hierarchy#root' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-hierarchy-descendent|1.0.0'"
+  },
+  "membership/stored-old-version-out-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/membership-versions#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/membership-stored-old-version|1.0.0'"
+  },
+  "membership/no-display-at-all-response.json" : {
+    "1" : "Wrong Display Name 'Name' for http://hl7.org/fhir/test/CodeSystem/membership-no-display#a. There is no known display for this code, and it has no designations"
   },
   "validation/missing-cs-cc-no-code-response-parameters.json" : {
     "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"

@@ -1,0 +1,125 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-hierarchy",
+        "code": "nested"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-hierarchy-isa",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-hierarchy-isa",
+        "version": "1.0.0",
+        "name": "MembershipHierarchyIsa",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-hierarchy",
+              "filter": [
+                {
+                  "property": "concept",
+                  "op": "is-a",
+                  "value": "root"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-hierarchy",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-hierarchy",
+        "version": "1.0.0",
+        "name": "MembershipHierarchy",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "property": [
+          {
+            "code": "child",
+            "uri": "http://hl7.org/fhir/concept-properties#child",
+            "type": "code"
+          },
+          {
+            "code": "parent",
+            "uri": "http://hl7.org/fhir/concept-properties#parent",
+            "type": "code"
+          }
+        ],
+        "concept": [
+          {
+            "code": "root",
+            "display": "Root",
+            "property": [
+              {
+                "code": "child",
+                "valueCode": "by-child"
+              }
+            ],
+            "concept": [
+              {
+                "code": "nested",
+                "display": "Nested"
+              }
+            ]
+          },
+          {
+            "code": "by-child",
+            "display": "By child property",
+            "property": [
+              {
+                "code": "child",
+                "valueCode": "by-child-child"
+              }
+            ]
+          },
+          {
+            "code": "by-child-child",
+            "display": "Child of the child"
+          },
+          {
+            "code": "by-parent",
+            "display": "By parent property",
+            "property": [
+              {
+                "code": "parent",
+                "valueCode": "root"
+              }
+            ]
+          },
+          {
+            "code": "by-parent-child",
+            "display": "Child of that one",
+            "property": [
+              {
+                "code": "parent",
+                "valueCode": "by-parent"
+              }
+            ]
+          },
+          {
+            "code": "other",
+            "display": "Other"
+          }
+        ]
+      }
+    }
+  ]
+}

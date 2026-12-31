@@ -1,0 +1,76 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-fragment",
+        "code": "a"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-fragment-exclude",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-fragment-exclude",
+        "version": "1.0.0",
+        "name": "MembershipFragmentExclude",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-fragment"
+            }
+          ],
+          "exclude": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-fragment",
+              "concept": [
+                {
+                  "code": "b"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-fragment",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-fragment",
+        "version": "1.0.0",
+        "name": "MembershipFragment",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "fragment",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A",
+            "concept": [
+              {
+                "code": "a1",
+                "display": "A1"
+              }
+            ]
+          },
+          {
+            "code": "b",
+            "display": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

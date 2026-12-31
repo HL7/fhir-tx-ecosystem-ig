@@ -1,0 +1,77 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+        "code": "b1"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-concept-eq",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-concept-eq",
+        "version": "1.0.0",
+        "name": "MembershipConceptEq",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+              "filter": [
+                {
+                  "property": "concept",
+                  "op": "=",
+                  "value": "b"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-simple",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+        "version": "1.0.0",
+        "name": "MembershipSimple",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A"
+          },
+          {
+            "code": "b",
+            "display": "B",
+            "concept": [
+              {
+                "code": "b1",
+                "display": "B1"
+              }
+            ]
+          },
+          {
+            "code": "d",
+            "display": "D"
+          }
+        ]
+      }
+    }
+  ]
+}

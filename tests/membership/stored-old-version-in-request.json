@@ -1,0 +1,95 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-versions",
+        "code": "a"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-stored-old-version",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-stored-old-version",
+        "version": "1.0.0",
+        "name": "MembershipStoredOldVersion",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "expansion": {
+          "identifier": "urn:uuid:7c2b9d7e-4a57-4b0e-9c59-0f7c1d1e6a11",
+          "timestamp": "2026-12-01T00:00:00Z",
+          "total": 1,
+          "parameter": [
+            {
+              "name": "used-codesystem",
+              "valueUri": "http://hl7.org/fhir/test/CodeSystem/membership-versions|1.0.0"
+            }
+          ],
+          "contains": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-versions",
+              "version": "1.0.0",
+              "code": "a",
+              "display": "A"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-versions",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-versions",
+        "version": "1.0.0",
+        "name": "MembershipVersions",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A"
+          },
+          {
+            "code": "b",
+            "display": "B"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-versions",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-versions",
+        "version": "2.0.0",
+        "name": "MembershipVersions",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "b",
+            "display": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

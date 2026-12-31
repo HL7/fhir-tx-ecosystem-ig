@@ -15,6 +15,29 @@
               {
                 "$optional$": "!tx.fhir.org",
                 "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                "valueString": "None_of_the_provided_codes_are_in_the_value_set_one"
+              }
+            ],
+            "severity": "error",
+            "code": "code-invalid",
+            "details": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+                  "code": "not-in-vs"
+                }
+              ],
+              "text": "$external:4:http://hl7.org/fhir/test/CodeSystem/simple#code99|http://hl7.org/fhir/test/ValueSet/include-unknown-twice|5.0.0$"
+            },
+            "expression": [
+              "Coding.code"
+            ]
+          },
+          {
+            "extension": [
+              {
+                "$optional$": "!tx.fhir.org",
+                "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
                 "valueString": "Unknown_Code_in_Version"
               }
             ],
@@ -61,7 +84,7 @@
     },
     {
       "name": "message",
-      "valueString": "$external:3:http://hl7.org/fhir/test/CodeSystem/simple|9.9.9|0.1.0|code99|http://hl7.org/fhir/test/CodeSystem/simple|0.1.0$"
+      "valueString": "$external:3:http://hl7.org/fhir/test/CodeSystem/simple|9.9.9|0.1.0|http://hl7.org/fhir/test/CodeSystem/simple#code99|http://hl7.org/fhir/test/ValueSet/include-unknown-twice|5.0.0|code99$"
     },
     {
       "name": "result",
@@ -72,7 +95,7 @@
       "valueUri": "http://hl7.org/fhir/test/CodeSystem/simple"
     },
     {
-      "name": "x-caused-by-unknown-system",
+      "name": "x-unknown-system",
       "valueCanonical": "http://hl7.org/fhir/test/CodeSystem/simple|9.9.9"
     }
   ]

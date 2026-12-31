@@ -1,0 +1,27 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "code",
+      "valueCode": "a"
+    },
+    {
+      "$optional$": true,
+      "name": "display",
+      "valueString": "A"
+    },
+    {
+      "name": "result",
+      "valueBoolean": true
+    },
+    {
+      "name": "system",
+      "valueUri": "http://hl7.org/fhir/test/CodeSystem/membership-versions"
+    },
+    {
+      "name": "version",
+      "valueString": "1.0.0",
+      "$optional$": true
+    }
+  ]
+}

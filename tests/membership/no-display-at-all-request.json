@@ -1,0 +1,60 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-no-display",
+        "code": "a",
+        "display": "Name"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-no-display",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-no-display",
+        "version": "1.0.0",
+        "name": "MembershipNoDisplay",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-no-display"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-no-display",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-no-display",
+        "version": "1.0.0",
+        "name": "MembershipNoDisplay",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a"
+          },
+          {
+            "code": "b",
+            "display": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

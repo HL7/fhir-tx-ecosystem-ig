@@ -1,0 +1,107 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+        "code": "a"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-listed-intersect",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-listed-intersect",
+        "version": "1.0.0",
+        "name": "MembershipListedIntersect",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+              "concept": [
+                {
+                  "code": "a"
+                },
+                {
+                  "code": "b"
+                }
+              ],
+              "valueSet": [
+                "http://hl7.org/fhir/test/ValueSet/membership-only-a"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-simple",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+        "version": "1.0.0",
+        "name": "MembershipSimple",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A"
+          },
+          {
+            "code": "b",
+            "display": "B",
+            "concept": [
+              {
+                "code": "b1",
+                "display": "B1"
+              }
+            ]
+          },
+          {
+            "code": "d",
+            "display": "D"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-only-a",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-only-a",
+        "version": "1.0.0",
+        "name": "MembershipOnlyA",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-simple",
+              "concept": [
+                {
+                  "code": "a"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

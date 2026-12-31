@@ -2404,7 +2404,7 @@
         "validation/valueset-unknown-systems.json",
         "validation/valueset-unknown-version-child.json", "validation/valueset-other-system-child.json",
         "validation/valueset-group-unknown-first.json", "validation/valueset-group-unknown-last.json",
-        "validation/valueset-include-unknown-first.json", "validation/valueset-include-unknown-last.json", "validation/valueset-include-unknown-twice.json"
+        "validation/valueset-include-unknown-first.json", "validation/valueset-include-unknown-last.json", "validation/valueset-include-unknown-twice.json", "validation/valueset-enumerated-not-available.json"
       ],
     "tests" : [
       {
@@ -2692,10 +2692,31 @@
       },
       {
         "name" : "validation-include-unknown-twice-bad",
-        "description" : "As validation-include-unknown-first-bad, with two includes of the version no server has, each listing codes: whether the code is in either can't be said, and that is reported once, not once for each include",
+        "description" : "As validation-include-unknown-first-bad, with two includes of the version no server has, each listing codes, and not this one: the code is in neither list, whatever that version has (see validation-enumerated-not-available-not-listed), and not in the third include, so it is not in the value set. The unknown version is still reported, once, and not once for each include, but it is not the cause (x-unknown-system)",
         "operation" : "validate-code",
         "request" : "validation/include-unknown-twice-bad-request-parameters.json",
         "response" : "validation/include-unknown-twice-bad-response-parameters.json"
+      },
+      {
+        "name" : "validation-enumerated-not-available-not-listed",
+        "description" : "$validate-code of a code (code99) against a value set that only lists codes (code1, code2) of a code system the server does not have. The code is not in the list, whatever the code system would say: the result is false because it is not in the value set (not-in-vs), and not because the code system is unknown (x-unknown-system, not x-caused-by-unknown-system)",
+        "operation" : "validate-code",
+        "request" : "validation/enumerated-not-available-not-listed-request-parameters.json",
+        "response" : "validation/enumerated-not-available-not-listed-response-parameters.json"
+      },
+      {
+        "name" : "validation-enumerated-not-available-case",
+        "description" : "As validation-enumerated-not-available-not-listed, with CODE1: the value set lists code1, and without the code system it is not known whether its codes are case sensitive, so whether the code is in the value set can't be said. The result is false, caused by the unknown code system, and the message says why (it differs from validation-enumerated-not-available-listed)",
+        "operation" : "validate-code",
+        "request" : "validation/enumerated-not-available-case-request-parameters.json",
+        "response" : "validation/enumerated-not-available-case-response-parameters.json"
+      },
+      {
+        "name" : "validation-enumerated-not-available-listed",
+        "description" : "As validation-enumerated-not-available-not-listed, with code1, which the value set lists: it is in the list, but whether it is a code of the code system can't be said. The result is false, caused by the unknown code system",
+        "operation" : "validate-code",
+        "request" : "validation/enumerated-not-available-listed-request-parameters.json",
+        "response" : "validation/enumerated-not-available-listed-response-parameters.json"
       },
       {
         "name" : "validation-simple-coding-bad-system2",
@@ -5210,6 +5231,362 @@
         "operation" : "validate-code",
         "request" : "overload/validate-good-exclude-versioned-code1-request.json",
         "response" : "overload/validate-good-exclude-versioned-code1-response.json"
+      }
+    ]
+  },{
+    "name": "membership",
+    "mode": "general",
+    "description": "Whether a code is in a value set, for value sets and code systems that the request carries: a code system that is only a fragment (a list or a named exclude decides; a filter can't); a listed code that the value set takes away again; a property with more than one value; filters that name a code (code = X, concept = X, generalizes); a hierarchy stated by the child property, the parent property and by nesting; a stored expansion from an older version of the code system; and a display for a code that has none",
+    "tests": [
+      {
+        "name": "membership-fragment-list-in",
+        "description": "A value set that lists a code of a code system that is only a fragment, and that code: in the value set",
+        "operation": "validate-code",
+        "request": "membership/fragment-list-in-request.json",
+        "response": "membership/fragment-list-in-response.json"
+      },
+      {
+        "name": "membership-fragment-list-out",
+        "description": "The value set lists a, and the code is b, which the fragment has: it is not in the list, so it is not in the value set, whatever the rest of the code system has",
+        "operation": "validate-code",
+        "request": "membership/fragment-list-out-request.json",
+        "response": "membership/fragment-list-out-response.json"
+      },
+      {
+        "name": "membership-fragment-list-unknown",
+        "description": "The value set lists a, and the code is one the fragment doesn't have: it is not in the list, so it is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/fragment-list-unknown-request.json",
+        "response": "membership/fragment-list-unknown-response.json"
+      },
+      {
+        "name": "membership-fragment-exclude-named",
+        "description": "The value set includes all of the fragment and excludes b by name: b is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/fragment-exclude-named-request.json",
+        "response": "membership/fragment-exclude-named-response.json"
+      },
+      {
+        "name": "membership-fragment-exclude-other",
+        "description": "As fragment-exclude-named, with a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/fragment-exclude-other-request.json",
+        "response": "membership/fragment-exclude-other-response.json"
+      },
+      {
+        "name": "membership-fragment-filter-in",
+        "description": "A filter on a fragment (is-a a), and a code that the fragment says is below a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/fragment-filter-in-request.json",
+        "response": "membership/fragment-filter-in-response.json"
+      },
+      {
+        "name": "membership-fragment-filter-not-known",
+        "description": "A filter on a fragment (is-a a), and a code that the fragment has, but not below a: the rest of the code system might put it there, so it can't be said that it is not in the value set. The result is true, with a warning",
+        "operation": "validate-code",
+        "request": "membership/fragment-filter-not-known-request.json",
+        "response": "membership/fragment-filter-not-known-response.json"
+      },
+      {
+        "name": "membership-listed-excluded-coding",
+        "description": "A value set that lists a and b, and excludes everything that is-a b: b is not in the value set (Coding)",
+        "operation": "validate-code",
+        "request": "membership/listed-excluded-coding-request.json",
+        "response": "membership/listed-excluded-coding-response.json"
+      },
+      {
+        "name": "membership-listed-excluded-codeableconcept",
+        "description": "As listed-excluded-coding, with a CodeableConcept",
+        "operation": "validate-code",
+        "request": "membership/listed-excluded-codeableconcept-request.json",
+        "response": "membership/listed-excluded-codeableconcept-response.json"
+      },
+      {
+        "name": "membership-listed-excluded-other",
+        "description": "As listed-excluded-coding, with a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/listed-excluded-other-request.json",
+        "response": "membership/listed-excluded-other-response.json"
+      },
+      {
+        "name": "membership-listed-intersect-out",
+        "description": "An include that lists a and b, and has a value set that only has a: the include is the intersection, so b is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/listed-intersect-out-request.json",
+        "response": "membership/listed-intersect-out-response.json"
+      },
+      {
+        "name": "membership-listed-intersect-in",
+        "description": "As listed-intersect-out, with a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/listed-intersect-in-request.json",
+        "response": "membership/listed-intersect-in-response.json"
+      },
+      {
+        "name": "membership-property-eq-second",
+        "description": "A filter on a property (p = two), and a code that has two values for p, the second of them two: in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-eq-second-request.json",
+        "response": "membership/property-eq-second-response.json"
+      },
+      {
+        "name": "membership-property-eq-first",
+        "description": "As property-eq-second, for the first value (p = one)",
+        "operation": "validate-code",
+        "request": "membership/property-eq-first-request.json",
+        "response": "membership/property-eq-first-response.json"
+      },
+      {
+        "name": "membership-property-eq-out",
+        "description": "p = two, and a code whose only value for p is one: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-eq-out-request.json",
+        "response": "membership/property-eq-out-response.json"
+      },
+      {
+        "name": "membership-property-in-second",
+        "description": "p in two,three, and a code whose second value for p is two: in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-in-second-request.json",
+        "response": "membership/property-in-second-response.json"
+      },
+      {
+        "name": "membership-property-in-out",
+        "description": "p in two,three, and a code whose only value for p is one: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-in-out-request.json",
+        "response": "membership/property-in-out-response.json"
+      },
+      {
+        "name": "membership-property-not-in-second",
+        "description": "p not-in two,three, and a code that has the value two for p (its second): not in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-not-in-second-request.json",
+        "response": "membership/property-not-in-second-response.json"
+      },
+      {
+        "name": "membership-property-not-in-in",
+        "description": "p not-in two,three, and a code whose only value for p is one: in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-not-in-in-request.json",
+        "response": "membership/property-not-in-in-response.json"
+      },
+      {
+        "name": "membership-property-regex-second",
+        "description": "p regex tw.*, and a code whose second value for p is two: in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-regex-second-request.json",
+        "response": "membership/property-regex-second-response.json"
+      },
+      {
+        "name": "membership-property-regex-out",
+        "description": "p regex tw.*, and a code whose only value for p is one: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-regex-out-request.json",
+        "response": "membership/property-regex-out-response.json"
+      },
+      {
+        "name": "membership-property-exclude-second",
+        "description": "All of the code system, without the codes with p = two: a code whose second value for p is two is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-exclude-second-request.json",
+        "response": "membership/property-exclude-second-response.json"
+      },
+      {
+        "name": "membership-property-exclude-other",
+        "description": "As property-exclude-second, with a code whose only value for p is one: in the value set",
+        "operation": "validate-code",
+        "request": "membership/property-exclude-other-request.json",
+        "response": "membership/property-exclude-other-response.json"
+      },
+      {
+        "name": "membership-code-eq-in",
+        "description": "A filter code = b selects the code b: b is in the value set",
+        "operation": "validate-code",
+        "request": "membership/code-eq-in-request.json",
+        "response": "membership/code-eq-in-response.json"
+      },
+      {
+        "name": "membership-code-eq-out",
+        "description": "A filter code = b, and the code a: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/code-eq-out-request.json",
+        "response": "membership/code-eq-out-response.json"
+      },
+      {
+        "name": "membership-code-eq-child",
+        "description": "A filter code = b, and b1, which is below b: = is not is-a, so it is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/code-eq-child-request.json",
+        "response": "membership/code-eq-child-response.json"
+      },
+      {
+        "name": "membership-code-eq-exclude-out",
+        "description": "All of the code system, without code = b: b is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/code-eq-exclude-out-request.json",
+        "response": "membership/code-eq-exclude-out-response.json"
+      },
+      {
+        "name": "membership-code-eq-exclude-in",
+        "description": "As code-eq-exclude-out, with a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/code-eq-exclude-in-request.json",
+        "response": "membership/code-eq-exclude-in-response.json"
+      },
+      {
+        "name": "membership-concept-eq-in",
+        "description": "A filter concept = b selects the code b: b is in the value set",
+        "operation": "validate-code",
+        "request": "membership/concept-eq-in-request.json",
+        "response": "membership/concept-eq-in-response.json"
+      },
+      {
+        "name": "membership-concept-eq-out",
+        "description": "A filter concept = b, and the code a: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/concept-eq-out-request.json",
+        "response": "membership/concept-eq-out-response.json"
+      },
+      {
+        "name": "membership-concept-eq-child",
+        "description": "A filter concept = b, and b1, which is below b: = is not is-a, so it is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/concept-eq-child-request.json",
+        "response": "membership/concept-eq-child-response.json"
+      },
+      {
+        "name": "membership-concept-eq-exclude-out",
+        "description": "All of the code system, without concept = b: b is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/concept-eq-exclude-out-request.json",
+        "response": "membership/concept-eq-exclude-out-response.json"
+      },
+      {
+        "name": "membership-concept-eq-exclude-in",
+        "description": "As concept-eq-exclude-out, with a: in the value set",
+        "operation": "validate-code",
+        "request": "membership/concept-eq-exclude-in-request.json",
+        "response": "membership/concept-eq-exclude-in-response.json"
+      },
+      {
+        "name": "membership-generalizes-self",
+        "description": "concept generalizes b1 selects b1 and the codes above it: b1 is in the value set",
+        "operation": "validate-code",
+        "request": "membership/generalizes-self-request.json",
+        "response": "membership/generalizes-self-response.json"
+      },
+      {
+        "name": "membership-generalizes-parent",
+        "description": "As generalizes-self, with b, which is above b1: in the value set",
+        "operation": "validate-code",
+        "request": "membership/generalizes-parent-request.json",
+        "response": "membership/generalizes-parent-response.json"
+      },
+      {
+        "name": "membership-generalizes-out",
+        "description": "As generalizes-self, with a, which is not above b1: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/generalizes-out-request.json",
+        "response": "membership/generalizes-out-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-root",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: the code itself is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-root-request.json",
+        "response": "membership/hierarchy-isa-root-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-nested",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code nested in it is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-nested-request.json",
+        "response": "membership/hierarchy-isa-nested-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-by-child",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code that the child property of root names is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-by-child-request.json",
+        "response": "membership/hierarchy-isa-by-child-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-by-child-child",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code two levels down, by the child property is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-by-child-child-request.json",
+        "response": "membership/hierarchy-isa-by-child-child-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-by-parent",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code whose parent property names root is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-by-parent-request.json",
+        "response": "membership/hierarchy-isa-by-parent-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-by-parent-child",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code two levels down, by the parent property is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-by-parent-child-request.json",
+        "response": "membership/hierarchy-isa-by-parent-child-response.json"
+      },
+      {
+        "name": "membership-hierarchy-isa-other",
+        "description": "concept is-a root, in a code system that states its hierarchy by nesting, by the child property and by the parent property: a code that is not below root is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-isa-other-request.json",
+        "response": "membership/hierarchy-isa-other-response.json"
+      },
+      {
+        "name": "membership-hierarchy-descendent-by-child",
+        "description": "concept descendent-of root: a code that the child property of root names is in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-descendent-by-child-request.json",
+        "response": "membership/hierarchy-descendent-by-child-response.json"
+      },
+      {
+        "name": "membership-hierarchy-descendent-root",
+        "description": "concept descendent-of root: root itself is not in the value set",
+        "operation": "validate-code",
+        "request": "membership/hierarchy-descendent-root-request.json",
+        "response": "membership/hierarchy-descendent-root-response.json"
+      },
+      {
+        "name": "membership-stored-old-version-in",
+        "description": "A value set with only a stored expansion, which has the code a from version 1.0.0 of a code system. Version 2.0.0, which no longer has a, is the latest. A coding for a with no version is in the value set: the version is the one the expansion names",
+        "operation": "validate-code",
+        "request": "membership/stored-old-version-in-request.json",
+        "response": "membership/stored-old-version-in-response.json"
+      },
+      {
+        "name": "membership-stored-old-version-out",
+        "description": "As stored-old-version-in, with b, which both versions have and the expansion does not: not in the value set",
+        "operation": "validate-code",
+        "request": "membership/stored-old-version-out-request.json",
+        "response": "membership/stored-old-version-out-response.json"
+      },
+      {
+        "name": "membership-stored-old-version-stated",
+        "description": "As stored-old-version-in, with a coding that names version 1.0.0: in the value set",
+        "operation": "validate-code",
+        "request": "membership/stored-old-version-stated-request.json",
+        "response": "membership/stored-old-version-stated-response.json"
+      },
+      {
+        "name": "membership-no-display-at-all",
+        "description": "A coding with a display, for a code that has no display and no designations in its code system: the display is wrong, since it is none of the displays of the code (there are none)",
+        "operation": "validate-code",
+        "request": "membership/no-display-at-all-request.json",
+        "response": "membership/no-display-at-all-response.json"
+      },
+      {
+        "name": "membership-no-display-none-given",
+        "description": "As no-display-at-all, with no display in the coding: valid",
+        "operation": "validate-code",
+        "request": "membership/no-display-none-given-request.json",
+        "response": "membership/no-display-none-given-response.json"
       }
     ]
   },{

@@ -1,0 +1,94 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/membership-properties",
+        "code": "t"
+      }
+    },
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "membership-property-not-in-in",
+        "url": "http://hl7.org/fhir/test/ValueSet/membership-property-not-in-in",
+        "version": "1.0.0",
+        "name": "MembershipPropertyNotInIn",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/membership-properties",
+              "filter": [
+                {
+                  "property": "p",
+                  "op": "not-in",
+                  "value": "two,three"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "membership-properties",
+        "url": "http://hl7.org/fhir/test/CodeSystem/membership-properties",
+        "version": "1.0.0",
+        "name": "MembershipProperties",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "property": [
+          {
+            "code": "p",
+            "uri": "http://hl7.org/fhir/test/CodeSystem/properties#p",
+            "type": "string"
+          }
+        ],
+        "concept": [
+          {
+            "code": "s",
+            "display": "S",
+            "property": [
+              {
+                "code": "p",
+                "valueString": "one"
+              },
+              {
+                "code": "p",
+                "valueString": "two"
+              }
+            ]
+          },
+          {
+            "code": "t",
+            "display": "T",
+            "property": [
+              {
+                "code": "p",
+                "valueString": "one"
+              }
+            ]
+          },
+          {
+            "code": "u",
+            "display": "U"
+          }
+        ]
+      }
+    }
+  ]
+}

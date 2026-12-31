@@ -1,0 +1,28 @@
+{
+  "resourceType": "ValueSet",
+  "id": "enumerated-not-available",
+  "url": "http://hl7.org/fhir/test/ValueSet/enumerated-not-available",
+  "version": "5.0.0",
+  "name": "EnumeratedNotAvailable",
+  "title": "Enumerated: Code System Not Available",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-30",
+  "publisher": "FHIR Project",
+  "description": "Lists two codes from a code system that no server has, and nothing else. Whether a code is in the list can be said without the code system, except that it is not known whether its codes are case sensitive",
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/not-available",
+        "concept": [
+          {
+            "code": "code1"
+          },
+          {
+            "code": "code2"
+          }
+        ]
+      }
+    ]
+  }
+}
