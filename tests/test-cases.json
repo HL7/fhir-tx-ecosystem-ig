@@ -7659,6 +7659,62 @@
         "operation" : "expand",
         "request" : "case/case-ci-not-in-filter-expand-other-case-request-parameters.json",
         "response" : "case/case-ci-not-in-filter-expand-other-case-response-valueSet.json"
+      },
+      {
+        "name" : "case-both-sensitive-both-expand",
+        "description" : "A value set that lists the codes a and A of a code system that is case sensitive and defines both a and A: a and A are two codes, and both are in the expansion",
+        "operation" : "expand",
+        "request" : "case/case-both-sensitive-both-expand-request.json",
+        "response" : "case/case-both-sensitive-both-expand-response.json"
+      },
+      {
+        "name" : "case-both-sensitive-both-validate-lower",
+        "description" : "As case-both-sensitive-both-expand: the code a is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-both-sensitive-both-validate-lower-request.json",
+        "response" : "case/case-both-sensitive-both-validate-lower-response.json"
+      },
+      {
+        "name" : "case-both-sensitive-both-validate-upper",
+        "description" : "As case-both-sensitive-both-expand: the code A is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-both-sensitive-both-validate-upper-request.json",
+        "response" : "case/case-both-sensitive-both-validate-upper-response.json"
+      },
+      {
+        "name" : "case-both-sensitive-one-validate-lower",
+        "description" : "As case-both-sensitive-one-expand: the code a is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-both-sensitive-one-validate-lower-request.json",
+        "response" : "case/case-both-sensitive-one-validate-lower-response.json"
+      },
+      {
+        "name" : "case-both-sensitive-one-validate-upper",
+        "description" : "As case-both-sensitive-one-expand: the code A is not a code of the code system, so it is not valid",
+        "operation" : "validate-code",
+        "request" : "case/case-both-sensitive-one-validate-upper-request.json",
+        "response" : "case/case-both-sensitive-one-validate-upper-response.json"
+      },
+      {
+        "name" : "case-both-insensitive-expand",
+        "description" : "A value set that lists the codes a and A of a code system that is not case sensitive and defines a: a and A are the same code: the expansion has it once",
+        "operation" : "expand",
+        "request" : "case/case-both-insensitive-expand-request.json",
+        "response" : "case/case-both-insensitive-expand-response.json"
+      },
+      {
+        "name" : "case-both-insensitive-validate-lower",
+        "description" : "As case-both-insensitive-expand: the code a is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-both-insensitive-validate-lower-request.json",
+        "response" : "case/case-both-insensitive-validate-lower-response.json"
+      },
+      {
+        "name" : "case-both-insensitive-validate-upper",
+        "description" : "As case-both-insensitive-expand: the code A is in the value set",
+        "operation" : "validate-code",
+        "request" : "case/case-both-insensitive-validate-upper-request.json",
+        "response" : "case/case-both-insensitive-validate-upper-response.json"
       }
     ]
   },{

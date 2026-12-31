@@ -2955,6 +2955,15 @@
     "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0",
     "2" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0' for the versionless include in the ValueSet include is different to the one in the value ('3.0.0')"
   },
+  "case/case-both-sensitive-one-validate-upper-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one#A' is not in the value set 'http://hl7.org/fhir/test/ValueSet/case-both-sensitive-one|1.0.0'",
+    "2" : "Unknown code 'A' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one' version '1.0.0'",
+    "3" : "The value set 'http://hl7.org/fhir/test/ValueSet/case-both-sensitive-one|1.0.0' is not valid: The value set includes the code 'A', which is not in the code system 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one|1.0.0'",
+    "4" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one#A' is not in the value set 'http://hl7.org/fhir/test/ValueSet/case-both-sensitive-one|1.0.0'; The value set 'http://hl7.org/fhir/test/ValueSet/case-both-sensitive-one|1.0.0' is not valid: The value set includes the code 'A', which is not in the code system 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one|1.0.0'; Unknown code 'A' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-one' version '1.0.0'"
+  },
+  "case/case-both-insensitive-validate-upper-response.json" : {
+    "1" : "The code 'A' differs from the correct code 'a' by case. Although the code system 'http://hl7.org/fhir/test/CodeSystem/case-both-insensitive|1.0.0' is case insensitive, implementers are strongly encouraged to use the correct case anyway"
+  },
   "validation/missing-cs-cc-no-code-response-parameters.json" : {
     "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },

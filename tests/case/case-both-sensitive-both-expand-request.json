@@ -1,0 +1,61 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "case-both-sensitive-both",
+        "url": "http://hl7.org/fhir/test/ValueSet/case-both-sensitive-both",
+        "version": "1.0.0",
+        "name": "CaseBothSensitiveBoth",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-both",
+              "concept": [
+                {
+                  "code": "a"
+                },
+                {
+                  "code": "A"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "case-both-sensitive-both",
+        "url": "http://hl7.org/fhir/test/CodeSystem/case-both-sensitive-both",
+        "version": "1.0.0",
+        "name": "CaseBothSensitiveBoth",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "Display a"
+          },
+          {
+            "code": "A",
+            "display": "Display A"
+          }
+        ]
+      }
+    }
+  ]
+}
