@@ -2936,6 +2936,25 @@
   "stored-expansion/stored-expansion-group-validate-group-response.json" : {
     "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion-group#g' is not in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion-group|1.0.0'"
   },
+  "version/coding-vbb-vsnn-unknown-code-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version-unknown|3.0.0#z' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-unknown|1.0.0'",
+    "2" : "Unknown code 'z' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0'",
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0",
+    "4" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0' for the versionless include in the ValueSet include is different to the one in the value ('3.0.0')",
+    "5" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0; The provided code 'http://hl7.org/fhir/test/CodeSystem/version-unknown|3.0.0#z' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-unknown|1.0.0'; Unknown code 'z' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0'"
+  },
+  "version/codeableconcept-vbb-vsnn-unknown-code-response.json" : {
+    "1" : "No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/version-unknown|1.0.0'",
+    "2" : "Unknown code 'z' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0'",
+    "3" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0",
+    "4" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/version-unknown|3.0.0#z' is not in the value set 'http://hl7.org/fhir/test/ValueSet/version-unknown|1.0.0'",
+    "5" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0' for the versionless include in the ValueSet include is different to the one in the value ('3.0.0')",
+    "6" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0; No valid coding was found for the value set 'http://hl7.org/fhir/test/ValueSet/version-unknown|1.0.0'; Unknown code 'z' in the CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0'"
+  },
+  "version/coding-vbb-vsnn-known-code-response.json" : {
+    "1" : "A definition for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '3.0.0' could not be found, so the code cannot be validated. Valid versions: 2.0.0",
+    "2" : "The code system 'http://hl7.org/fhir/test/CodeSystem/version-unknown' version '2.0.0' for the versionless include in the ValueSet include is different to the one in the value ('3.0.0')"
+  },
   "validation/missing-cs-cc-no-code-response-parameters.json" : {
     "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },

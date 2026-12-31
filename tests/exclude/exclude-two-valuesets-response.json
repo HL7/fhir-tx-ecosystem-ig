@@ -31,16 +31,16 @@
     "total": 3,
     "parameter": [
       {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/exclude-two|1.0.0"
+      },
+      {
         "name": "used-valueset",
         "valueUri": "http://hl7.org/fhir/test/ValueSet/exclude-two-ab|1.0.0"
       },
       {
         "name": "used-valueset",
         "valueUri": "http://hl7.org/fhir/test/ValueSet/exclude-two-bc|1.0.0"
-      },
-      {
-        "name": "used-codesystem",
-        "valueUri": "http://hl7.org/fhir/test/CodeSystem/exclude-two|1.0.0"
       }
     ],
     "contains": [

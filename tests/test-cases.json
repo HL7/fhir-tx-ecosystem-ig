@@ -5027,6 +5027,27 @@
         "operation" : "expand",
         "request" : "version/vs-expand-mixed-exclude-version-request-parameters.json",
         "response" : "version/vs-expand-mixed-exclude-version-response-valueSet.json"
+      },
+      {
+        "name" : "coding-vbb-vsnn-unknown-code",
+        "description" : "Coding. The coding names a version of the code system that is not known (3.0.0; 2.0.0 is), the value set includes the code system with no version, and the code is not in the version that is known. As well as the unknown version, the code is reported as unknown in the version that was used, and as not in the value set: the unknown version is reported (x-unknown-system), but it is not why the result is false",
+        "operation" : "validate-code",
+        "request" : "version/coding-vbb-vsnn-unknown-code-request.json",
+        "response" : "version/coding-vbb-vsnn-unknown-code-response.json"
+      },
+      {
+        "name" : "codeableconcept-vbb-vsnn-unknown-code",
+        "description" : "As coding-vbb-vsnn-unknown-code, with a CodeableConcept",
+        "operation" : "validate-code",
+        "request" : "version/codeableconcept-vbb-vsnn-unknown-code-request.json",
+        "response" : "version/codeableconcept-vbb-vsnn-unknown-code-response.json"
+      },
+      {
+        "name" : "coding-vbb-vsnn-known-code",
+        "description" : "As coding-vbb-vsnn-unknown-code, with a code that the known version has: it can't be said whether it is valid in the version the coding names, so the result is false because of the unknown version (x-caused-by-unknown-system)",
+        "operation" : "validate-code",
+        "request" : "version/coding-vbb-vsnn-known-code-request.json",
+        "response" : "version/coding-vbb-vsnn-known-code-response.json"
       }
     ]
   },{

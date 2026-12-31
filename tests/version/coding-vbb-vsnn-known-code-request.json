@@ -1,0 +1,57 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "version-unknown",
+        "url": "http://hl7.org/fhir/test/ValueSet/version-unknown",
+        "version": "1.0.0",
+        "name": "VersionUnknown",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/version-unknown"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/version-unknown",
+        "code": "a",
+        "version": "3.0.0"
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "version-unknown",
+        "url": "http://hl7.org/fhir/test/CodeSystem/version-unknown",
+        "version": "2.0.0",
+        "name": "VersionUnknown",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
