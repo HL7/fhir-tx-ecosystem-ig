@@ -1,0 +1,127 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "exclude-two-valuesets",
+        "url": "http://hl7.org/fhir/test/ValueSet/exclude-two-valuesets",
+        "version": "1.0.0",
+        "name": "ExcludeTwoValuesets",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two"
+            }
+          ],
+          "exclude": [
+            {
+              "valueSet": [
+                "http://hl7.org/fhir/test/ValueSet/exclude-two-ab",
+                "http://hl7.org/fhir/test/ValueSet/exclude-two-bc"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "exclude-two",
+        "url": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+        "version": "1.0.0",
+        "name": "ExcludeTwo",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "a",
+            "display": "A"
+          },
+          {
+            "code": "b",
+            "display": "B"
+          },
+          {
+            "code": "c",
+            "display": "C"
+          },
+          {
+            "code": "d",
+            "display": "D"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "exclude-two-ab",
+        "url": "http://hl7.org/fhir/test/ValueSet/exclude-two-ab",
+        "version": "1.0.0",
+        "name": "ExcludeTwoAb",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+              "concept": [
+                {
+                  "code": "a"
+                },
+                {
+                  "code": "b"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "exclude-two-bc",
+        "url": "http://hl7.org/fhir/test/ValueSet/exclude-two-bc",
+        "version": "1.0.0",
+        "name": "ExcludeTwoBc",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+              "concept": [
+                {
+                  "code": "b"
+                },
+                {
+                  "code": "c"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

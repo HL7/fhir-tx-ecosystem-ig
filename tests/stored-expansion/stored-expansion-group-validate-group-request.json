@@ -1,0 +1,89 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "stored-expansion-group",
+        "url": "http://hl7.org/fhir/test/ValueSet/stored-expansion-group",
+        "version": "1.0.0",
+        "name": "StoredExpansionGroup",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "expansion": {
+          "identifier": "urn:uuid:5a0f8f0e-0d0e-4f0a-9d5e-2b1f6a3c7e21",
+          "timestamp": "2026-12-01T00:00:00Z",
+          "total": 2,
+          "parameter": [
+            {
+              "name": "used-codesystem",
+              "valueUri": "http://hl7.org/fhir/test/CodeSystem/stored-expansion-group|1.0.0"
+            }
+          ],
+          "contains": [
+            {
+              "display": "Group",
+              "contains": [
+                {
+                  "system": "http://hl7.org/fhir/test/CodeSystem/stored-expansion-group",
+                  "version": "1.0.0",
+                  "code": "a",
+                  "display": "A"
+                },
+                {
+                  "system": "http://hl7.org/fhir/test/CodeSystem/stored-expansion-group",
+                  "version": "1.0.0",
+                  "code": "b",
+                  "display": "B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/stored-expansion-group",
+        "code": "g"
+      }
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "stored-expansion-group",
+        "url": "http://hl7.org/fhir/test/CodeSystem/stored-expansion-group",
+        "version": "1.0.0",
+        "name": "StoredExpansionGroup",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "g",
+            "display": "Group",
+            "concept": [
+              {
+                "code": "a",
+                "display": "A"
+              },
+              {
+                "code": "b",
+                "display": "B"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

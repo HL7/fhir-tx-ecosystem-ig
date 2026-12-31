@@ -1337,6 +1337,55 @@
         "operation" : "expand",
         "request" : "language/expand-echo-en-designations-request-parameters.json",
         "response" : "language/expand-echo-en-designations-response-valueSet.json"
+      },
+      {
+        "name" : "language-prefix-validate-fil-fi",
+        "description" : "A language matches a designation of the same language, or of a more specific form of it (fi matches fi-FI), but not one whose tag only starts with the same letters: fil (Filipino) is not a form of fi (Finnish). The display language is fil, and the display is the fi designation of a code that has no fil designation: the display is wrong",
+        "operation" : "validate-code",
+        "request" : "language/language-prefix-validate-fil-fi-request.json",
+        "response" : "language/language-prefix-validate-fil-fi-response.json"
+      },
+      {
+        "name" : "language-prefix-validate-fi-fil",
+        "description" : "As language-prefix-validate-fil-fi, the other way around: the display language is fi, and the display is the fil designation of a code that has both: the display is wrong",
+        "operation" : "validate-code",
+        "request" : "language/language-prefix-validate-fi-fil-request.json",
+        "response" : "language/language-prefix-validate-fi-fil-response.json"
+      },
+      {
+        "name" : "language-prefix-validate-fil-fil",
+        "description" : "The display language is fil, and the display is the fil designation: valid",
+        "operation" : "validate-code",
+        "request" : "language/language-prefix-validate-fil-fil-request.json",
+        "response" : "language/language-prefix-validate-fil-fil-response.json"
+      },
+      {
+        "name" : "language-prefix-validate-fi-fi",
+        "description" : "The display language is fi, and the display is the fi designation: valid",
+        "operation" : "validate-code",
+        "request" : "language/language-prefix-validate-fi-fi-request.json",
+        "response" : "language/language-prefix-validate-fi-fi-response.json"
+      },
+      {
+        "name" : "language-prefix-validate-region",
+        "description" : "The display language is fi-FI, and the display is the fi designation: valid (fi-FI is a form of fi)",
+        "operation" : "validate-code",
+        "request" : "language/language-prefix-validate-region-request.json",
+        "response" : "language/language-prefix-validate-region-response.json"
+      },
+      {
+        "name" : "language-prefix-expand-fil",
+        "description" : "An expansion for the display language fil: the code with a fil designation has it as its display, and the code with only a fi designation has the display of the code system (fi is not fil)",
+        "operation" : "expand",
+        "request" : "language/language-prefix-expand-fil-request.json",
+        "response" : "language/language-prefix-expand-fil-response.json"
+      },
+      {
+        "name" : "language-prefix-expand-fi",
+        "description" : "An expansion for the display language fi: both codes have their fi designation as the display (not the fil one)",
+        "operation" : "expand",
+        "request" : "language/language-prefix-expand-fi-request.json",
+        "response" : "language/language-prefix-expand-fi-response.json"
       }
     ]
   },{
@@ -6573,6 +6622,27 @@
         "http-code" : "4xx",
         "request" : "stored-expansion/validate-refuse-version-request.json",
         "response" : "stored-expansion/validate-refuse-version-response.json"
+      },
+      {
+        "name" : "stored-expansion-group-validate",
+        "description" : "A value set with only a stored expansion, in which an entry with no code (a group: it is not a concept of the value set) has two codes below it. A code below the group is in the value set",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/stored-expansion-group-validate-request.json",
+        "response" : "stored-expansion/stored-expansion-group-validate-response.json"
+      },
+      {
+        "name" : "stored-expansion-group-validate-group",
+        "description" : "As stored-expansion-group-validate: the code system has a code for the group (g), but the expansion has the group with no code, so g is not in the value set",
+        "operation" : "validate-code",
+        "request" : "stored-expansion/stored-expansion-group-validate-group-request.json",
+        "response" : "stored-expansion/stored-expansion-group-validate-group-response.json"
+      },
+      {
+        "name" : "stored-expansion-group-expand",
+        "description" : "As stored-expansion-group-validate, expanded: the total is the number of concepts, 2. The group with no code is not counted",
+        "operation" : "expand",
+        "request" : "stored-expansion/stored-expansion-group-expand-request.json",
+        "response" : "stored-expansion/stored-expansion-group-expand-response.json"
       }
     ]
   },{
@@ -8462,6 +8532,41 @@
         "operation" : "validate-code",
         "request" : "exclude/exclude-validate-cc-in-last-request.json",
         "response" : "exclude/exclude-validate-cc-in-last-response.json"
+      },
+      {
+        "name" : "exclude-two-valuesets",
+        "description" : "An exclude with two value sets (one has a and b, the other b and c) excludes the codes that are in both of them: b. The expansion has a, c and d",
+        "operation" : "expand",
+        "request" : "exclude/exclude-two-valuesets-request.json",
+        "response" : "exclude/exclude-two-valuesets-response.json"
+      },
+      {
+        "name" : "exclude-two-valuesets-validate-both",
+        "description" : "As exclude-two-valuesets: b, which is in both of the excluded value sets, is not in the value set",
+        "operation" : "validate-code",
+        "request" : "exclude/exclude-two-valuesets-validate-both-request.json",
+        "response" : "exclude/exclude-two-valuesets-validate-both-response.json"
+      },
+      {
+        "name" : "exclude-two-valuesets-validate-first",
+        "description" : "As exclude-two-valuesets: a, which is only in the first of the excluded value sets, is in the value set",
+        "operation" : "validate-code",
+        "request" : "exclude/exclude-two-valuesets-validate-first-request.json",
+        "response" : "exclude/exclude-two-valuesets-validate-first-response.json"
+      },
+      {
+        "name" : "exclude-two-valuesets-validate-second",
+        "description" : "As exclude-two-valuesets: c, which is only in the second of the excluded value sets, is in the value set",
+        "operation" : "validate-code",
+        "request" : "exclude/exclude-two-valuesets-validate-second-request.json",
+        "response" : "exclude/exclude-two-valuesets-validate-second-response.json"
+      },
+      {
+        "name" : "exclude-two-valuesets-validate-neither",
+        "description" : "As exclude-two-valuesets: d, which is in neither of the excluded value sets, is in the value set",
+        "operation" : "validate-code",
+        "request" : "exclude/exclude-two-valuesets-validate-neither-request.json",
+        "response" : "exclude/exclude-two-valuesets-validate-neither-response.json"
       }
     ]
   },{

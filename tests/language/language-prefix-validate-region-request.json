@@ -1,0 +1,82 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "valueSet",
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "language-prefix",
+        "url": "http://hl7.org/fhir/test/ValueSet/language-prefix",
+        "version": "1.0.0",
+        "name": "LanguagePrefix",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/test/CodeSystem/language-prefix"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "coding",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/test/CodeSystem/language-prefix",
+        "code": "2",
+        "display": "Kaksi"
+      }
+    },
+    {
+      "name": "displayLanguage",
+      "valueCode": "fi-FI"
+    },
+    {
+      "name": "tx-resource",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "language-prefix",
+        "url": "http://hl7.org/fhir/test/CodeSystem/language-prefix",
+        "version": "1.0.0",
+        "name": "LanguagePrefix",
+        "status": "active",
+        "experimental": false,
+        "date": "2026-12-31",
+        "publisher": "FHIR Project",
+        "caseSensitive": true,
+        "hierarchyMeaning": "is-a",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "1",
+            "display": "One",
+            "designation": [
+              {
+                "language": "fi",
+                "value": "Yksi"
+              },
+              {
+                "language": "fil",
+                "value": "Isa"
+              }
+            ]
+          },
+          {
+            "code": "2",
+            "display": "Two",
+            "designation": [
+              {
+                "language": "fi",
+                "value": "Kaksi"
+              }
+            ]
+          }
+        ],
+        "language": "en"
+      }
+    }
+  ]
+}

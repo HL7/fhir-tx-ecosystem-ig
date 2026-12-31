@@ -1,0 +1,64 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "name",
+    "title",
+    "experimental",
+    "meta",
+    "language",
+    "description",
+    "text",
+    "extension"
+  ],
+  "resourceType": "ValueSet",
+  "url": "http://hl7.org/fhir/test/ValueSet/exclude-two-valuesets",
+  "version": "1.0.0",
+  "name": "ExcludeTwoValuesets",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-31",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 3,
+    "parameter": [
+      {
+        "name": "used-valueset",
+        "valueUri": "http://hl7.org/fhir/test/ValueSet/exclude-two-ab|1.0.0"
+      },
+      {
+        "name": "used-valueset",
+        "valueUri": "http://hl7.org/fhir/test/ValueSet/exclude-two-bc|1.0.0"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/exclude-two|1.0.0"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+        "code": "a",
+        "display": "A"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+        "code": "c",
+        "display": "C"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/exclude-two",
+        "code": "d",
+        "display": "D"
+      }
+    ]
+  }
+}

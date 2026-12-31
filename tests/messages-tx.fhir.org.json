@@ -2924,6 +2924,18 @@
   "membership/no-display-at-all-response.json" : {
     "1" : "Wrong Display Name 'Name' for http://hl7.org/fhir/test/CodeSystem/membership-no-display#a. There is no known display for this code, and it has no designations"
   },
+  "exclude/exclude-two-valuesets-validate-both-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/exclude-two#b' is not in the value set 'http://hl7.org/fhir/test/ValueSet/exclude-two-valuesets|1.0.0'"
+  },
+  "language/language-prefix-validate-fil-fi-response.json" : {
+    "1" : "Wrong Display Name 'Kaksi' for http://hl7.org/fhir/test/CodeSystem/language-prefix#2. There are no valid display names found for language(s) 'fil'. Default display is 'Two'"
+  },
+  "language/language-prefix-validate-fi-fil-response.json" : {
+    "1" : "Wrong Display Name 'Isa' for http://hl7.org/fhir/test/CodeSystem/language-prefix#1. Valid display is 'Yksi' (fi) (for the language(s) 'fi')"
+  },
+  "stored-expansion/stored-expansion-group-validate-group-response.json" : {
+    "1" : "The provided code 'http://hl7.org/fhir/test/CodeSystem/stored-expansion-group#g' is not in the value set 'http://hl7.org/fhir/test/ValueSet/stored-expansion-group|1.0.0'"
+  },
   "validation/missing-cs-cc-no-code-response-parameters.json" : {
     "1" : "No code provided for CodeSystem 'http://hl7.org/fhir/test/CodeSystem/simple' version '0.1.0'"
   },

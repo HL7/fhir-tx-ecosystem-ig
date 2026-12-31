@@ -1,0 +1,56 @@
+{
+  "$optional-properties$": [
+    "id",
+    "date",
+    "publisher",
+    "compose",
+    "name",
+    "title",
+    "experimental",
+    "meta",
+    "language",
+    "description",
+    "text",
+    "extension"
+  ],
+  "resourceType": "ValueSet",
+  "url": "http://hl7.org/fhir/test/ValueSet/language-prefix",
+  "version": "1.0.0",
+  "name": "LanguagePrefix",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-31",
+  "expansion": {
+    "$optional-properties$": [
+      "id",
+      "offset",
+      "total"
+    ],
+    "identifier": "$uuid$",
+    "timestamp": "$instant$",
+    "total": 2,
+    "parameter": [
+      {
+        "$optional$": true,
+        "name": "displayLanguage",
+        "valueCode": "fil"
+      },
+      {
+        "name": "used-codesystem",
+        "valueUri": "http://hl7.org/fhir/test/CodeSystem/language-prefix|1.0.0"
+      }
+    ],
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/language-prefix",
+        "code": "1",
+        "display": "Isa"
+      },
+      {
+        "system": "http://hl7.org/fhir/test/CodeSystem/language-prefix",
+        "code": "2",
+        "display": "Two"
+      }
+    ]
+  }
+}
